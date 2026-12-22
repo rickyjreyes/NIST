@@ -79,14 +79,16 @@ def cox_counts(S, rng, T, s, L):
     return fine_to_bins(rng.poisson(lam))
 
 
-def positions_to_bins(S, ell, keep):
-    """ell, keep: [T, lines]. Histogram each row at all three resolutions."""
+def positions_to_bins(S, ell, keep, weights=None):
+    """ell, keep: [T, lines]. Histogram each row at all three resolutions.
+    weights (one per line) is used only by the leakage diagnostics."""
     T = len(ell)
     out = []
     for b in etv.BINS:
         idx = np.minimum(((ell - S.lo) / (S.hi - S.lo) * b).astype(np.int64), b - 1)
         idx = np.where(keep, idx, b) + (b + 1) * np.arange(T)[:, None]
-        out.append(np.bincount(idx.ravel(), minlength=T * (b + 1)).reshape(T, b + 1)[:, :b].astype(float))
+        w = None if weights is None else np.broadcast_to(weights, idx.shape).ravel()
+        out.append(np.bincount(idx.ravel(), weights=w, minlength=T * (b + 1)).reshape(T, b + 1)[:, :b].astype(float))
     return out
 
 
@@ -109,14 +111,14 @@ def generate(name, S, rng, T, lgcp):
         span = S.hi - S.lo
         u = np.mod(ell - S.lo, 2 * span)
         ell = S.lo + np.where(u > span, 2 * span - u, u)  # reflect at both ends
-        Y = positions_to_bins(S, ell, np.ones_like(ell, bool))
+        Y = positions_to_bins(S, ell, np.ones_like(ell, bool), getattr(S, "line_weights", None))
     elif name.startswith("level_"):
         d = float(name.split("_")[1])
         shift = rng.normal(0.0, d, size=(T, S.n_terms))
         wn = S.wn + shift[:, S.upper_id] - shift[:, S.lower_id]
         keep = (wn >= np.exp(S.lo)) & (wn <= np.exp(S.hi))
         ell = np.log(np.where(keep, wn, np.exp(S.lo)))
-        Y = positions_to_bins(S, ell, keep)
+        Y = positions_to_bins(S, ell, keep, getattr(S, "line_weights", None))
     else:
         raise ValueError(name)
     return Y, [etv.baseline_of(y) for y in Y]
@@ -176,8 +178,9 @@ def run_batch(job):
         "any": int(exceed.any(0).sum()), "all": int(exceed.all(0).sum()),
         "any_min_obs": int((M >= S.obs.min()).any(0).sum()),
         "hist": np.stack([np.histogram(np.minimum(m, EDGES[-1] - 1e-6), EDGES)[0] for m in M]),
+        "hist_fixed": np.stack([np.histogram(np.clip(f, 0, EDGES[-1] - 1e-6), EDGES)[0] for f in F]),
         "argk": np.stack([np.bincount(a, minlength=len(etv.K_GRID)) for a in A]),
-        "max": M.max(1), "rechecked": rechecked,
+        "max": M.max(1), "max_fixed": F.max(1), "rechecked": rechecked,
         "lines": float(Y[0].sum(1).sum()),
     }
 
@@ -216,10 +219,11 @@ def main():
         stream = 100 + NAMES.index(name)
         n = int((N_COMPLETE if name.startswith("complete_") else N_MAIN) * args.scale)
         jobs = [(name, stream, i, min(BATCH, n - i * BATCH)) for i in range((n + BATCH - 1) // BATCH)]
-        t0, total, top = time.time(), None, np.zeros(3)
+        t0, total, top, top_fixed = time.time(), None, np.zeros(3), np.zeros(3)
         with get_context("fork").Pool(args.workers, initializer=init_worker, initargs=(S, lgcp)) as pool:
             for out in pool.imap(run_batch, jobs):
                 top = np.maximum(top, out.pop("max"))
+                top_fixed = np.maximum(top_fixed, out.pop("max_fixed"))
                 total = out if total is None else {k: total[k] + out[k] for k in total}
             pool.close()
             pool.join()
@@ -231,6 +235,8 @@ def main():
             per_res[str(bins)] = {
                 "observed": float(S.obs[b]), "exceed_scan": int(total["exceed"][b]),
                 "exceed_fixed_k": int(total["exceed_fixed"][b]),
+                "fixed_k_median": quantile(total["hist_fixed"][b], 0.5),
+                "fixed_k_q999": quantile(total["hist_fixed"][b], 0.999), "fixed_k_max": float(top_fixed[b]),
                 "null_median": quantile(h, 0.5), "null_q999": quantile(h, 0.999), "null_max": float(top[b]),
                 "frac_peak_within_2pct_of_k_ref": float(total["argk"][b][near_ref].sum() / n),
                 "median_argmax_k": float(k[np.searchsorted(np.cumsum(total["argk"][b]), n / 2)]),
@@ -241,7 +247,8 @@ def main():
                   "joint_across_resolutions": not name.startswith("nb_"),
                   "mean_lines_per_realization": total["lines"] / n,
                   "float64_rechecks": int(total["rechecked"]), "seconds": time.time() - t0}
-        np.savez_compressed(OUT / f"{name}_hist.npz", hist=total["hist"], argk=total["argk"], edges=EDGES)
+        np.savez_compressed(OUT / f"{name}_hist.npz", hist=total["hist"], hist_fixed=total["hist_fixed"],
+                            argk=total["argk"], edges=EDGES)
         path.write_text(json.dumps(result, indent=2) + "\n")
         print(name, f"{result['seconds']:.0f}s",
               {b: (v["exceed_scan"], v["null_median"], v["null_max"]) for b, v in per_res.items()}, flush=True)
