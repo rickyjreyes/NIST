@@ -102,8 +102,13 @@ void build_table(const double* ell, const double* kg, int n, int K, int nblk, st
 
 template <class T> inline V<T> load(const T* p) { V<T> v; std::memcpy(&v, p, sizeof(v)); return v; }
 
+#ifdef __AVX512F__
 inline V<float> vsqrt_(V<float> a) { return (V<float>)_mm512_sqrt_ps((__m512)a); }
 inline V<double> vsqrt_(V<double> a) { return (V<double>)_mm512_sqrt_pd((__m512d)a); }
+#else  // portable path (same IEEE results; slower)
+inline V<float> vsqrt_(V<float> a) { for (int i = 0; i < 16; ++i) a[i] = std::sqrt(a[i]); return a; }
+inline V<double> vsqrt_(V<double> a) { for (int i = 0; i < 8; ++i) a[i] = std::sqrt(a[i]); return a; }
+#endif
 
 // Vectorised Cholesky factorisation / solve of the symmetric 4x4 system H x = g.
 // H order: 00 01 11 02 12 22 03 13 23 33

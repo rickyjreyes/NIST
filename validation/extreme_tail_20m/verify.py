@@ -22,6 +22,40 @@ import etv
 import run_primary as rp
 
 
+def integrity():
+    """Internal consistency of the final checkpoint, and agreement with every
+    checkpoint snapshot that was committed while the run was still going."""
+    import io
+    import subprocess
+
+    path = "validation/extreme_tail_20m/checkpoints/primary_state.npz"
+    z = np.load(etv.ROOT / path, allow_pickle=False)
+    ledger, fp = json.loads(str(z["ledger"])), json.loads(str(z["fingerprint"]))
+    n = etv.N_PRIMARY
+    checks = {
+        "batch_ids_are_exactly_0_to_3999": sorted(map(int, ledger)) == list(range((n + rp.BATCH - 1) // rp.BATCH)),
+        "trial_count_is_20000000": sum(v["size"] for v in ledger.values()) == n,
+        "every_histogram_holds_all_trials": all(
+            bool((z[k].sum(-1) == n).all()) for k in ("hist_max", "hist_fix", "hist_argk", "hist_union")),
+        "exceedances_equal_ledger_sum": z["exceed"].tolist() == np.sum(
+            [v["exceed"] for v in ledger.values()], axis=0).tolist(),
+        "any_equals_ledger_sum": int(z["any"]) == sum(v["any"] for v in ledger.values()),
+        "batch_checksums_all_distinct": len({v["sha256"] for v in ledger.values()}) == len(ledger),
+        "data_checksum_matches": fp["data_sha256"] == etv.sha256(etv.DATA),
+    }
+    snapshots = []
+    log = subprocess.run(["git", "log", "--format=%h", "--", path], cwd=etv.ROOT, capture_output=True,
+                         text=True).stdout.split()
+    for commit in reversed(log):
+        blob = subprocess.run(["git", "show", f"{commit}:{path}"], cwd=etv.ROOT, capture_output=True).stdout
+        old = json.loads(str(np.load(io.BytesIO(blob), allow_pickle=False)["ledger"]))
+        snapshots.append({"commit": commit, "batches": len(old),
+                          "all_entries_identical_in_final": all(ledger.get(k) == v for k, v in old.items())})
+    checks["committed_snapshots_are_prefixes_of_final"] = all(
+        x["all_entries_identical_in_final"] for x in snapshots)
+    return {"checks": checks, "snapshots": snapshots, "run_kernel_sha256": fp["kernel_sha256"]}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--batches", type=int, nargs="*")
@@ -33,7 +67,8 @@ def main():
 
     res, obs = rp.setup()
     rp.init_worker(res, obs)
-    report = {"batches": [], "canonical": []}
+    report = {"integrity": integrity(), "batches": [], "canonical": []}
+    print(report["integrity"]["checks"], flush=True)
     for i in batches:
         out = rp.run_batch((i, int(ledger[i]["size"])))
         same = out["sha"] == ledger[i]["sha256_float32_maxima"]
