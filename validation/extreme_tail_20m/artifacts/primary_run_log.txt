@@ -1,0 +1,7 @@
+[host] 1 vCPU Intel(R) Xeon(R) Processor @ 2.10GHz, start 2026-12-22T06:09:52Z
+[start] observed=[355.7443010501305, 315.7276606037285, 259.17875676052677] done=0/20000000 batches_to_run=4000
+[progress] 125000/20000000 rate=4159/s eta_min=79.6 exceed=[0, 0, 0] any=0
+[progress] 255000/20000000 rate=4098/s eta_min=80.3 exceed=[0, 0, 0] any=0
+[progress] 385000/20000000 rate=4167/s eta_min=78.4 exceed=[0, 0, 0] any=0
+[progress] 505000/20000000 rate=4095/s eta_min=79.4 exceed=[0, 0, 0] any=0
+[progress] 635000/20000000 rate=4085/s eta_min=79.0 exceed=[0, 0, 0] any=0
