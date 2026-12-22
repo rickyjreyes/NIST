@@ -135,7 +135,7 @@ def fit_lgcp(S, reps=200):
     target = np.array([phi_of(r.y, r.bins, r.ell) for r in S.res])
     best, table = None, []
     for i, s in enumerate(np.arange(0.15, 0.66, 0.05)):
-        for j, L in enumerate([0.003, 0.005, 0.0075, 0.01, 0.015, 0.02, 0.03, 0.045, 0.07]):
+        for j, L in enumerate([0.003, 0.005, 0.0075, 0.01, 0.015, 0.02, 0.03, 0.045, 0.07, 0.1, 0.15, 0.2, 0.3]):
             Y = cox_counts(S, etv.rng_for(50, i * 100 + j), reps, s, L)
             sim = np.array([np.mean([phi_of(y, r.bins, r.ell) for y in Yb]) for Yb, r in zip(Y, S.res)])
             loss = float(np.sum((sim - target) ** 2))
