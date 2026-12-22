@@ -1,20 +1,16 @@
-"""Figure 4. Sixty million simulated peaks (20 million spectra at three resolutions) and the observed one."""
+"""Figure 4. The highest peaks of 20 million simulated spectra, at three resolutions, and the observed one."""
 
 import json
-import sys
 
 import numpy as np
 import pandas as pd
-from scipy.ndimage import gaussian_filter
 
-from fe2 import DERIVED, K, VALIDATION, Spectrum, etv
+from fe2 import K, VALIDATION, Spectrum, etv
 from style import *
 
 S = Spectrum()
 ART = VALIDATION / "artifacts"
-draft = len(sys.argv) > 1                                 # draft: a partial regeneration, never saved as the figure
-Z = np.load(sys.argv[1] if draft else DERIVED / "null_plane.npz")
-counts = Z["counts"]                                      # [resolution, k, ΔD cell of 1/8 from 0 to 60]
+hist = pd.read_csv(ART / "primary_null_histogram.csv")      # every trial, in ΔD cells of 1/4
 sig = pd.read_csv(ART / "primary_significance.csv").set_index("quantity")
 primary = json.loads((ART / "primary_results.json").read_text())
 alt = pd.read_csv(ART / "significance_by_null.csv").query("bins == '160' and quantity == 'scan'").set_index("null").sigma_add_one
@@ -22,33 +18,34 @@ largest = pd.read_csv(ART / "primary_largest_maxima.csv")
 
 H = 11.4
 fig = canvas("20 million spectra without a harmonic never came close",
-             "Blue: the highest peak of every simulated spectrum, placed by its frequency k and its strength ΔD. "
-             "Ivory: the observed Fe II scan over the same k.", h=H)
+             "Blue bands: how strong the highest peak was, at any k, in all 20 million simulated spectra (brighter = more). "
+             "Blue dots: the 50 strongest. Ivory: the observed scan.", h=H)
 ax = bare(axes(fig, 0, 0, 16, H))
 ax.set_xlim(0, 16), ax.set_ylim(0, H)
 X0, WK, GAP, Y0, UNIT = 1.15, 3.55, 0.14, 1.42, 8.0 / 370
 yof = lambda v: Y0 + UNIT * np.asarray(v)
 kg = etv.K_GRID
-sea = ramp("#0b1c36", "#1f5c9f", "#338ced", "#a9d2ff", "#ffffff")
+sea = ramp("#0b1c36", "#17447a", "#2468b5", "#338ced")
 for v in range(0, 351, 50):
     ax.plot([X0, X0 + 3 * WK + 2 * GAP], [yof(v)] * 2, color=RULE, lw=0.7, zorder=0)
     ax.text(X0 - 0.12, yof(v), str(v), ha="right", va="center", fontsize=9.8, color=INK2)
 ax.text(X0 - 0.68, yof(185), "strength of the peak, ΔD", rotation=90, ha="center", va="center", fontsize=10.5, color=INK2)
 for p, b in enumerate(etv.BINS):
-    c = counts[p].astype(float)
-    n_trials = int(c.sum())
+    n = hist[f"count_{b}"].to_numpy()
+    assert n.sum() == 20_000_000
     x0 = X0 + p * (WK + GAP)
     xof = lambda k_: x0 + WK * np.asarray(k_) / 80
-    # sea: trials per cell, logarithmic brightness; single simulated peaks stay visible
-    cell = c.reshape(500, 5, 480).sum(1)
-    v = np.log1p(gaussian_filter(cell, (1.0, 1.0))) / np.log1p(cell.max())
-    v = np.maximum(v, 0.42 * np.minimum(1, 4.0 * gaussian_filter((cell > 0).astype(float), (1.0, 1.4))))
-    rgba = sea(v.T)
-    rgba[..., 3] = np.clip(v.T * 2.8, 0, 1)
-    ax.imshow(rgba, extent=(x0, x0 + WK, yof(0), yof(60)), origin="lower", interpolation="bilinear", aspect="auto", zorder=2)
+    # every trial: one band per ΔD cell, brightness = logarithm of the number of trials
+    v = np.log1p(n) / np.log1p(hist[[f"count_{q}" for q in etv.BINS]].to_numpy().max())
+    for lo, hi, v_ in zip(hist.deltaD_lo[n > 0], hist.deltaD_hi[n > 0], v[n > 0]):
+        ax.fill_between([x0, x0 + WK], yof(lo), yof(hi), color=sea(v_), alpha=min(1, 0.10 + 1.25 * v_), lw=0, zorder=2)
+    # the 50 strongest simulated peaks, at their own k
+    big = largest[largest.bins == b]
+    assert len(big) == 50
+    ax.scatter(xof(big.k), yof(big.scan_max), s=15, color="#a9d2ff", lw=0, zorder=5.5)
     ax.plot([x0, x0 + WK], [yof(0)] * 2, color=INK3, lw=0.8, zorder=3)
     top = float(largest[largest.bins == b].scan_max.max())
-    assert np.flatnonzero(c.sum(0))[-1] / 8 <= top
+    assert hist.deltaD_lo[n > 0].max() <= top < hist.deltaD_hi[n > 0].max()
     ax.plot([x0, x0 + WK], [yof(top)] * 2, color=INK, lw=1.1, ls=(0, (6, 4)), zorder=5)
     ax.text(x0 + WK, yof(top) + 0.10, f"largest of 20,000,000: {top:.1f}", ha="right", fontsize=10, color=INK, zorder=7, path_effects=halo(4))
     # observed scan: every tested k
@@ -100,8 +97,4 @@ for s, colour, solid, head, sub, dy in items:
     ax.text(LX + 0.32, yy(s) + dy, head, fontsize=11.5, fontweight="semibold", va="center")
     ax.text(LX + 0.32, yy(s) + dy - 0.16, sub, fontsize=9.6, color=INK2, va="top", linespacing=1.35)
 key(fig, ["observed", "poisson", "complete", "cox"], y=0.30)
-if draft:
-    fig.savefig(sys.argv[2], dpi=120)
-else:
-    assert n_trials == 20_000_000
-    save(fig, "fig4_void")
+save(fig, "fig4_void")

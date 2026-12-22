@@ -1,7 +1,6 @@
 """Render all six figures from the committed data (about a minute on 4 cores).
 
-    python make_all.py                 # figures 1-6 as PNG and PDF, plus README previews
-    python regenerate_null_plane.py    # only to rebuild derived/null_plane.npz (about 80 minutes on 4 cores)
+    python make_all.py    # figures 1-6 as PNG and PDF, plus README previews
 """
 
 import hashlib

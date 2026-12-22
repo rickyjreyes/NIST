@@ -66,8 +66,9 @@ k = 9.7 is taller.
 
 ![Figure 4](figures/preview/fig4_void.jpg)
 
-The highest peak of each of 20,000,000 Poisson spectra at each resolution, by frequency and
-strength, with the observed scan on the same axis. The largest simulated values are 49.6, 45.8
+Blue bands hold the highest peak, at any k, of all 20,000,000 Poisson spectra at each
+resolution, brighter where there are more. Dots are the 50 strongest, at their own k. The
+observed scan is on the same axis. The largest simulated values are 49.6, 45.8
 and 47.6; the observed ones are 355.7, 315.7 and 259.2. No tail is extrapolated. Zero
 exceedances give p = 1/20,000,001 (5.327σ), a value set by the number of trials, and an exact
 one-sided 95% bound of 5.124σ. Allowing for 1,200 documented earlier analysis choices leaves
@@ -140,19 +141,13 @@ comparisons.
 | All | `data/Fe_lines.csv`, SHA-256 `2303acc19fcfa13b611de521a316321db9f935e69a91bba52e7f1d047f997330` (NIST Atomic Spectra Database) |
 | All | frozen model code `validation/extreme_tail_20m/etv.py`, `fixedk.py` at commit `502e3ea` |
 | 2, 6 | `tables_r/statistical_audit/peak_confidence_intervals.csv` |
-| 4 | `derived/null_plane.npz`, `primary_significance.csv`, `primary_results.json`, `primary_largest_maxima.csv` |
+| 4 | `primary_null_histogram.csv`, `primary_significance.csv`, `primary_results.json`, `primary_largest_maxima.csv` |
 | 4, 5 | `significance_by_null.csv` |
 | 5 | `null_curve_bands.npz`, `null_adequacy.csv`, `injection_recovery.csv`, `primary_null_histogram.csv`, `alt/*_hist.npz`, `alt/lgcp_fit.json` |
 | 6 | `outputs_r/batch_neighbors/*_ion2_160_full/`, `outputs_r/fe_ion2_160/` |
 
 Files without a path are in `validation/extreme_tail_20m/artifacts/`. `derived/` also holds
 the numbers printed in Figure 6.
-
-**`null_plane.npz`.** The validation stored the null peaks' strengths and frequencies
-separately. Figure 4 needs them together, so `regenerate_null_plane.py` draws the same 20
-million trials again from their recorded seeds. Each of the 4,000 batches is accepted only if
-its SHA-256 matches the committed ledger, and both committed histograms are reproduced exactly.
-These are not new random trials.
 
 **Simulated spectra in Figure 5** use seed 20261222 and are the first draw of each model.
 
@@ -209,7 +204,6 @@ pip install numpy scipy pandas matplotlib pillow
 cd visualizations/fe2_spectral_structure
 python make_all.py                 # all six figures, about a minute
 python fig3_log_mirror.py          # or one at a time
-python regenerate_null_plane.py    # optional: rebuild derived/null_plane.npz, about 80 minutes
 ```
 
 `make_all.py` stops if the data file is not the frozen one. `fe2.py` holds the shared
