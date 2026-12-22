@@ -47,9 +47,14 @@ def baselines(r):
         yield f"poly_{d}", poly_envelope(r.y, r.ell, d)
 
 
+_SCANNERS = {}  # one kernel context per resolution per worker
+
+
 def null_batch(args):
-    scanner_args, mu0, base, obs, stream, batch = args
-    scanner = etv.Scanner(scanner_args)
+    ell, mu0, base, obs, stream, batch = args
+    scanner = _SCANNERS.get(len(ell))
+    if scanner is None:
+        scanner = _SCANNERS[len(ell)] = etv.Scanner(ell)
     Y = etv.rng_for(stream, batch).poisson(mu0, size=(BATCH, len(mu0))).astype(float)
     mx, _, fx = scanner.scan(Y, base)
     return int((mx >= obs).sum()), int((fx >= obs).sum()), float(mx.max()), float(np.median(mx))

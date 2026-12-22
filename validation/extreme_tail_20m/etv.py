@@ -101,6 +101,8 @@ def _lib():
                                     ctypes.c_int, dp, np.ctypeslib.ndpointer(np.int32, flags="C"), dp,
                                     ctypes.c_void_p]
         _dll.scan_batch.restype = None
+        _dll.ctx_free.argtypes = [ctypes.c_void_p]
+        _dll.ctx_free.restype = None
     return _dll
 
 
@@ -109,6 +111,11 @@ class Scanner:
         self.n, self.K = len(ell), len(k_grid)
         self.handle = _lib().ctx_new(self.n, np.ascontiguousarray(ell, float),
                                      np.ascontiguousarray(k_grid, float), self.K)
+
+    def __del__(self):
+        if getattr(self, "handle", None) and _dll is not None:
+            _dll.ctx_free(self.handle)
+            self.handle = None
 
     def scan(self, Y, B, *, double=False, curves=False, chunk=64):
         """Return (max, argmax, value at reference k[, curves]) for each row of Y."""
