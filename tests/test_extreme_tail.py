@@ -33,7 +33,7 @@ def test_acceptance_arithmetic_for_zero_exceedances():
     assert out["p_add_one"] == pytest.approx(5.0e-8, rel=1e-6)
     assert out["sigma_add_one"] == pytest.approx(5.327, abs=5e-4)
     assert cp_upper(0, 20_000_000, 0.95) == pytest.approx(1 - 0.05 ** (1 / 20_000_000), rel=1e-9)
-    assert out["cp95_sigma_one_sided"] == pytest.approx(5.123, abs=5e-4)
+    assert out["cp95_sigma_one_sided"] == pytest.approx(5.12372, abs=5e-5)  # quoted as 5.123 (truncated)
     assert out["cp99_upper_one_sided"] > out["cp95_upper_one_sided"]
     assert sigma(0.5) == 0.0
 
