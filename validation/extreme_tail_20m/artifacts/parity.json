@@ -1,0 +1,58 @@
+{
+  "kernel_vs_canonical": {
+    "trials_per_resolution": {
+      "poisson_null": 200,
+      "overdispersed": 40,
+      "observed": 1
+    },
+    "worst_float32_scan_max_abs_diff": 0.0003372289397276518,
+    "worst_float32_curve_abs_diff": 0.0014911042696894583,
+    "total_argmax_mismatches": 1,
+    "largest_canonical_argmax_gap": 6.3940663608264e-07,
+    "pass": true
+  },
+  "cupy_artifacts_vs_cpu": {
+    "120": {
+      "engine_recorded": {
+        "cupy": true,
+        "cupy_version": "13.4.1",
+        "k_batch": 256,
+        "null_batch": 64,
+        "irls_iter": 35
+      },
+      "max_abs_diff_deltaD_over_2500_k": 6.821210263296962e-13,
+      "abs_diff_best_deltaD": 1.1368683772161603e-13,
+      "k_best_equal": true
+    },
+    "160": {
+      "engine_recorded": {
+        "cupy": true,
+        "cupy_version": "13.4.1",
+        "k_batch": 256,
+        "null_batch": 64,
+        "irls_iter": 35
+      },
+      "max_abs_diff_deltaD_over_2500_k": 4.547473508864641e-13,
+      "abs_diff_best_deltaD": 3.410605131648481e-13,
+      "k_best_equal": true
+    },
+    "200": {
+      "engine_recorded": {
+        "cupy": true,
+        "cupy_version": "13.4.1",
+        "k_batch": 256,
+        "null_batch": 64,
+        "irls_iter": 35
+      },
+      "max_abs_diff_deltaD_over_2500_k": 4.547473508864641e-13,
+      "abs_diff_best_deltaD": 0.0,
+      "k_best_equal": true
+    }
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.5.5",
+    "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+    "gpu": "none available in this environment"
+  }
+}

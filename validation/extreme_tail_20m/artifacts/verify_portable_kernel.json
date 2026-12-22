@@ -1,0 +1,102 @@
+{
+  "integrity": {
+    "checks": {
+      "batch_ids_are_exactly_0_to_3999": true,
+      "trial_count_is_20000000": true,
+      "every_histogram_holds_all_trials": true,
+      "exceedances_equal_ledger_sum": true,
+      "any_equals_ledger_sum": true,
+      "batch_checksums_all_distinct": true,
+      "data_checksum_matches": true,
+      "committed_snapshots_are_prefixes_of_final": true
+    },
+    "snapshots": [
+      {
+        "commit": "d4d0d09",
+        "batches": 127,
+        "all_entries_identical_in_final": true
+      },
+      {
+        "commit": "3ae1286",
+        "batches": 710,
+        "all_entries_identical_in_final": true
+      },
+      {
+        "commit": "754ed34",
+        "batches": 1925,
+        "all_entries_identical_in_final": true
+      }
+    ],
+    "run_kernel_sha256": "2f43e6ac238c140870b4feeda5231267aa17ee344b2092faa59f6da58f6bc9b7"
+  },
+  "batches": [
+    {
+      "batch": 0,
+      "checksum_match": true,
+      "max_abs_diff_of_maxima": 3.6010742189063194e-05
+    },
+    {
+      "batch": 1999,
+      "checksum_match": true,
+      "max_abs_diff_of_maxima": 4.0036010741317796e-05
+    },
+    {
+      "batch": 3999,
+      "checksum_match": true,
+      "max_abs_diff_of_maxima": 4.008483886863701e-05
+    }
+  ],
+  "canonical": [
+    {
+      "bins": 120,
+      "batch": 2714,
+      "trial": 2768,
+      "accelerated": 49.57819366455078,
+      "canonical": 49.57819179119002,
+      "abs_diff": 1.8733607589638268e-06
+    },
+    {
+      "bins": 120,
+      "batch": 2467,
+      "trial": 4584,
+      "accelerated": 44.65165710449219,
+      "canonical": 44.65164233213967,
+      "abs_diff": 1.477235251456932e-05
+    },
+    {
+      "bins": 160,
+      "batch": 2467,
+      "trial": 4584,
+      "accelerated": 45.759212493896484,
+      "canonical": 45.759216920355186,
+      "abs_diff": 4.426458701800584e-06
+    },
+    {
+      "bins": 160,
+      "batch": 1557,
+      "trial": 3696,
+      "accelerated": 44.50252151489258,
+      "canonical": 44.50251995469026,
+      "abs_diff": 1.5602023211158667e-06
+    },
+    {
+      "bins": 200,
+      "batch": 3412,
+      "trial": 1612,
+      "accelerated": 47.646358489990234,
+      "canonical": 47.6463623022141,
+      "abs_diff": 3.812223866361819e-06
+    },
+    {
+      "bins": 200,
+      "batch": 2467,
+      "trial": 4584,
+      "accelerated": 45.02775192260742,
+      "canonical": 45.027737908711856,
+      "abs_diff": 1.4013895565767598e-05
+    }
+  ],
+  "all_checksums_match": true,
+  "worst_canonical_abs_diff": 1.477235251456932e-05,
+  "kernel_sha256": "ddac3f5b1acb66404db9e098d7e6e48b016b9d0431ff2bd929eeca3b83f7bb81"
+}
