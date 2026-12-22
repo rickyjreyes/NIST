@@ -55,6 +55,14 @@ across 120 / 160 / 200 histogram bins**, with `n_obs` stable near `10.7` and
 zero null exceedances at 5000 nulls per bin setting. The PASS/FAIL gate
 encoded in `scripts/make_verdict.py` enforces this.
 
+## Extreme-tail validation (20,000,000 nulls)
+
+[`validation/extreme_tail_20m/REPORT.md`](validation/extreme_tail_20m/REPORT.md)
+extends the Poisson bootstrap to 20,000,000 trials (0 exceedances) and audits it.
+**Read it before quoting the p-value above.** The Poisson null does not describe the
+counts, and under correlated-background nulls that do, the Fe II scan maximum is not
+extreme. No physical signal is identified.
+
 ## Repository layout
 
 ```

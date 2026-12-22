@@ -75,6 +75,30 @@ def by_null():
     return pd.DataFrame(rows)
 
 
+def significance_long():
+    """Every exceedance count with its p-value, sigma and exact bounds."""
+    primary = json.loads((OUT / "primary_results.json").read_text())
+    rows = []
+
+    def add(null, bins, quantity, r, n):
+        rows.append({"null": null, "bins": bins, "quantity": quantity, **summarize(r, n)})
+
+    for b in etv.BINS:
+        for quantity, key in (("scan", "scan_adjusted"), ("fixed_k", "conditional_fixed_k")):
+            v = primary["rows"][f"{key}_bins{b}"]
+            add("frozen_poisson", b, quantity, v["exceedances"], v["trials"])
+    add("frozen_poisson", "any_of_3", "scan",
+        primary["rows"]["selection_any_of_three_own_observed"]["exceedances"], primary["n_trials"])
+    for name in A.NAMES:
+        d = json.loads((A.OUT / f"{name}.json").read_text())
+        for b in etv.BINS:
+            v = d["per_resolution"][str(b)]
+            add(name, b, "scan", v["exceed_scan"], d["n"])
+            add(name, b, "fixed_k", v["exceed_fixed_k"], d["n"])
+        add(name, "any_of_3", "scan", d["exceed_any"], d["n"])
+    return pd.DataFrame(rows)
+
+
 def marginal_check():
     """Do the canonical 5,000-null bootstrap and the joint 20M null share one law?
 
@@ -101,6 +125,7 @@ def main():
     table = by_null()
     table.to_csv(OUT / "summary_by_null.csv", index=False)
     marginal_check().to_csv(OUT / "marginal_consistency.csv", index=False)
+    significance_long().to_csv(OUT / "significance_by_null.csv", index=False)
     with pd.option_context("display.width", 250):
         print(table[["null", "scan_exceed_120", "scan_exceed_160", "scan_exceed_200", "fixed_exceed_160",
                      "any_of_three_exceed", "any_sigma", "historical_adjusted_sigma", "adequacy_consistent",
