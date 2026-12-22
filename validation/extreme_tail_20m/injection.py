@@ -86,6 +86,18 @@ def inject(rng, y, ell, amp):
     return (n + rng.poisson(n * np.clip(m, 0, None)) - rng.binomial(n, np.clip(-m, 0, None))).astype(float)
 
 
+def run_saved(job):
+    """One null at a time, written when finished, so an interrupted run resumes."""
+    path = OUT / "injection" / f"{job[0]}.json"
+    if not path.exists():
+        leak, removal, recovery = run(job)
+        tmp = path.with_suffix(".tmp")
+        tmp.write_text(json.dumps([leak, removal, recovery]) + "\n")
+        os.replace(tmp, path)
+        print("done", job[0], flush=True)
+    return json.loads(path.read_text())
+
+
 def run(job):
     name, index = job
     S, lgcp, scanners = A._W["S"], A._W["lgcp"], A._W["scan"]
@@ -176,8 +188,9 @@ def main():
     lgcp = json.loads((A.OUT / "lgcp_fit.json").read_text())
     transfer(S).to_csv(OUT / "injection_transfer.csv", index=False)
     jobs = [(name, i) for i, name in enumerate(ALL)]
+    (OUT / "injection").mkdir(exist_ok=True)
     with get_context("fork").Pool(os.cpu_count(), initializer=A.init_worker, initargs=(S, lgcp)) as pool:
-        out = pool.map(run, jobs, chunksize=1)
+        out = pool.map(run_saved, jobs, chunksize=1)
         pool.close()
         pool.join()
     for i, name in enumerate(("leakage", "removal", "recovery")):
