@@ -1,0 +1,3 @@
+build/
+__pycache__/
+derived/null_plane_partial*
