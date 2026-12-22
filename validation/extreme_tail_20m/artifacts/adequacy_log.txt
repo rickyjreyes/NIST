@@ -1,0 +1,21 @@
+                     sum  count
+null                           
+frozen_poisson         5     33
+resmooth              10     33
+nb_h0                 14     33
+nb_h1                 13     33
+lgcp                  33     33
+multiplet             12     33
+level_500             15     33
+level_1000            12     33
+level_2000             9     33
+level_4000             5     33
+complete_L0.05_s0.1   12     33
+complete_L0.05_s0.2   22     33
+complete_L0.05_s0.3   30     33
+complete_L0.1_s0.1    11     33
+complete_L0.1_s0.2    18     33
+complete_L0.1_s0.3    27     33
+complete_L0.2_s0.1    11     33
+complete_L0.2_s0.2    14     33
+complete_L0.2_s0.3    23     33
