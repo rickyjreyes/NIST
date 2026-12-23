@@ -1,0 +1,47 @@
+{
+ "name": "Ar_II",
+ "lines": 2147,
+ "tier": "A",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 12.938775510204081,
+   "dD": 57.52620762965887,
+   "sigma_k": 0.6362545018007202,
+   "dispersion": 2.319985305696798,
+   "max_abs_difference": 0.0006854632581809739,
+   "canonical_k": 12.938775510204081,
+   "finite": true,
+   "min_dD": 0.02115769489336155,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 13.51140456182473,
+   "dD": 29.451452360987734,
+   "sigma_k": 0.7794117647058822,
+   "dispersion": 1.7856510259903542,
+   "max_abs_difference": 0.00042707007222198,
+   "canonical_k": 13.51140456182473,
+   "finite": true,
+   "min_dD": 0.010286133410492912,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 71.88775510204081,
+   "dD": 20.367614035258462,
+   "sigma_k": 0.41356542617046443,
+   "dispersion": 1.404873407038974,
+   "max_abs_difference": 0.0007494512806740516,
+   "canonical_k": 71.88775510204081,
+   "finite": true,
+   "min_dD": 0.0013624079687581993,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

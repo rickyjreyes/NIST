@@ -1,0 +1,47 @@
+{
+ "name": "Si_III",
+ "lines": 689,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 29.290516206482593,
+   "dD": 23.817955498274017,
+   "sigma_k": 0.8430372148859551,
+   "dispersion": 3.1722055581747837,
+   "max_abs_difference": 0.0001327388316383349,
+   "canonical_k": 29.290516206482593,
+   "finite": true,
+   "min_dD": 0.00763196774750602,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 52.3547418967587,
+   "dD": 26.039887554097294,
+   "sigma_k": 0.6044417767106829,
+   "dispersion": 3.419414078097908,
+   "max_abs_difference": 0.00029326126242334993,
+   "canonical_k": 52.3547418967587,
+   "finite": true,
+   "min_dD": 0.004753654716909243,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 52.10024009603841,
+   "dD": 23.0928162424036,
+   "sigma_k": 0.6362545018007211,
+   "dispersion": 2.950850043409702,
+   "max_abs_difference": 0.0002775812159319102,
+   "canonical_k": 52.10024009603841,
+   "finite": true,
+   "min_dD": 0.0040205282602288886,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

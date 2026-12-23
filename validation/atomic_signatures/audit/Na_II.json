@@ -1,0 +1,47 @@
+{
+ "name": "Na_II",
+ "lines": 828,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 19.905762304921968,
+   "dD": 73.37553982629602,
+   "sigma_k": 0.8430372148859551,
+   "dispersion": 1.6784206690965935,
+   "max_abs_difference": 0.002481400291144631,
+   "canonical_k": 19.905762304921968,
+   "finite": true,
+   "min_dD": 0.014492529330339963,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 20.70108043217287,
+   "dD": 50.57492427637625,
+   "sigma_k": 0.6680672268907557,
+   "dispersion": 1.2881951394352424,
+   "max_abs_difference": 0.0030567431033485803,
+   "canonical_k": 20.70108043217287,
+   "finite": true,
+   "min_dD": 0.005588625587031844,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 20.923769507803122,
+   "dD": 33.296292325546965,
+   "sigma_k": 0.683973589435773,
+   "dispersion": 1.1599950294705363,
+   "max_abs_difference": 0.004637841524450792,
+   "canonical_k": 20.923769507803122,
+   "finite": true,
+   "min_dD": 7.932883410676945e-05,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": true
+}

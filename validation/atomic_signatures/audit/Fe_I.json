@@ -1,0 +1,47 @@
+{
+ "name": "Fe_I",
+ "lines": 8368,
+ "tier": "A",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 11.157262905162064,
+   "dD": 108.65066278249182,
+   "sigma_k": 0.31812725090035965,
+   "dispersion": 6.17845226561552,
+   "max_abs_difference": 0.0011125556445747975,
+   "canonical_k": 11.157262905162064,
+   "finite": true,
+   "min_dD": 0.007311165007308469,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 50.891356542617046,
+   "dD": 90.97044394547994,
+   "sigma_k": 0.4612845138055235,
+   "dispersion": 4.4011406006794624,
+   "max_abs_difference": 0.0008507941284037202,
+   "canonical_k": 50.891356542617046,
+   "finite": true,
+   "min_dD": 0.16844097293329885,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 50.92316926770708,
+   "dD": 83.11776373225544,
+   "sigma_k": 0.4930972388955581,
+   "dispersion": 3.538196432901444,
+   "max_abs_difference": 0.0004226324734695197,
+   "canonical_k": 50.92316926770708,
+   "finite": true,
+   "min_dD": 0.006568629718168141,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

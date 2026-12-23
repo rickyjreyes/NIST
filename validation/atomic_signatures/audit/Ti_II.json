@@ -1,0 +1,47 @@
+{
+ "name": "Ti_II",
+ "lines": 1578,
+ "tier": "A",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 15.99279711884754,
+   "dD": 46.759497228623225,
+   "sigma_k": 0.4771908763505399,
+   "dispersion": 4.436503573321217,
+   "max_abs_difference": 0.001252829088853602,
+   "canonical_k": 15.99279711884754,
+   "finite": true,
+   "min_dD": 0.001402155312293004,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 66.25690276110444,
+   "dD": 46.988264077973206,
+   "sigma_k": 0.42947178871548175,
+   "dispersion": 2.9152895415888898,
+   "max_abs_difference": 0.00042541115547578556,
+   "canonical_k": 66.25690276110444,
+   "finite": true,
+   "min_dD": 0.007535041299773627,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 66.22509003601441,
+   "dD": 44.81629502568157,
+   "sigma_k": 0.3658463385354125,
+   "dispersion": 2.2681314438426288,
+   "max_abs_difference": 0.000438488657405145,
+   "canonical_k": 66.22509003601441,
+   "finite": true,
+   "min_dD": 0.03532527789713287,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

@@ -1,0 +1,47 @@
+{
+ "name": "Mn_II",
+ "lines": 2584,
+ "tier": "A",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 14.94297719087635,
+   "dD": 164.19503779314257,
+   "sigma_k": 0.6362545018007202,
+   "dispersion": 4.223132749177222,
+   "max_abs_difference": 9.248872984102263e-05,
+   "canonical_k": 14.94297719087635,
+   "finite": true,
+   "min_dD": 0.023946807592378303,
+   "float32_nonfinite": 0.006,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 15.133853541416567,
+   "dD": 89.45939444410645,
+   "sigma_k": 0.6362545018007202,
+   "dispersion": 2.8396626097729025,
+   "max_abs_difference": 0.0001733027685180133,
+   "canonical_k": 15.133853541416567,
+   "finite": true,
+   "min_dD": 0.0005545133735210004,
+   "float32_nonfinite": 0.002,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 23.627851140456183,
+   "dD": 58.23813460830339,
+   "sigma_k": 0.6998799519807921,
+   "dispersion": 2.4559320468443877,
+   "max_abs_difference": 0.0027666521032312374,
+   "canonical_k": 23.627851140456183,
+   "finite": true,
+   "min_dD": 0.00036645199283023844,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

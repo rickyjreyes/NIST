@@ -1,0 +1,47 @@
+{
+ "name": "Fe_II",
+ "lines": 9447,
+ "tier": "A",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 31.3265306122449,
+   "dD": 355.74430105012954,
+   "sigma_k": 0.206782713085234,
+   "dispersion": 7.4587594284505006,
+   "max_abs_difference": 0.0007224778810517307,
+   "canonical_k": 31.3265306122449,
+   "finite": true,
+   "min_dD": 0.0030485245187806976,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 31.3265306122449,
+   "dD": 315.72766060372834,
+   "sigma_k": 0.15906362545018027,
+   "dispersion": 4.327967085908849,
+   "max_abs_difference": 0.0006676971279908628,
+   "canonical_k": 31.3265306122449,
+   "finite": true,
+   "min_dD": 0.004054939028723692,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 31.3265306122449,
+   "dD": 259.17875676052677,
+   "sigma_k": 0.15906362545018027,
+   "dispersion": 3.348848102249864,
+   "max_abs_difference": 0.0007682085860487575,
+   "canonical_k": 31.3265306122449,
+   "finite": true,
+   "min_dD": 0.004045567110515879,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": true
+}
