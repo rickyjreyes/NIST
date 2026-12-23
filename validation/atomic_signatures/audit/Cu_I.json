@@ -1,0 +1,47 @@
+{
+ "name": "Cu_I",
+ "lines": 715,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 10.107442977190876,
+   "dD": 21.993598825892438,
+   "sigma_k": 0.5408163265306118,
+   "dispersion": 1.160013893305888,
+   "max_abs_difference": 0.002019727321236786,
+   "canonical_k": 10.107442977190876,
+   "finite": true,
+   "min_dD": 0.0011911022189671208,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 21.49639855942377,
+   "dD": 11.130064862436852,
+   "sigma_k": 0.8112244897959169,
+   "dispersion": 1.1047223014171554,
+   "max_abs_difference": 0.0033234764859968458,
+   "canonical_k": 21.49639855942377,
+   "finite": true,
+   "min_dD": 0.05081054775877296,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 21.623649459783913,
+   "dD": 8.16665661277244,
+   "sigma_k": 0.7635054021608649,
+   "dispersion": 0.9858367416485752,
+   "max_abs_difference": 0.004090724906528953,
+   "canonical_k": 21.623649459783913,
+   "finite": true,
+   "min_dD": 0.029876970221874504,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

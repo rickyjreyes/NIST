@@ -1,0 +1,47 @@
+{
+ "name": "Pt_II",
+ "lines": 931,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 23.277911164465785,
+   "dD": 11.100856457350144,
+   "sigma_k": 1.2566026410564213,
+   "dispersion": 0.8020624090266618,
+   "max_abs_difference": 0.0018405797138809632,
+   "canonical_k": 23.277911164465785,
+   "finite": true,
+   "min_dD": 0.027655308062313956,
+   "float32_nonfinite": 0.016,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 23.659663865546218,
+   "dD": 8.669853258754186,
+   "sigma_k": 1.2566026410564213,
+   "dispersion": 0.88112944773664,
+   "max_abs_difference": 0.0049084221335240485,
+   "canonical_k": 23.659663865546218,
+   "finite": true,
+   "min_dD": 0.004317346525918599,
+   "float32_nonfinite": 0.016,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 51.78211284513805,
+   "dD": 9.217918401396117,
+   "sigma_k": 0.9384753901560607,
+   "dispersion": 0.7231983769045082,
+   "max_abs_difference": 0.010160552796648847,
+   "canonical_k": 51.78211284513805,
+   "finite": true,
+   "min_dD": 0.018036547132100084,
+   "float32_nonfinite": 0.016,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

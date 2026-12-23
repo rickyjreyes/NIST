@@ -1,0 +1,47 @@
+{
+ "name": "Th_I",
+ "lines": 12252,
+ "tier": "A",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 0.5,
+   "dD": 38.86258702808905,
+   "sigma_k": 0.3340336134453781,
+   "dispersion": 1.132526963481311,
+   "max_abs_difference": 0.0008903618785645051,
+   "canonical_k": 0.5,
+   "finite": true,
+   "min_dD": 0.008426754509510423,
+   "float32_nonfinite": 0.0,
+   "boundary": true
+  },
+  {
+   "bins": 160,
+   "k": 0.5,
+   "dD": 14.543131881355125,
+   "sigma_k": 0.49309723889555823,
+   "dispersion": 0.8385421415895757,
+   "max_abs_difference": 0.0018091945594900238,
+   "canonical_k": 0.5,
+   "finite": true,
+   "min_dD": 0.010539611997857941,
+   "float32_nonfinite": 0.0,
+   "boundary": true
+  },
+  {
+   "bins": 200,
+   "k": 0.5,
+   "dD": 6.575007855033884,
+   "sigma_k": 0.7475990396158463,
+   "dispersion": 0.7756617067695424,
+   "max_abs_difference": 0.0003009146531569584,
+   "canonical_k": 0.5,
+   "finite": true,
+   "min_dD": 0.00013935319759196218,
+   "float32_nonfinite": 0.0,
+   "boundary": true
+  }
+ ],
+ "stable": false
+}

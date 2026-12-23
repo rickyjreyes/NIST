@@ -48,9 +48,9 @@ def main():
     ax.set_xscale("log")
     ax.set_xlim(1.0, 7e-5)
     ax.set_yticks(range(len(o)), [nice(n) for n in o], color=INK)
-    ax.tick_params(axis="y", pad=38, length=0)
-    ax.axvline(.05 / len(A), color=INK, lw=1)
-    ax.axvline(.05, color=MUTED, lw=1, ls=(0, (4, 3)))
+    ax.tick_params(axis="y", pad=46, length=0)
+    ax.axvline(.05 / len(A), ymax=.955, color=INK, lw=1)
+    ax.axvline(.05, ymax=.955, color=MUTED, lw=1, ls=(0, (4, 3)))
     ax.text(.05 / len(A), len(o) - .3, " needed for the\n smallest of 25", fontsize=8.5, va="bottom", ha="center")
     ax.text(.05, len(o) - .3, "0.05\n(one test)", fontsize=8.5, color=MUTED, va="bottom", ha="center")
     ax.text(1.35, len(o) - .3, "power", fontsize=8.5, color=MUTED, ha="right", va="bottom")
@@ -63,7 +63,7 @@ def main():
     save(fig, "fig1_holdout")
 
     # 2. phases at two references
-    fig, axs = plt.subplots(5, 5, figsize=(10.5, 12), subplot_kw=dict(projection="polar"))
+    fig, axs = plt.subplots(5, 5, figsize=(12, 12), subplot_kw=dict(projection="polar"))
     for ax, n in zip(axs.flat, A):
         for ref, rad, c in (("mid", 1.0, "#257de0"), ("ionization", .62, "#f47230")):
             q = R[n]["phase"][ref]
@@ -77,7 +77,7 @@ def main():
         ax.grid(color=GRID)
         ax.spines["polar"].set_color(GRID)
         ax.set_title(f"{nice(n)}   k = {R[n]['k']:.1f}", fontsize=9.5, pad=9)
-    fig.subplots_adjust(hspace=.45, wspace=.25)
+    fig.subplots_adjust(hspace=.45, wspace=.55)
     h = [plt.Line2D([], [], marker="o", color=c, lw=5, alpha=.8, label=l) for c, l in (("#257de0", "outer: measured from 20,000 cm⁻¹"), ("#f47230", "inner: measured from the ionization energy"))]
     fig.legend(handles=h, loc="lower center", ncol=2, frameon=False, bbox_to_anchor=(.5, .05))
     title(fig, "Phase of each spectrum at its own best frequency", "Dots: fitted phase. Arcs: 68% interval under the clumped background. The same wave has a different phase from each reference.", .93)
@@ -95,7 +95,7 @@ def main():
         lo, hi = R[n]["ci68"]["k"]
         ax.plot([x, x], [lo, hi], color=c, lw=2, alpha=.5)
         ax.plot(x, R[n]["k"], m, color=c, ms=8, mec="white", mew=1, zorder=3)
-    for n, d in (("Fe_II", (7, 6)), ("Ti_I", (-24, 3)), ("Co_II", (8, -9))):
+    for n, d in (("Fe_II", (-34, 4)), ("Ti_I", (-24, 3)), ("Co_II", (-22, -14))):
         ax.annotate(nice(n), (info[n]["Z"], R[n]["k"]), d, textcoords="offset points", fontsize=9)
     ax.set_xlabel("Atomic number Z")
     ax.set_ylabel("Best frequency k")

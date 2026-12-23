@@ -171,6 +171,7 @@ def main(name, sims, out):
         y = bin160(S.ell[m], S)
         var[lab] = (*phase_err(y, etv.baseline_of(y), r.ell, k0), int(m.sum()))
     res["variants"] = {a: [float(wrap(v[0] - p0)), *v[1:]] for a, v in var.items()}
+    res["singular_scans"] = dict(SINGULAR)
     np.savez_compressed(out / f"{name}.npz", curves=curves.astype(np.float32), **{a: v.astype(np.float32) for a, v in keep.items()})
     (out / f"{name}.json").write_text(json.dumps(res, indent=1) + "\n")
     print(name, "done", flush=True)

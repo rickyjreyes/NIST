@@ -1,0 +1,47 @@
+{
+ "name": "Th_II",
+ "lines": 6230,
+ "tier": "A",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 20.764705882352942,
+   "dD": 27.83631591761011,
+   "sigma_k": 0.5885354141656656,
+   "dispersion": 1.639744511296288,
+   "max_abs_difference": 0.0019229444137600638,
+   "canonical_k": 20.764705882352942,
+   "finite": true,
+   "min_dD": 0.017979577486724425,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 49.841536614645854,
+   "dD": 17.833901296912035,
+   "sigma_k": 0.6362545018007175,
+   "dispersion": 1.4587276193779461,
+   "max_abs_difference": 0.0010625032254667488,
+   "canonical_k": 49.841536614645854,
+   "finite": true,
+   "min_dD": 0.0115663204187206,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 49.65066026410564,
+   "dD": 15.987149563775642,
+   "sigma_k": 0.5726290516206483,
+   "dispersion": 1.351071225252983,
+   "max_abs_difference": 0.000284409667011154,
+   "canonical_k": 49.65066026410564,
+   "finite": true,
+   "min_dD": 0.0003439472371613912,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

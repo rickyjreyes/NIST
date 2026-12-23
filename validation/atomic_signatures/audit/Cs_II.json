@@ -1,0 +1,47 @@
+{
+ "name": "Cs_II",
+ "lines": 1323,
+ "tier": "A",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 12.55702280912365,
+   "dD": 16.794834548897988,
+   "sigma_k": 0.4612845138055217,
+   "dispersion": 1.2037934625119393,
+   "max_abs_difference": 0.0007003696648251179,
+   "canonical_k": 12.55702280912365,
+   "finite": true,
+   "min_dD": 0.0010004449146986374,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 47.55102040816326,
+   "dD": 11.56866994561771,
+   "sigma_k": 0.413565426170468,
+   "dispersion": 1.0732325652269579,
+   "max_abs_difference": 0.0004340184490736476,
+   "canonical_k": 47.55102040816326,
+   "finite": true,
+   "min_dD": 0.0006454247709191315,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 51.36854741896759,
+   "dD": 11.486189341786911,
+   "sigma_k": 0.34993997599039517,
+   "dispersion": 1.0032433902515996,
+   "max_abs_difference": 9.871747974266043e-05,
+   "canonical_k": 51.36854741896759,
+   "finite": true,
+   "min_dD": 0.009537070546495248,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

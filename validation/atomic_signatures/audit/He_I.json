@@ -1,0 +1,47 @@
+{
+ "name": "He_I",
+ "lines": 458,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 19.873949579831933,
+   "dD": 50.849510325321525,
+   "sigma_k": 0.4294717887154871,
+   "dispersion": 3.951096866914767,
+   "max_abs_difference": 0.0005492254138150798,
+   "canonical_k": 19.873949579831933,
+   "finite": true,
+   "min_dD": 0.0025749801742537878,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 40.870348139255704,
+   "dD": 31.885914501381578,
+   "sigma_k": 0.7475990396158458,
+   "dispersion": 4.852027798137937,
+   "max_abs_difference": 0.0009254260582407525,
+   "canonical_k": 40.870348139255704,
+   "finite": true,
+   "min_dD": 0.27734416087649283,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 40.83853541416566,
+   "dD": 31.107905060693625,
+   "sigma_k": 0.6203481392557002,
+   "dispersion": 3.678154509098414,
+   "max_abs_difference": 0.0020447385646251703,
+   "canonical_k": 40.83853541416566,
+   "finite": true,
+   "min_dD": 0.0014332346866343926,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

@@ -37,6 +37,15 @@ def spectra():
 
 
 def load(name):
+    """Cleaned line list; label columns that NIST leaves out are added empty."""
+    L = read(name)
+    for c in ("conf_i", "term_i", "J_i", "conf_k", "term_k", "J_k", "line_ref"):
+        if c not in L:
+            L[c] = ""
+    return L
+
+
+def read(name):
     c = etv.canon
     if name in OLD:
         el, ion = OLD[name]
@@ -96,11 +105,29 @@ def frozen_score(Y, mu0, c, s, k, ell):
     return 2 * (Y * np.log(m / mu0)).sum(1)
 
 
+SINGULAR = {"rows": 0, "scans": 0}
+
+
 def scan(scanner, Y, B, **kw):
-    """Double-precision scan. Single precision fails at low k on short ranges, so it is never used here."""
+    """Double-precision scan. Single precision fails at low k on short ranges, so it is never used here.
+
+    A k at which the fit is singular (tiny training sets in sparse spectra) is not a candidate peak;
+    data and simulations are treated alike and the number of affected rows is recorded.
+    A row with no valid frequency at all returns -inf; Holdout then makes no prediction.
+    """
     out = scanner.scan(Y, B, double=True, **kw)
-    if not np.isfinite(out[0]).all():
-        raise FloatingPointError("scan returned a non-finite value")
+    SINGULAR["scans"] += len(out[0])
+    bad = np.flatnonzero(~np.isfinite(out[0]))
+    if len(bad):
+        SINGULAR["rows"] += len(bad)
+        Y, B = np.atleast_2d(Y), np.asarray(B)
+        c = scanner.scan(Y[bad], B if B.ndim == 1 else B[bad], double=True, curves=True)[3]
+        c[~np.isfinite(c)] = -np.inf
+        out[0][bad], out[1][bad] = c.max(1), c.argmax(1)
+        if len(out) > 3:
+            out[3][bad] = c
+        if np.isnan(out[0]).any():
+            raise FloatingPointError("scan returned NaN")
     return out
 
 
@@ -113,10 +140,12 @@ class Holdout:
 
     def run(self, Y, B):
         a, b, ell = self.a, self.b, self.ell
-        k = KG[scan(self.scan, Y[:, a], B[:, a])[1]]
+        top, i, *_ = scan(self.scan, Y[:, a], B[:, a])
+        k, none = KG[i], np.isneginf(top)
         c, s, *_ = fit(Y[:, a], B[:, a], ell[a], k)
+        c, s = np.where(none, 0, c), np.where(none, 0, s)
         c2, s2, m0, _, _ = fit(Y[:, b], B[:, b], ell[b], k)
-        return frozen_score(Y[:, b], m0, c, s, k, ell[b]), np.cos(phi_of(c, s) - phi_of(c2, s2)), k
+        return frozen_score(Y[:, b], m0, c, s, k, ell[b]), np.where(none, 0, np.cos(phi_of(c, s) - phi_of(c2, s2))), k
 
 
 class Battery:

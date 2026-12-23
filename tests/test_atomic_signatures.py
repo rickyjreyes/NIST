@@ -106,3 +106,49 @@ def test_prediction_is_frozen_and_the_evaluator_works():
     assert predict.evaluate(y[0], P0, 500)["supported"]
     flipped = {**P0, "phi_ln": P["phi_ln"] + np.pi}
     assert not predict.evaluate(y[0], flipped, 500)["supported"]
+
+
+H = json.loads((HERE / "harmonics.json").read_text())
+U = {p.stem: json.loads(p.read_text()) for p in (HERE / "audit").glob("*.json")}
+
+
+def test_harmonic_score_prefers_the_true_family_and_penalizes_density():
+    import harmonics
+    sig = np.full(8, 0.4)
+    k = 11.0 * np.array([1, 2, 3, 4, 5, 6, 2, 3])
+    score = {f: harmonics.logscore(k, sig, harmonics.levels(h, 11.0)).sum() for f, h in harmonics.FAMILIES.items()}
+    assert score["harmonics"] > 10
+    assert score["harmonics"] > score["full map"] and score["harmonics"] > score["half-integer"]
+
+
+def test_registered_rule_is_applied_as_frozen():
+    c = H["cle8"]
+    assert H["k_star"] == pytest.approx(30.99248336, abs=1e-8)
+    assert c["new_spectra"] == 62 and c["threshold"] == pytest.approx(0.05 / 124)
+    want = [n for n, r in c["rows"].items() if n not in core.FIRST17 and U[n]["stable"] and r["p_free"] < c["threshold"]]
+    assert sorted(c["eligible"]) == sorted(want) == []
+
+
+def test_classification_follows_from_the_numbers():
+    h = H["harmonic"]
+    assert h["p_global"] >= 0.01 and not H["cle8"]["supports"]
+    assert json.loads((HERE / "summary.json").read_text())["supported"] == []
+    assert h["power"]["full map"] < 0.8
+    assert H["classification"] == "INSUFFICIENT_EVIDENCE"
+
+
+def test_audit_covers_every_spectrum_in_double_precision():
+    assert set(U) == set(RES)
+    b = [x for u in U.values() for x in u["bins"]]
+    assert all(x["finite"] for x in b)
+    assert max(x["max_abs_difference"] for x in b) < 0.02
+    assert sum(x["k"] != x["canonical_k"] for x in b) == 1
+
+
+@needs_compiler
+def test_singular_fits_are_never_selected():
+    """Er I and Mo II have simulated subsets that no frequency can fit."""
+    (HERE / "build").mkdir(exist_ok=True)
+    S = core.setup(core.load("Mo_II"))
+    st, k, _ = core.Battery(S).run(core.cox160(S, np.random.default_rng(5), 1000, *RES["Mo_II"]["cox_settings"][0][1:]))
+    assert np.isfinite(st).all() and np.isfinite(k).all()

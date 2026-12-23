@@ -1,0 +1,47 @@
+{
+ "name": "Al_II",
+ "lines": 644,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 52.13205282112845,
+   "dD": 53.28174208661186,
+   "sigma_k": 0.36584633853541604,
+   "dispersion": 3.8319756996498677,
+   "max_abs_difference": 0.00035000976638244197,
+   "canonical_k": 52.13205282112845,
+   "finite": true,
+   "min_dD": 0.014392146203226036,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 52.06842737094838,
+   "dD": 53.409726401607024,
+   "sigma_k": 0.34993997599039517,
+   "dispersion": 3.9456093671710644,
+   "max_abs_difference": 0.0005315312625224777,
+   "canonical_k": 52.06842737094838,
+   "finite": true,
+   "min_dD": 0.008785045176790584,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 52.13205282112845,
+   "dD": 51.557021663684566,
+   "sigma_k": 0.36584633853541604,
+   "dispersion": 3.904887511412326,
+   "max_abs_difference": 0.00032208921102494514,
+   "canonical_k": 52.13205282112845,
+   "finite": true,
+   "min_dD": 0.053889278966890344,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": true
+}

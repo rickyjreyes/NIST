@@ -1,0 +1,31 @@
+{
+ "spectrum": "Fe II",
+ "region_per_cm": [
+  50000.0,
+  100000.0
+ ],
+ "k": 31.3265306122449,
+ "phi_ln": -0.7256326815113608,
+ "A": 0.2613058343497719,
+ "bin_width_ln": 0.013547543524865091,
+ "cox": [
+  0.40000000000000013,
+  0.07
+ ],
+ "statistic": "2 log likelihood ratio of the frozen harmonic against the 6-bin smoothed baseline",
+ "decision": "supported if the statistic is positive and p < 0.05 against 10,000 Cox simulations; otherwise not supported",
+ "minimum_lines": 1000,
+ "status": "frozen; no Fe II line beyond 50,000 per cm has been downloaded or examined",
+ "crests_per_cm": [
+  51739.8,
+  63231.3,
+  77274.9,
+  94437.7
+ ],
+ "power": {
+  "500": 0.64625,
+  "1000": 0.69075,
+  "2000": 0.729,
+  "4000": 0.72075
+ }
+}

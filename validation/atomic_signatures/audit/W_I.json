@@ -1,0 +1,47 @@
+{
+ "name": "W_I",
+ "lines": 6840,
+ "tier": "A",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 16.724489795918366,
+   "dD": 21.48401055147208,
+   "sigma_k": 0.6044417767106847,
+   "dispersion": 1.349803286771565,
+   "max_abs_difference": 6.123515268185997e-05,
+   "canonical_k": 16.724489795918366,
+   "finite": true,
+   "min_dD": 0.008244102287670318,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 73.31932773109243,
+   "dD": 14.370158699260795,
+   "sigma_k": 0.6203481392556967,
+   "dispersion": 1.1431759823969618,
+   "max_abs_difference": 1.3726245803979964e-05,
+   "canonical_k": 73.31932773109243,
+   "finite": true,
+   "min_dD": 0.0002586009964490049,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 73.38295318127251,
+   "dD": 16.025467935338522,
+   "sigma_k": 0.5249099639855928,
+   "dispersion": 0.9362473688085784,
+   "max_abs_difference": 1.3869662939924865e-05,
+   "canonical_k": 73.38295318127251,
+   "finite": true,
+   "min_dD": 0.0009077500533077131,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

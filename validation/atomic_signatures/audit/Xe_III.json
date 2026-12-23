@@ -1,0 +1,47 @@
+{
+ "name": "Xe_III",
+ "lines": 922,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 30.626650660264104,
+   "dD": 16.094964355735925,
+   "sigma_k": 0.6362545018007211,
+   "dispersion": 1.01015515648771,
+   "max_abs_difference": 0.00011713037779459423,
+   "canonical_k": 30.626650660264104,
+   "finite": true,
+   "min_dD": 0.004173527784818448,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 30.75390156062425,
+   "dD": 11.375358515415181,
+   "sigma_k": 0.7316926770708285,
+   "dispersion": 0.9892168220909893,
+   "max_abs_difference": 0.00016215765509386415,
+   "canonical_k": 30.75390156062425,
+   "finite": true,
+   "min_dD": 0.001976186672245279,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 51.08223289315726,
+   "dD": 9.445616306835541,
+   "sigma_k": 1.2088835534213693,
+   "dispersion": 0.9149793017931912,
+   "max_abs_difference": 0.0001696240059922971,
+   "canonical_k": 51.08223289315726,
+   "finite": true,
+   "min_dD": 0.008869160569987223,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

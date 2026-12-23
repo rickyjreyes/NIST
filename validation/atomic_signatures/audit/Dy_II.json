@@ -1,0 +1,47 @@
+{
+ "name": "Dy_II",
+ "lines": 421,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 65.7797118847539,
+   "dD": 12.091738490622989,
+   "sigma_k": 1.1770708283313311,
+   "dispersion": 0.9055543346618049,
+   "max_abs_difference": 0.0012685995961794205,
+   "canonical_k": 65.7797118847539,
+   "finite": true,
+   "min_dD": 0.00015495825049525083,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 66.09783913565425,
+   "dD": 10.312275842360975,
+   "sigma_k": 1.5270108043217263,
+   "dispersion": 0.8282238281731907,
+   "max_abs_difference": 0.0004294509898676857,
+   "canonical_k": 66.09783913565425,
+   "finite": true,
+   "min_dD": 0.00011423206758534022,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 65.93877551020408,
+   "dD": 8.662577446374602,
+   "sigma_k": 1.7178871548619483,
+   "dispersion": 0.9174582178840026,
+   "max_abs_difference": 0.0001973008310791613,
+   "canonical_k": 65.93877551020408,
+   "finite": true,
+   "min_dD": 1.101074214247306e-05,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": true
+}

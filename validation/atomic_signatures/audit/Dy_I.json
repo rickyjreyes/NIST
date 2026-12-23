@@ -1,0 +1,47 @@
+{
+ "name": "Dy_I",
+ "lines": 230,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 51.9093637454982,
+   "dD": 12.927096856429609,
+   "sigma_k": 1.1293517406962792,
+   "dispersion": 1.3601823131973276,
+   "max_abs_difference": 0.00023272850611366636,
+   "canonical_k": 51.9093637454982,
+   "finite": true,
+   "min_dD": 0.05600886339245723,
+   "float32_nonfinite": 0.002,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 52.03661464585834,
+   "dD": 12.0374299416948,
+   "sigma_k": 1.1452581032412965,
+   "dispersion": 1.2118000505450606,
+   "max_abs_difference": 0.00019569613077941028,
+   "canonical_k": 52.03661464585834,
+   "finite": true,
+   "min_dD": 0.001143314448580576,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 64.79351740696278,
+   "dD": 11.244388684384615,
+   "sigma_k": 1.2088835534213658,
+   "dispersion": 1.0888782232557292,
+   "max_abs_difference": 0.0003113340636549111,
+   "canonical_k": 64.79351740696278,
+   "finite": true,
+   "min_dD": 0.004119574616254703,
+   "float32_nonfinite": 0.01,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}
