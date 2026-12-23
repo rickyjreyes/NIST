@@ -24,10 +24,11 @@ def num(s):
 
 def raw(name):
     L = etv.canon.read_nist_csv(FS / "data" / "raw" / f"{name}.csv.gz")
+    L = L[~L["wn(cm-1)"].astype(str).str.startswith("wn(")]  # NIST repeats the header where vacuum changes to air wavelengths
     for c in TEXT:
         if c not in L:
             L[c] = ""
-    return L.fillna("")
+    return L.astype(object).fillna("").reset_index(drop=True)
 
 
 def lines(name, window="full"):
@@ -107,7 +108,7 @@ def main():
         T = pd.DataFrame(list(ex.map(row, M)))
     seen = set(names())
     T.insert(1, "catalogued", [M[n]["catalogued"] for n in T.spectrum])
-    T.insert(2, "retrieved", [M[n]["rows"] for n in T.spectrum])
+    T.insert(2, "retrieved", T.pop("rows"))
     T.insert(3, "scanned_before", [n in seen for n in T.spectrum])
     T["not_retrieved"] = T.catalogued - T.retrieved
     T = T.sort_values("catalogued", ascending=False, kind="stable")

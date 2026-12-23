@@ -48,7 +48,7 @@ def main():
             continue
         with open(RAW / f"{n}.csv.gz", "wb") as f, gzip.GzipFile(fileobj=f, mode="wb", mtime=0, filename="") as z:
             z.write(r.stdout)
-        rows = sum(1 for _ in csv.reader(io.StringIO(r.stdout.decode("utf-8", "replace")))) - 1
+        rows = sum(1 for q in csv.reader(io.StringIO(r.stdout.decode("utf-8", "replace"))) if q and not q[0].startswith(("obs_wl", "ritz_wl")))
         M[n] = dict(spectrum=v.spectrum, catalogued=int(v.lines), rows=rows, bytes=len(r.stdout), sha256=hashlib.sha256(r.stdout).hexdigest(), retrieved=datetime.now(timezone.utc).isoformat(timespec="seconds"), url=u)
         mf.write_text(json.dumps(M, indent=1) + "\n")
         if i % 20 == 0:
