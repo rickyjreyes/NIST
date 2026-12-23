@@ -1,4 +1,5 @@
 """Raw NIST files to clean line lists, with every exclusion counted. python fs_data.py writes inventory.csv and inventory_small.csv."""
+import csv
 import json
 import re
 import sys
@@ -81,6 +82,16 @@ def lines(name, window="full"):
     L = L[w].reset_index(drop=True)
     L["source"] = L["line_ref"].astype(str).str.split(",").str[0].str.strip()
     return L, n
+
+
+def ionization():
+    """Ground states and ionization energies of all ions, H to U (data/ionization_energies.csv, from NIST)."""
+    d, cl = {}, lambda s: s.strip('="[]() ')
+    for w in csv.reader(open(FS / "data" / "ionization_energies.csv")):
+        if len(w) > 9 and cl(w[0]).isdigit():
+            e = cl(w[9])
+            d[cl(w[1]).replace(" ", "_")] = dict(Z=int(cl(w[0])), charge=int(cl(w[2]).strip("+")), seq=cl(w[4]), conf=cl(w[5]), level=w[6].strip('="'), ie=float(e) if e else np.nan)
+    return d
 
 
 def terms(L):

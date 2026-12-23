@@ -1,0 +1,52 @@
+{
+ "spectra_done": 121,
+ "spectra_eligible": 255,
+ "lines_analysed": 189654,
+ "lines_catalogued": 205164,
+ "simulated_spectra": 7376000,
+ "rejected_trials": 0,
+ "audited_trials": 94200,
+ "audit_mismatches": 0,
+ "stable": 55,
+ "at_edge": 3,
+ "verdicts": {
+  "NOT_DISTINGUISHED_FROM_CLUMPING": 116,
+  "CANDIDATE": 5
+ },
+ "below_05": 13,
+ "below_01": 5,
+ "above_sigma": {
+  "cox": {
+   "3": 2,
+   "4": 0,
+   "5": 0
+  },
+  "levels": {
+   "3": 20,
+   "4": 0,
+   "5": 0
+  },
+  "sources": {
+   "3": 90,
+   "4": 0,
+   "5": 0
+  },
+  "poisson": {
+   "3": 93,
+   "4": 0,
+   "5": 0
+  },
+  "resmooth": {
+   "3": 101,
+   "4": 0,
+   "5": 0
+  }
+ },
+ "adequate": {
+  "cox": 106,
+  "levels": 49,
+  "sources": 10,
+  "poisson": 12
+ },
+ "near_k_star": 3
+}

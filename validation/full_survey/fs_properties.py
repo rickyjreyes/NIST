@@ -12,13 +12,12 @@ import numpy as np
 import pandas as pd
 from scipy.stats import norm, rankdata
 
-from fs_data import arrays, lines, terms
+from fs_data import arrays, ionization, lines, terms
 from fs_engine import FS
 from fs_prospective import pc
 from hp_engine import names
 from config import SHELL, bare, describe, num as number
 from relations import holm
-from run import ionization
 
 g = np.random.default_rng(20261226)
 PHYS = ["Z", "mass", "charge", "electrons", "valence_electrons", "open_shell", "orbital_l", "S", "L", "J", "ionization_energy", "fine_structure", "levels", "level_density", "lines_per_level", "arrays_effective", "configurations_effective", "listed_share", "forbidden_share"]
@@ -106,6 +105,18 @@ def correlate(a, b, n=20000):
     return float(o), float((np.sum(np.abs(z) >= abs(o) - 1e-12) + 1) / (n + 1))
 
 
+def controlled(v, x, y):
+    """Rank correlation with line count and window length removed."""
+    r = np.column_stack([rankdata(v[c]) for c in (x, y, "lines", "decades")])
+    Z = np.column_stack([np.ones(len(r)), r[:, 2:]])
+    a, b = (r[:, i] - Z @ np.linalg.lstsq(Z, r[:, i], rcond=None)[0] for i in (0, 1))
+    q = np.sqrt((a @ a) * (b @ b))
+    if q < 1e-9:
+        return np.nan, np.nan
+    z = np.array([a @ g.permutation(b) for _ in range(20000)]) / q
+    return float(a @ b / q), float((np.sum(np.abs(z) >= abs(a @ b / q)) + 1) / 20001)
+
+
 def closeness(T, key, col, tol):
     """Pairs that share key: share with col within tol, and the mean difference, against shuffled values."""
     T = T.dropna(subset=[col])
@@ -127,6 +138,9 @@ def main():
     T["unseen"] = [n not in seen for n in T.spectrum]
     T = T.sort_values(["Z", "charge"])
     T.to_csv(FS / "properties.csv", index=False, float_format="%.6g")
+    tw = {p.stem: json.loads(p.read_text())["twins"] for p in (FS / "twins").glob("*.json")}  # the same correlations in spectra without a wave
+    W = pd.concat([T[T.spectrum.isin(tw)].assign(**{c: [f(tw[n][i]) for n in T.spectrum if n in tw] for c, f in (("k", lambda q: q["k"]), ("stable", lambda q: q["stable"]), ("amplitude", lambda q: q["amplitude"]), ("agreement_200", lambda q: q.get("agreement_200", np.nan)), ("evidence", lambda q: float(norm.isf(np.clip(q["p_scan"], 1e-9, 1 - 1e-9)))))}) for i in (0, 1)]) if tw else T.iloc[:0]
+    W = W[W.lines >= 200]
     T = T[T.lines >= 200]
     R = []
     for y in OUT:
@@ -135,9 +149,13 @@ def main():
             v = Q[[x, y, "lines"]].dropna() if x != "lines" else Q[[x, y]].dropna()
             if len(v) >= 30:
                 rho, p = correlate(v[x].to_numpy(float), v[y].to_numpy(float))
-                R.append(dict(outcome=y, property=x, kind="physical" if x in PHYS else "catalogue", spectra=len(v), rho=rho, p=p))
+                r2, p2 = controlled(Q[list(dict.fromkeys([x, y, "lines", "decades"]))].dropna(), x, y) if x not in ("lines", "decades", "line_density") else (np.nan, np.nan)
+                w = (W[W.stable.astype(bool)] if y == "k" else W)[[x, y]].dropna().astype(float)
+                R.append(dict(outcome=y, property=x, kind="physical" if x in PHYS else "catalogue", spectra=len(v), rho=rho, p=p, rho_controlled=r2, p_controlled=p2, rho_twins=float(np.corrcoef(rankdata(w[x]), rankdata(w[y]))[0, 1]) if len(w) >= 30 and w[x].nunique() > 1 else np.nan))
     R = pd.DataFrame(R)
     R["p_holm"] = holm(R.p.to_numpy())
+    ok = R.p_controlled.notna()
+    R.loc[ok, "p_controlled_holm"] = holm(R.p_controlled[ok].to_numpy())
     R.sort_values("p").to_csv(FS / "correlations.csv", index=False, float_format="%.4g")
     s = T[T.stable]
     rel = {}

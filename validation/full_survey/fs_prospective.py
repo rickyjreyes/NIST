@@ -8,9 +8,9 @@ import numpy as np
 import pandas as pd
 from scipy.stats import norm, rankdata
 
+from fs_data import ionization
 from fs_engine import FS, K_STAR
 from hp_engine import names
-from run import ionization
 
 FLIPS = 100_000
 g = np.random.default_rng(20261225)
