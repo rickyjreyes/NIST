@@ -1,0 +1,74 @@
+[
+ {
+  "species": "Fe_II",
+  "reference": "L18349c139",
+  "window": [
+   6197.619685,
+   48371.464049999995
+  ],
+  "lines_dominant": 5537,
+  "lines_other": 3399,
+  "amplitude_dominant": 0.34979661270141404,
+  "amplitude_other": 0.1347847973621365,
+  "phase_difference_deg": -21.432947003760077,
+  "difference": 0.229675726426647,
+  "random_median": 0.19742856206700626,
+  "p": 0.05297351324337831
+ },
+ {
+  "species": "Co_I",
+  "note": "fewer than 150 lines in one part"
+ },
+ {
+  "species": "Cu_II",
+  "reference": "L869c171",
+  "window": [
+   9173.0267475,
+   49401.18045
+  ],
+  "lines_dominant": 1510,
+  "lines_other": 320,
+  "amplitude_dominant": 0.23974643676686128,
+  "amplitude_other": 0.6456576281231501,
+  "phase_difference_deg": 63.22950134374203,
+  "difference": 0.5787124052323424,
+  "random_median": 0.38543404476845805,
+  "p": 0.0004997501249375312
+ },
+ {
+  "species": "Ag_II",
+  "note": "fewer than 150 lines in one part"
+ },
+ {
+  "species": "Co_II",
+  "reference": "L9429c118",
+  "window": [
+   10050.85625,
+   48011.3625
+  ],
+  "lines_dominant": 1902,
+  "lines_other": 432,
+  "amplitude_dominant": 0.4721938007055999,
+  "amplitude_other": 0.6645399134772252,
+  "phase_difference_deg": -54.609272247162906,
+  "difference": 0.5487402934088208,
+  "random_median": 0.5260168744292191,
+  "p": 0.303848075962019
+ },
+ {
+  "species": "Ti_I",
+  "reference": "L10989",
+  "window": [
+   5058.602199999999,
+   41489.047900000005
+  ],
+  "lines_dominant": 2915,
+  "lines_other": 529,
+  "amplitude_dominant": 0.1532201768828834,
+  "amplitude_other": 0.8835019934944686,
+  "phase_difference_deg": -16.190862908476614,
+  "difference": 0.737597182235131,
+  "random_median": 0.4543454905342699,
+  "p": 0.0004997501249375312
+ }
+]
