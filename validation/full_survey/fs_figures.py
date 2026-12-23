@@ -149,7 +149,7 @@ def predictions(T):
     for d in U:
         c = np.load(FS / "curves" / f"{d['spectrum']}.npz")
         Y.append(np.where(ks >= d["k_min"], z_of(np.interp(ks, c["k_coarse"], c["p_cox"])), np.nan))
-    m = pd.DataFrame(Y).groupby([d["electrons"] for d in U]).mean().mean().to_numpy()
+    m = pd.DataFrame(Y).groupby(np.array([d["electrons"] for d in U])).mean().mean().to_numpy()
     axs[0].plot(ks, m, color=BLUE, lw=2)
     axs[0].axvline(K_STAR, color=ORANGE, lw=1.6)
     axs[0].annotate("k* = 30.99", (K_STAR, m.max()), (5, -4), textcoords="offset points", fontsize=9.5)

@@ -65,7 +65,7 @@ def main():
     for d in V:
         c = np.load(FS / "curves" / f"{d['spectrum']}.npz")
         J.append(np.where(ks >= d["k_min"], z_of(np.interp(ks, c["k_coarse"], c["p_cox"])), np.nan))
-    m = pd.DataFrame(J).groupby([d["electrons"] for d in V]).mean().mean().to_numpy()
+    m = pd.DataFrame(J).groupby(np.array([d["electrons"] for d in V])).mean().mean().to_numpy()
     star = float(np.interp(K_STAR, ks, m))
     P1 |= dict(joint_score_at_k_star=star, share_of_other_frequencies_below=float((m[np.abs(ks - K_STAR) > 1.5] < star).mean()), best_joint_frequency=float(ks[m.argmax()]))
     P1["passes"] = bool(P1["p"] < .01 and P1["share_of_other_frequencies_below"] >= .95)

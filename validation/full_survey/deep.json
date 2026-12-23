@@ -1,0 +1,20 @@
+{
+ "Pt_VI": {
+  "cox": {
+   "trials": 200000,
+   "scan": 105,
+   "own": 69,
+   "star": 149750,
+   "invalid": 0
+  }
+ },
+ "Pt_VII": {
+  "cox": {
+   "trials": 200000,
+   "scan": 3,
+   "own": 2,
+   "star": 22667,
+   "invalid": 0
+  }
+ }
+}
