@@ -14,7 +14,6 @@ from pathlib import Path
 environ.setdefault("OMP_NUM_THREADS", "1")
 environ.setdefault("OPENBLAS_NUM_THREADS", "1")
 import numpy as np  # noqa: E402
-from scipy.signal import lfilter  # noqa: E402
 
 HP = Path(__file__).resolve().parent
 CS, SIG = HP.parent / "configuration_selection", HP.parent / "atomic_signatures"
@@ -140,9 +139,8 @@ class Target:
 
 def cox(envelope, cell, g, T, s, L):
     """Log-Gaussian Cox counts. Poisson counts of the 15 cells of a bin add up to one Poisson count of the summed rate."""
-    rho = np.exp(-cell / L)
-    e = g.standard_normal((T, alt_nulls.FINE))
-    e[:, 1:] *= s * np.sqrt(1 - rho * rho)
-    e[:, 0] *= s
-    lam = np.exp(lfilter([1.0], [1.0, -rho], e, axis=1) - .5 * s * s) * envelope
-    return g.poisson(lam.reshape(T, B, -1).sum(2)).astype(float)
+    e, lam = g.standard_normal((T, alt_nulls.FINE)), np.empty((T, B))
+    v = lambda a: a.ctypes.data_as(ctypes.c_void_p)
+    env = np.ascontiguousarray(envelope, float)
+    lib().cox_rates(T, alt_nulls.FINE, B, v(e), v(env), ctypes.c_double(np.exp(-cell / L)), ctypes.c_double(s), v(lam))
+    return g.poisson(lam).astype(float)

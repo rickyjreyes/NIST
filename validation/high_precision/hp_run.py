@@ -12,6 +12,7 @@ from multiprocessing import get_context
 from hp_engine import *  # noqa: F403
 
 N = 20_000_000
+SAVE = float(os.environ.get("HP_SAVE", 60))
 AUDIT = 100  # every 100th batch is scanned at all frequencies
 EDGES = np.append(np.arange(0, 2000, .5), np.inf)
 _W = {}
@@ -36,11 +37,11 @@ def batch(b):
 
 
 def run(name, null, n, workers):
-    out = HP / "runs" / f"{name}_{null}.json"
+    out = HP / ("runs" if n == N else "state/short") / f"{name}_{null}.json"
     if out.exists():
         return
     st = HP / "state" / f"{name}_{null}_{n}.npz"
-    st.parent.mkdir(exist_ok=True), out.parent.mkdir(exist_ok=True)
+    out.parent.mkdir(parents=True, exist_ok=True), st.parent.mkdir(exist_ok=True)
     nb = n // BATCH
     assert nb * BATCH == n
     s = dict(raw=np.full((nb, 5), -9, np.int64), hm=np.zeros(len(EDGES) - 1, np.int64), hf=np.zeros(len(EDGES) - 1, np.int64), mx=np.zeros(()), sha=np.full(nb, "", "U64"), sec=np.zeros(()))
@@ -62,7 +63,7 @@ def run(name, null, n, workers):
             s["hm"] += hm
             s["hf"] += hf
             s["mx"] = np.maximum(s["mx"], mx)
-            if time.time() - last > 60:
+            if time.time() - last > SAVE:
                 save()
                 last = time.time()
     save()
