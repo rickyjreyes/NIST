@@ -1,8 +1,8 @@
 """Blind predictions, PROTOCOL.md section 6.
 
-python predict.py freeze     write predictions/blind_targets.json (before any target is downloaded)
-python predict.py tune       Cox background and best k of every downloaded target
-python predict.py evaluate   one evaluation; writes blind_result.json
+python blind.py freeze     write predictions/blind_targets.json (before any target is downloaded)
+python blind.py tune       Cox background and best k of every downloaded target
+python blind.py evaluate   one evaluation; writes blind_result.json
 """
 import hashlib
 
