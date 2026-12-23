@@ -1,0 +1,52 @@
+{
+ "unseen": 148,
+ "P1_universal_frequency": {
+  "mean": 0.07195414902886822,
+  "clusters": 56,
+  "spectra": 147,
+  "p": 0.2943070569294307,
+  "joint_score_at_k_star": 0.11578108146258936,
+  "share_of_other_frequencies_below": 0.6260869565217392,
+  "best_joint_frequency": 17.0,
+  "passes": false
+ },
+ "P2_own_note_continues": {
+  "mean": 0.07437515147113741,
+  "clusters": 28,
+  "spectra": 35,
+  "p": 0.33305666943330564,
+  "passes": false,
+  "below_05": 0
+ },
+ "P3_more_than_clumping": {
+  "mean": 0.23308333836540926,
+  "clusters": 57,
+  "spectra": 148,
+  "p": 0.034249657503424964,
+  "passes": false,
+  "below_05": 14,
+  "below_01": 5
+ },
+ "P4_isoelectronic_curves": {
+  "spectra": 93,
+  "pairs": 150,
+  "mean_correlation": 0.11839394842922477,
+  "shuffled": 0.04919252945647785,
+  "p": 9.999000099990002e-05,
+  "passes": true
+ },
+ "P5_interference_amplitude": {
+  "spectra": 128,
+  "partial_rank_correlation": 0.5671487856323717,
+  "p": 4.999750012499375e-05,
+  "median_ratio": 0.9150985431435401,
+  "scatter_ln": 0.3132567991265454,
+  "passes": true
+ },
+ "P5b_which_spectra_are_coherent": {
+  "spectra": 63,
+  "partial_rank_correlation": 0.37304695370231905,
+  "p": 0.0014499275036248187,
+  "passes": true
+ }
+}
