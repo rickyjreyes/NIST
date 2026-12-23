@@ -333,7 +333,7 @@ def platinum(T):
         grid(ax)
     axs[-1].set_xticks(np.log([5e4, 1e5, 2e5, 3e5]), ["50,000", "100,000", "200,000", "300,000"])
     axs[-1].set_xlabel("wavenumber (1/cm, logarithmic)")
-    axs[0].legend(handles=[line(AQUA, "6s to 6p", lw=6), line(BLUE, "5d to 6p", lw=6), line(ORANGE, "crests of the fitted wave", lw=1.6)], frameon=False, ncol=3, fontsize=9, loc="lower right", bbox_to_anchor=(1, 1.0))
+    axs[0].legend(handles=[line(AQUA, "6s to 6p", lw=6), line(BLUE, "5d to 6p", lw=6), line(ORANGE, "crests of the fitted wave", lw=1.6)], frameon=False, fontsize=9, loc="center right")
     title(fig, "The strongest signals of the survey are ordinary platinum shells", "Each spectrum has only two groups of lines; the first is double. The wave marks their spacing, over fewer than five cycles.")
     save(fig, "fig11_platinum")
 
