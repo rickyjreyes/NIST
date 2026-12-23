@@ -1,0 +1,248 @@
+[
+ {
+  "species": "Fe_II",
+  "lines": 9447,
+  "levels": 968,
+  "with_levels": 1.0,
+  "observed_at_k": 315.72766060372834,
+  "sets": {
+   "listed": {
+    "pairs": 9447,
+    "drawn": 9447,
+    "best_k_all": 31.3265306122449,
+    "median_at_k": 315.6020006888052,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 1.0
+   },
+   "E1 allowed": {
+    "pairs": 63318,
+    "drawn": 9447,
+    "best_k_all": 23.88235294117647,
+    "median_at_k": 11.618923327736912,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 0.03
+   },
+   "parity change, any J": {
+    "pairs": 144513,
+    "drawn": 9447,
+    "best_k_all": 23.373349339735892,
+    "median_at_k": 10.935637229395244,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 0.0135
+   },
+   "any pair": {
+    "pairs": 284360,
+    "drawn": 9447,
+    "best_k_all": 17.23349339735894,
+    "median_at_k": 5.746341242959551,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 0.0185
+   }
+  }
+ },
+ {
+  "species": "Co_I",
+  "lines": 397,
+  "levels": 100,
+  "with_levels": 0.8513853904282116,
+  "observed_at_k": 55.966033075071024,
+  "sets": {
+   "listed": {
+    "pairs": 338,
+    "drawn": 338,
+    "best_k_all": 48.28271308523409,
+    "median_at_k": 52.26650311037843,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 1.0
+   },
+   "E1 allowed": {
+    "pairs": 979,
+    "drawn": 397,
+    "best_k_all": 57.38115246098439,
+    "median_at_k": 3.0033703376547374,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 0.0175
+   },
+   "parity change, any J": {
+    "pairs": 1774,
+    "drawn": 397,
+    "best_k_all": 49.90516206482593,
+    "median_at_k": 1.9526603501380349,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 0.07
+   },
+   "any pair": {
+    "pairs": 2654,
+    "drawn": 397,
+    "best_k_all": 50.032412965186076,
+    "median_at_k": 1.515321171212136,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 0.048
+   }
+  }
+ },
+ {
+  "species": "Cu_II",
+  "lines": 1871,
+  "levels": 361,
+  "with_levels": 1.0,
+  "observed_at_k": 59.42738598803622,
+  "sets": {
+   "listed": {
+    "pairs": 1871,
+    "drawn": 1871,
+    "best_k_all": 29.735894357743096,
+    "median_at_k": 59.42738598803622,
+    "share_reaching_observed": 1.0,
+    "share_best_within_1": 1.0
+   },
+   "E1 allowed": {
+    "pairs": 9466,
+    "drawn": 1871,
+    "best_k_all": 35.14405762304922,
+    "median_at_k": 6.533216346627468,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 0.019
+   },
+   "parity change, any J": {
+    "pairs": 18583,
+    "drawn": 1871,
+    "best_k_all": 47.5828331332533,
+    "median_at_k": 7.225092704992223,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 0.027
+   },
+   "any pair": {
+    "pairs": 34477,
+    "drawn": 1871,
+    "best_k_all": 34.603241296518604,
+    "median_at_k": 6.16285785284494,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 0.059
+   }
+  }
+ },
+ {
+  "species": "Ag_II",
+  "lines": 304,
+  "levels": 87,
+  "with_levels": 0.993421052631579,
+  "observed_at_k": 17.58786085262564,
+  "sets": {
+   "listed": {
+    "pairs": 300,
+    "drawn": 300,
+    "best_k_all": 29.54501800720288,
+    "median_at_k": 17.15513186755819,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 1.0
+   },
+   "E1 allowed": {
+    "pairs": 641,
+    "drawn": 304,
+    "best_k_all": 60.339735894357744,
+    "median_at_k": 1.7620310027316777,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 0.0
+   },
+   "parity change, any J": {
+    "pairs": 1100,
+    "drawn": 304,
+    "best_k_all": 60.562424969987994,
+    "median_at_k": 1.7089136800677425,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 0.0005
+   },
+   "any pair": {
+    "pairs": 1799,
+    "drawn": 304,
+    "best_k_all": 46.978391356542616,
+    "median_at_k": 2.2197294255112707,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 0.029
+   }
+  }
+ },
+ {
+  "species": "Co_II",
+  "lines": 2450,
+  "levels": 460,
+  "with_levels": 1.0,
+  "observed_at_k": 327.15317281327935,
+  "sets": {
+   "listed": {
+    "pairs": 2448,
+    "drawn": 2448,
+    "best_k_all": 30.24489795918367,
+    "median_at_k": 328.36846732740804,
+    "share_reaching_observed": 1.0,
+    "share_best_within_1": 1.0
+   },
+   "E1 allowed": {
+    "pairs": 13909,
+    "drawn": 2450,
+    "best_k_all": 13.447779111644657,
+    "median_at_k": 5.847645327264707,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 0.046
+   },
+   "parity change, any J": {
+    "pairs": 30514,
+    "drawn": 2450,
+    "best_k_all": 13.288715486194477,
+    "median_at_k": 7.303055667554792,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 0.073
+   },
+   "any pair": {
+    "pairs": 62649,
+    "drawn": 2450,
+    "best_k_all": 17.519807923169267,
+    "median_at_k": 5.457023180479804,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 0.154
+   }
+  }
+ },
+ {
+  "species": "Ti_I",
+  "lines": 3551,
+  "levels": 523,
+  "with_levels": 1.0,
+  "observed_at_k": 104.74181553792342,
+  "sets": {
+   "listed": {
+    "pairs": 3549,
+    "drawn": 3549,
+    "best_k_all": 39.05702280912365,
+    "median_at_k": 104.63355433716707,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 1.0
+   },
+   "E1 allowed": {
+    "pairs": 21394,
+    "drawn": 3551,
+    "best_k_all": 39.311524609843936,
+    "median_at_k": 26.054170991804405,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 0.7855
+   },
+   "parity change, any J": {
+    "pairs": 44637,
+    "drawn": 3551,
+    "best_k_all": 39.59783913565426,
+    "median_at_k": 23.777905799790567,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 0.736
+   },
+   "any pair": {
+    "pairs": 92732,
+    "drawn": 3551,
+    "best_k_all": 39.56602641056423,
+    "median_at_k": 10.472542085907957,
+    "share_reaching_observed": 0.0,
+    "share_best_within_1": 0.2875
+   }
+  }
+ }
+]
