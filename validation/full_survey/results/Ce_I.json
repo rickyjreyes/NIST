@@ -1,0 +1,203 @@
+{
+ "spectrum": "Ce_I",
+ "lines": 199,
+ "catalogue": {
+  "rows": 209,
+  "with_observed_wavelength": 209,
+  "with_ritz_wavelength": 209,
+  "with_both": 209,
+  "ritz_only": 0,
+  "median_abs_difference_ppm": 0.6884553609420863,
+  "with_uncertainty": 0,
+  "median_uncertainty_ppm": NaN,
+  "with_intensity": 209,
+  "with_transition_probability": 67,
+  "forbidden": 0,
+  "with_configurations": 135,
+  "excluded_no_wavenumber": 0,
+  "excluded_same_wavenumber": 10,
+  "of_these_same_transition": 0,
+  "excluded_outside_window": 0,
+  "usable": 199
+ },
+ "window": [
+  11346.54,
+  27224.0
+ ],
+ "decades": 0.39999999999999997,
+ "bins": 64,
+ "k_min": 20.465645307627618,
+ "k": 32.85354141656663,
+ "k_by_bins": [
+  31.64465786314526,
+  32.85354141656663,
+  33.10804321728691
+ ],
+ "stable": false,
+ "at_edge": false,
+ "cycles": 4.815906010692269,
+ "k_68": [
+  30.881152460984392,
+  34.635054021608646
+ ],
+ "recurrence_ratio": 1.2107600966850192,
+ "peak": 26.038757441605558,
+ "peak_per_line": 0.13084802734475154,
+ "amplitude": 0.5252983447054055,
+ "phase": 2.080146187601859,
+ "dispersion": 1.0651779422818115,
+ "at_k_star": 25.071780456958425,
+ "peaks": [
+  {
+   "k": 32.85354141656663,
+   "height": 26.0388,
+   "width": 15.68367346938776,
+   "ratio": 1.0
+  },
+  {
+   "k": 71.88775510204081,
+   "height": 17.2564,
+   "width": 19.183073229291722,
+   "ratio": 2.1881280374173273
+  },
+  {
+   "k": 26.013805522208884,
+   "height": 16.6037,
+   "width": 20.32833133253301,
+   "ratio": 0.7918113055870208
+  },
+  {
+   "k": 39.693277310924366,
+   "height": 14.1815,
+   "width": 22.01440576230492,
+   "ratio": 1.208188694412979
+  },
+  {
+   "k": 65.04801920768307,
+   "height": 12.4875,
+   "width": 22.42797118847539,
+   "ratio": 1.9799393430043482
+  }
+ ],
+ "cox": [
+  0.6,
+  0.045
+ ],
+ "p_cox_averaged": 0.4390082929214845,
+ "labelled_terms": 0.7839195979899497,
+ "labelled_configurations": 0.6683417085427136,
+ "amplitude_interference": null,
+ "amplitude_random_lines": 0.23570127082174067,
+ "nulls": {
+  "cox": {
+   "adequacy": 10,
+   "adequate": true,
+   "trials": 2000,
+   "scan": 433,
+   "own": 155,
+   "star": 182,
+   "invalid": 0,
+   "audited": 200,
+   "mismatches": 0
+  },
+  "sources": {
+   "adequacy": 6,
+   "adequate": false,
+   "trials": 20000,
+   "scan": 0,
+   "own": 0,
+   "star": 0,
+   "invalid": 0,
+   "audited": 200,
+   "mismatches": 0
+  },
+  "poisson": {
+   "adequacy": 7,
+   "adequate": false,
+   "trials": 20000,
+   "scan": 0,
+   "own": 0,
+   "star": 0,
+   "invalid": 0,
+   "audited": 200,
+   "mismatches": 0
+  },
+  "resmooth": {
+   "adequacy": null,
+   "adequate": false,
+   "trials": 20000,
+   "scan": 0,
+   "own": 0,
+   "star": 0,
+   "invalid": 0
+  }
+ },
+ "holdout": {
+  "score": -19.09281488112207,
+  "k": [
+   34.28511404561824,
+   33.39435774309724,
+   33.521608643457384,
+   27.413565426170468
+  ],
+  "trials": 2000,
+  "exceed": 1145,
+  "p": 0.5727136431784108
+ },
+ "coherence": [],
+ "coherence_reference": {
+  "n": 99,
+  "agreement": 0.15,
+  "clumped_mean": 0.2551724137931034,
+  "clumped_catalogues": 29,
+  "p": 0.6333333333333333
+ },
+ "regions": {
+  "removed_block_k": [
+   31.994597839135654,
+   32.88535414165666,
+   33.45798319327731,
+   32.662665066026406,
+   32.9171668667467,
+   33.23529411764706,
+   31.61284513805522,
+   32.662665066026406
+  ],
+  "halves": [
+   {
+    "k": 27.668067226890756,
+    "amplitude": 0.2772777575187538,
+    "phase": 2.0754195491055896
+   },
+   {
+    "k": 73.19207683073229,
+    "amplitude": 0.6577815350621834,
+    "phase": 2.183177915883812
+   }
+  ],
+  "survives_removal": 1.0,
+  "phase_difference_halves_deg": 6.17409962361489
+ },
+ "injection": {
+  "0.15": {
+   "power_05": 0.04,
+   "power_01": 0.01,
+   "frequency_found": 0.11
+  },
+  "0.25": {
+   "power_05": 0.11,
+   "power_01": 0.01,
+   "frequency_found": 0.19
+  },
+  "0.4": {
+   "power_05": 0.16,
+   "power_01": 0.02,
+   "frequency_found": 0.41
+  }
+ },
+ "beyond": null,
+ "old_window": {
+  "lines": 199
+ },
+ "seconds": 18.7
+}
