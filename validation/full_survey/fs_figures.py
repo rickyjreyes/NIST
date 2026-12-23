@@ -6,7 +6,7 @@ from pathlib import Path
 FS = Path(__file__).resolve().parent
 sys.path[:0] = [str(FS.parent / "atomic_signatures")]
 import figures as base  # noqa: E402  (before core, which adds another figures.py to the path)
-from figures import BLUES, GRID, INK, MUTED, nice, plt, save, title  # noqa: E402
+from figures import BLUES, GRID, INK, MUTED, nice, plt, save  # noqa: E402
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 from scipy.stats import norm  # noqa: E402
@@ -18,6 +18,15 @@ base.F = FS / "figures"
 BLUE, ORANGE, AQUA, VIOLET, SOFT = "#257de0", "#f47230", "#00b894", "#6a4ce2", "#b9c3cf"
 J = lambda f: json.loads((FS / f).read_text())
 line = lambda c, l, **k: plt.Line2D([], [], color=c, label=l, **k)
+
+
+def title(fig, head, sub, *_):
+    """Heading and subtitle, a fixed distance above the highest axes and flush with the leftmost label."""
+    fig.canvas.draw()
+    b = [ax.get_tightbbox(fig.canvas.get_renderer()) for ax in fig.axes]
+    x, y, u = min(v.x0 for v in b) / fig.bbox.width, max(v.y1 for v in b) / fig.bbox.height, 1 / fig.get_figheight()
+    fig.text(x, y + .44 * u, head, fontsize=14, weight="bold", ha="left", va="bottom")
+    fig.text(x, y + .36 * u, sub, fontsize=9.5, color=MUTED, ha="left", va="top")
 
 
 def grid(ax, axis="y"):
@@ -76,10 +85,6 @@ def coherence(T):
         v = d["coherence"]
         if v and d["spectrum"] not in ("Fe_II", "Th_I"):
             axs[0].plot([c["n"] for c in v], [c["agreement"] for c in v], color=SOFT, lw=.8, alpha=.6, zorder=1)
-    med = {}
-    for d in T:
-        for c in d["coherence"]:
-            med.setdefault(c["n"], []).append(c["agreement"])
     for n, c, w in (("Fe_II", ORANGE, 2.6), ("Th_I", VIOLET, 2.6)):
         v = next(d for d in T if d["spectrum"] == n)["coherence"]
         axs[0].plot([q["n"] for q in v], [q["agreement"] for q in v], "o-", color=c, lw=w, ms=6, zorder=3)
@@ -98,7 +103,7 @@ def coherence(T):
     for a, b, n in x:
         if n in ("Fe_II", "Th_I"):
             axs[1].scatter([a], [b], s=60, color=ORANGE if n == "Fe_II" else VIOLET, zorder=4, edgecolor="white")
-            axs[1].annotate(nice(n), (a, b), (7, 3), textcoords="offset points", fontsize=10)
+            axs[1].annotate(nice(n), (a, b), (9, 12), textcoords="offset points", fontsize=10, bbox=dict(fc="white", ec="none", alpha=.75, pad=1))
     axs[1].set_xlim(0, 1)
     axs[1].set_ylim(-.02, 1.03)
     axs[1].set_xlabel("same test on clumped spectra without a wave")
@@ -186,12 +191,12 @@ def cell(z):
     for a, r in ((55, 6), (87, 7)):
         if z < a + 32:
             i = z - a
-            return (r, i + 1) if i < 2 else (r + 2.5, i + 2) if i < 16 else (r, i - 13 + 1)
+            return (r, i + 1) if i < 2 else (r + 2.3, i + 2) if i < 16 else (r, i - 13 + 1)
 
 
 def periodic(T):
     import matplotlib.colors as mc
-    fig, axs = plt.subplots(3, 1, figsize=(11.5, 17))
+    fig, axs = plt.subplots(3, 1, figsize=(11.5, 17), gridspec_kw=dict(hspace=.06))
     top = {}
     for d in sorted(T, key=lambda d: d["lines"]):
         if d["lines"] >= 200:
@@ -205,16 +210,16 @@ def periodic(T):
             v = f(d)
             col = BLUES(n(v)) if v is not None else "white"
             ink = "white" if v is not None and n(v) > .55 else INK
-            ax.add_patch(plt.Rectangle((c, -r), .94, .94, fc=col, ec=GRID, lw=.8, hatch=None if d["stable"] else "", ls="-"))
+            ax.add_patch(plt.Rectangle((c, -r), .94, .94, fc=col, ec=GRID, lw=.8))
             ax.text(c + .47, -r + .68, d["spectrum"].split("_")[0], ha="center", va="center", fontsize=9.5, color=ink, weight="bold")
             ax.text(c + .47, -r + .43, rom(d["spectrum"]), ha="center", va="center", fontsize=6.5, color=ink)
             ax.text(c + .47, -r + .18, fmt.format(v) if v is not None else "-", ha="center", va="center", fontsize=8, color=ink)
         ax.set_xlim(.9, 19.1)
-        ax.set_ylim(-9.7, .1)
+        ax.set_ylim(-9.4, .1)
         ax.set_aspect("equal")
         ax.axis("off")
         ax.set_title(t, fontsize=11.5, loc="left")
-    title(fig, "Periodic table of the survey", "Each element shows its spectrum with the most usable lines. Best frequencies jump between neighbours; they follow no row or column.", .92)
+    title(fig, "Periodic table of the survey", "Each element shows its spectrum with the most usable lines. Darker: larger. Frequencies fall on average with atomic number, but jump between neighbours.", .92)
     save(fig, "fig6_periodic")
 
 
@@ -224,8 +229,6 @@ def ions(T):
     fig, axs = plt.subplots(2, 1, figsize=(14.5, 9), sharex=True)
     for ax, (f, lo, hi, l) in zip(axs, ((lambda d: d["k"], 8, 80, "best frequency k"), (lambda d: d["amplitude"], 0, .8, "amplitude A"))):
         s = ax.scatter([d["Z"] for d in Q], [d["charge"] + 1 for d in Q], c=[f(d) for d in Q], cmap=BLUES, norm=mc.Normalize(lo, hi), marker="s", s=46, edgecolor=GRID, lw=.6)
-        for i in range(len(Q)):
-            pass
         ax.set_ylabel("ionization stage")
         ax.set_yticks([1, 2, 3, 4, 6, 8, 10, 12, 15, 18], ["I", "II", "III", "IV", "VI", "VIII", "X", "XII", "XV", "XVIII"])
         fig.colorbar(s, ax=ax, label=l, pad=.01)
@@ -308,9 +311,36 @@ def isoelectronic(T):
     save(fig, "fig10_isoelectronic")
 
 
+def platinum(T):
+    from fs_bumps import groups
+    from fs_data import lines
+    names = ["Pt_IV", "Pt_V", "Pt_VI", "Pt_VII", "Pt_VIII"]
+    D, B = {d["spectrum"]: d for d in T}, {r["spectrum"]: r for r in J("bumps.json")}
+    fig, axs = plt.subplots(5, 1, figsize=(9.6, 9.6), sharex=True, gridspec_kw=dict(hspace=.32))
+    e = np.linspace(np.log(4e4), np.log(3.8e5), 76)
+    for ax, n in zip(axs, names):
+        L, d = lines(n)[0], D[n]
+        low = np.array([".6s>" in g for g in groups(L)])
+        l = np.log(L["wavenumber_cm"].to_numpy())
+        a, b = np.histogram(l[low], e)[0], np.histogram(l[~low], e)[0]
+        ax.stairs(a, e, fill=True, color=AQUA, alpha=.75)
+        ax.stairs(a + b, e, baseline=a, fill=True, color=BLUE, alpha=.75)
+        c = (2 * np.pi * np.arange(-5, 60) - d["phase"]) / d["k"]
+        ax.vlines(c[(c > l[0]) & (c < l[-1])], 0, (a + b).max() * 1.12, color=ORANGE, lw=1.6)
+        ax.set_ylim(0, (a + b).max() * 1.12)
+        ax.set_ylabel("lines", fontsize=9)
+        ax.set_title(f"{nice(n)}:  k = {d['k']:.1f},  three to four smooth bumps give this k in {B[n]['double']['same_k']:.0%} of simulations", fontsize=9.5, loc="left")
+        grid(ax)
+    axs[-1].set_xticks(np.log([5e4, 1e5, 2e5, 3e5]), ["50,000", "100,000", "200,000", "300,000"])
+    axs[-1].set_xlabel("wavenumber (1/cm, logarithmic)")
+    axs[0].legend(handles=[line(AQUA, "6s to 6p", lw=6), line(BLUE, "5d to 6p", lw=6), line(ORANGE, "crests of the fitted wave", lw=1.6)], frameon=False, ncol=3, fontsize=9, loc="lower right", bbox_to_anchor=(1, 1.0))
+    title(fig, "The strongest signals of the survey are ordinary platinum shells", "Each spectrum has only two groups of lines; the first is double. The wave marks their spacing, over fewer than five cycles.")
+    save(fig, "fig11_platinum")
+
+
 def main():
     T = load()
-    todo = dict(significance=lambda: significance(T), response=lambda: response(T), coherence=lambda: coherence(T), interference=lambda: interference(T), predictions=lambda: predictions(T), periodic=lambda: periodic(T), ions=lambda: ions(T), correlations=correlations, calibration=calibration, isoelectronic=lambda: isoelectronic(T))
+    todo = dict(significance=lambda: significance(T), response=lambda: response(T), coherence=lambda: coherence(T), interference=lambda: interference(T), predictions=lambda: predictions(T), periodic=lambda: periodic(T), ions=lambda: ions(T), correlations=correlations, calibration=calibration, isoelectronic=lambda: isoelectronic(T), platinum=lambda: platinum(T))
     for n in sys.argv[1:] or todo:
         todo[n]()
 

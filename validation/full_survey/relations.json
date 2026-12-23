@@ -1,100 +1,100 @@
 {
  "same element, different charge": {
   "k, stable spectra": {
-   "pairs": 23,
-   "close": 0.043478260869565216,
-   "close_shuffled": 0.03613913043478261,
-   "p_close": 0.5754424557544245,
-   "mean_difference": 10.44702228717574,
-   "mean_difference_shuffled": 16.361643029385665,
-   "p_difference": 0.0124987501249875
+   "pairs": 113,
+   "close": 0.05309734513274336,
+   "close_shuffled": 0.04209823008849557,
+   "p_close": 0.3320667933206679,
+   "mean_difference": 12.45623027972251,
+   "mean_difference_shuffled": 15.799714100330396,
+   "p_difference": 0.0046995300469953
   },
   "amplitude": {
-   "pairs": 138,
-   "close": 0.34782608695652173,
-   "close_shuffled": 0.21882826086956525,
-   "p_close": 0.0016998300169983002,
-   "mean_difference": 0.12822164831255548,
-   "mean_difference_shuffled": 0.17140747867927675,
-   "p_difference": 0.0044995500449955
+   "pairs": 506,
+   "close": 0.23517786561264822,
+   "close_shuffled": 0.18627727272727274,
+   "p_close": 0.010698930106989302,
+   "mean_difference": 0.15849565639362068,
+   "mean_difference_shuffled": 0.19333827313193147,
+   "p_difference": 0.0010998900109989002
   },
   "agreement of subsets of 200": {
-   "pairs": 137,
-   "close": 0.7591240875912408,
-   "close_shuffled": 0.6267080291970804,
-   "p_close": 0.0034996500349965005,
-   "mean_difference": 0.12868613138686133,
-   "mean_difference_shuffled": 0.18229874452554745,
-   "p_difference": 0.0225977402259774
+   "pairs": 200,
+   "close": 0.725,
+   "close_shuffled": 0.594023,
+   "p_close": 0.0020997900209979003,
+   "mean_difference": 0.13065000000000002,
+   "mean_difference_shuffled": 0.185992725,
+   "p_difference": 0.0058994100589941
   }
  },
  "same number of electrons": {
   "k, stable spectra": {
-   "pairs": 25,
-   "close": 0.16,
-   "close_shuffled": 0.036896000000000005,
-   "p_close": 0.013298670132986702,
-   "mean_difference": 8.57671068427371,
-   "mean_difference_shuffled": 16.344715937575028,
-   "p_difference": 0.0006999300069993001
+   "pairs": 105,
+   "close": 0.08571428571428572,
+   "close_shuffled": 0.04184952380952381,
+   "p_close": 0.032896710328967106,
+   "mean_difference": 13.128657177156576,
+   "mean_difference_shuffled": 15.788341485737153,
+   "p_difference": 0.0254974502549745
   },
   "amplitude": {
-   "pairs": 114,
-   "close": 0.3333333333333333,
-   "close_shuffled": 0.21865,
-   "p_close": 0.0034996500349965005,
-   "mean_difference": 0.1353527003914943,
-   "mean_difference_shuffled": 0.17150295003746638,
-   "p_difference": 0.009499050094990502
+   "pairs": 449,
+   "close": 0.24053452115812918,
+   "close_shuffled": 0.18583942093541203,
+   "p_close": 0.0058994100589941,
+   "mean_difference": 0.14938276495418812,
+   "mean_difference_shuffled": 0.19349615093207098,
+   "p_difference": 9.999000099990002e-05
   },
   "agreement of subsets of 200": {
-   "pairs": 108,
-   "close": 0.6574074074074074,
-   "close_shuffled": 0.6252148148148148,
-   "p_close": 0.26947305269473054,
-   "mean_difference": 0.1703703703703704,
-   "mean_difference_shuffled": 0.1828546388888889,
-   "p_difference": 0.3070692930706929
+   "pairs": 156,
+   "close": 0.6730769230769231,
+   "close_shuffled": 0.5932794871794871,
+   "p_close": 0.034996500349965,
+   "mean_difference": 0.1458974358974359,
+   "mean_difference_shuffled": 0.1862976923076923,
+   "p_difference": 0.029397060293970604
   }
  },
  "same ground configuration": {
   "k, stable spectra": {
-   "pairs": 19,
-   "close": 0.21052631578947367,
-   "close_shuffled": 0.036373684210526315,
-   "p_close": 0.004299570042995701,
-   "mean_difference": 7.414039299930496,
-   "mean_difference_shuffled": 16.334268812788274,
-   "p_difference": 0.0007999200079992001
+   "pairs": 92,
+   "close": 0.08695652173913043,
+   "close_shuffled": 0.042211956521739126,
+   "p_close": 0.0408959104089591,
+   "mean_difference": 13.10960906101571,
+   "mean_difference_shuffled": 15.760904703403098,
+   "p_difference": 0.0446955304469553
   },
   "amplitude": {
-   "pairs": 87,
-   "close": 0.3793103448275862,
-   "close_shuffled": 0.21854137931034484,
-   "p_close": 0.0008999100089991,
-   "mean_difference": 0.10861061207162037,
-   "mean_difference_shuffled": 0.17166208322715482,
-   "p_difference": 0.0004999500049995
+   "pairs": 379,
+   "close": 0.2532981530343008,
+   "close_shuffled": 0.18599525065963063,
+   "p_close": 0.0028997100289971,
+   "mean_difference": 0.1368801929577264,
+   "mean_difference_shuffled": 0.19346505425774727,
+   "p_difference": 9.999000099990002e-05
   },
   "agreement of subsets of 200": {
-   "pairs": 81,
-   "close": 0.7160493827160493,
-   "close_shuffled": 0.6259320987654321,
-   "p_close": 0.0806919308069193,
-   "mean_difference": 0.14370370370370372,
-   "mean_difference_shuffled": 0.18261262962962965,
-   "p_difference": 0.12088791120887911
+   "pairs": 125,
+   "close": 0.72,
+   "close_shuffled": 0.593804,
+   "p_close": 0.0122987701229877,
+   "mean_difference": 0.12376000000000001,
+   "mean_difference_shuffled": 0.185991072,
+   "p_difference": 0.0112988701129887
   }
  },
  "same number of electrons, charge 3 or more": {
   "k, stable spectra": {
-   "pairs": 5,
-   "close": 0.4,
-   "close_shuffled": 0.026620000000000005,
-   "p_close": 0.0081991800819918,
-   "mean_difference": 1.6733493397358932,
-   "mean_difference_shuffled": 16.62595366146458,
-   "p_difference": 9.999000099990002e-05
+   "pairs": 53,
+   "close": 0.11320754716981132,
+   "close_shuffled": 0.049090566037735844,
+   "p_close": 0.0446955304469553,
+   "mean_difference": 12.952581032412963,
+   "mean_difference_shuffled": 15.509356842737095,
+   "p_difference": 0.07379262073792621
   }
  }
 }
