@@ -86,3 +86,34 @@ def test_frozen_predictions_were_evaluated_once_as_written():
         assert P[k]["passes"] == (P[k]["p"] < .01)
     q = P["P5_interference_amplitude"]
     assert q["passes"] == (q["p"] < .01 and q["partial_rank_correlation"] > 0 and .8 <= q["median_ratio"] <= 1.25)
+
+
+def test_platinum_check_and_deep_runs_are_consistent():
+    B = {r["spectrum"]: r for r in J("bumps.json")}
+    assert min(B[n]["double"]["same_k"] for n in ("Pt_IV", "Pt_V", "Pt_VI", "Pt_VII", "Pt_VIII")) > .85
+    R = pd.read_csv(FS / "ranking.csv").set_index("spectrum")
+    for n, q in J("deep.json").items():
+        if "cox" in q:
+            assert R.exceed_cox[n] == q["cox"]["scan"] >= J(f"results/{n}.json")["nulls"]["cox"]["scan"] and R.trials_cox[n] == q["cox"]["trials"]
+
+
+@needs_compiler
+def test_deep_chunks_repeat_the_survey_counts():
+    import fs_deep
+    q = J("results/Pt_VIII.json")["nulls"]["cox"]
+    assert q["trials"] == 20000 and fs_deep.chunk("Pt_VIII", "cox", 0) == {k: q[k] for k in ("scan", "own", "star", "invalid")}
+
+
+def test_documents_quote_the_stored_numbers():
+    text = (FS / "REPORT.md").read_text()
+    R = pd.read_csv(FS / "ranking.csv")
+    R = R[R.lines >= 200]
+    assert len(R) == 242 and (R.verdict == "VALIDATED").sum() == 0 and (R.verdict == "CANDIDATE").sum() == 8
+    assert ((R.p_cox < .05).sum(), (R.p_cox < .01).sum()) == (21, 9) and "21 of 242 spectra are below p = 0.05 and 9 below 0.01" in text
+    O = {r["spectrum"]: r["p"] for r in J("checks/old_window.json")}
+    assert [round(O[n], 3 if O[n] < .1 else 2) for n in ("Fe_II", "Co_I", "Cu_II", "Ag_II", "Co_II", "Ti_I")] == [.23, .066, .047, .041, .36, .21]
+    for f in ("REPORT.md", "MANUSCRIPT.md"):
+        t = (FS / f).read_text()
+        assert not re.search(r"@[A-Z]+@", t)
+        for g in re.findall(r"\]\(([^)#:]+)\)", t):
+            assert (FS / g).exists(), g

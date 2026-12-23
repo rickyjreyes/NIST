@@ -63,6 +63,23 @@ extends the Poisson bootstrap to 20,000,000 trials (0 exceedances) and audits it
 counts, and under correlated-background nulls that do, the Fe II scan maximum is not
 extreme. No physical signal is identified.
 
+## Survey of all 255 eligible NIST spectra
+
+[`validation/full_survey/REPORT.md`](validation/full_survey/REPORT.md) scans every NIST spectrum with at least 200
+catalogued lines (230,219 usable lines, 161 spectra never scanned before) and tests five predictions that were
+frozen before those lists were downloaded.
+
+- **No spectrum is validated.** Pt VIII exceeds 5 sigma against clumped lines (0 of 20,000,000 trials), but Pt VI to
+  Pt VIII come from the spacing of three ordinary groups of lines, and their waves fail to predict lines held back. Zr I (k = 45.2, p = 0.041 after correction) is open.
+- **Failed:** one frequency for all atoms (k* = 30.99, the WCT candidate), and each atom keeping its own frequency
+  beyond 50,000 per cm. Both tests had the power to find such waves.
+- **Passed:** isoelectronic ions have weakly similar frequency curves, and the strength and coherence of a wave follow
+  from ordinary addition of transition arrays. Neither needs new physics.
+- **Correction:** the clumping test of `atomic_signatures` and `configuration_selection` was too lenient. In the same
+  window the p-value of Fe II is 0.23 (was 0.061) and that of Co I 0.066 (was 0.0006).
+
+Paper-style account: [`MANUSCRIPT.md`](validation/full_survey/MANUSCRIPT.md).
+
 ## Repository layout
 
 ```

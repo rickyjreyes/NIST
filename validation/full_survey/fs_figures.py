@@ -6,7 +6,7 @@ from pathlib import Path
 FS = Path(__file__).resolve().parent
 sys.path[:0] = [str(FS.parent / "atomic_signatures")]
 import figures as base  # noqa: E402  (before core, which adds another figures.py to the path)
-from figures import BLUES, GRID, INK, MUTED, nice, plt, save  # noqa: E402
+from figures import BLUES, GRID, INK, MUTED, nice, plt  # noqa: E402
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 from scipy.stats import norm  # noqa: E402
@@ -18,6 +18,15 @@ base.F = FS / "figures"
 BLUE, ORANGE, AQUA, VIOLET, SOFT = "#257de0", "#f47230", "#00b894", "#6a4ce2", "#b9c3cf"
 J = lambda f: json.loads((FS / f).read_text())
 line = lambda c, l, **k: plt.Line2D([], [], color=c, label=l, **k)
+
+
+def save(fig, name):
+    """PNG for reading on screen, PDF for print."""
+    base.F.mkdir(exist_ok=True)
+    fig.savefig(base.F / f"{name}.png", dpi=170, bbox_inches="tight", facecolor="white")
+    (base.F / "pdf").mkdir(exist_ok=True)
+    fig.savefig(base.F / "pdf" / f"{name}.pdf", bbox_inches="tight", facecolor="white", dpi=300, metadata=dict(CreationDate=None))
+    plt.close(fig)
 
 
 def title(fig, head, sub, *_):
@@ -50,7 +59,7 @@ def significance(T):
     ax.set_ylabel("p-value of the highest peak")
     grid(ax)
     ax.legend(handles=[line(BLUE, "real spectra, against random clumps", lw=2.4), line(SOFT, "simulated spectra without a wave, same procedure", lw=5), line(AQUA, "real spectra, against independent lines (historical test)", lw=1.8), line(MUTED, "pure chance", lw=1, ls=(0, (4, 3)))], frameon=False, loc="lower right")
-    title(fig, f"All {len(p)} spectra: are there more strong peaks than clumping gives?", "If the blue line followed the thick grey one, clumping would explain everything.", .93)
+    title(fig, f"All {len(p)} spectra: are there more strong peaks than clumping gives?", "If the blue line followed the thick grey one, clumping would explain everything. The grey line cannot go below 0.0005 (2,000 simulations each).", .93)
     save(fig, "fig1_significance")
 
 
@@ -167,6 +176,7 @@ def predictions(T):
         ax.set_xlabel("p-value")
         ax.set_ylabel("share of spectra")
         ax.set_title(t, fontsize=10.5)
+        ax.set_ylim(0, 1.28 * ax.dataLim.y1)
     axs[1].legend(handles=[line(BLUE, "real", lw=2.4), line(SOFT, "simulated, no wave", lw=6)], frameon=False, fontsize=9)
     for ax in axs:
         grid(ax)
