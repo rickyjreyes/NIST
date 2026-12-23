@@ -33,7 +33,7 @@ def adequacy(S, model, n=500):
         for a, b in BANDS:
             w = far & (K >= a) & (K < b)
             out.append(np.median(D[:, w], 1) if w.any() else np.zeros(len(Y)))
-        return np.array(out + [D[:, far].max(1)])
+        return np.array(out + [D[:, far].max(1) if far.any() else np.zeros(len(Y))])  # a very short window has no second frequency to look at
     o, z = summary(S.y[None], S.base)[:, 0], summary(*S.draw(model, gen(S.name, 3, MODELS.index(model)), n))
     lo, hi = np.quantile(z, [.025, .975], axis=1)
     return int(((o >= lo - 1e-9) & (o <= hi + 1e-9)).sum())
