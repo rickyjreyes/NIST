@@ -1,0 +1,72 @@
+{
+ "retrieved": "2026-12-23T17:01:50+00:00",
+ "source": "https://physics.nist.gov/cgi-bin/ASD/lines_hold.pl",
+ "headline_lines": 300833,
+ "headline_with_transition_probability": 128870,
+ "summed_lines": 300833,
+ "summed_with_transition_probability": 128870,
+ "elements": 118,
+ "elements_with_lines": 110,
+ "spectra": 1093,
+ "spectra_with_lines": 1093,
+ "at_least_200": 258,
+ "at_least_1000": 58,
+ "isotope_rows": [
+  [
+   "D I",
+   364
+  ],
+  [
+   "T I",
+   11
+  ],
+  [
+   "3He I",
+   2289
+  ],
+  [
+   "3He II",
+   140
+  ],
+  [
+   "10B I",
+   11
+  ],
+  [
+   "10B II",
+   9
+  ],
+  [
+   "11B I",
+   53
+  ],
+  [
+   "11B II",
+   9
+  ],
+  [
+   "12C I",
+   89
+  ],
+  [
+   "12C II",
+   187
+  ],
+  [
+   "13C I",
+   89
+  ],
+  [
+   "13C II",
+   187
+  ],
+  [
+   "14C II",
+   187
+  ],
+  [
+   "198Hg I",
+   210
+  ]
+ ]
+}
