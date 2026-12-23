@@ -58,7 +58,7 @@ def main(name, sims, out):
     obs, k0 = obs[:, 0], float(kf[0])
     c, s, *_ = fit(r.y, r.baseline, r.ell, k0)
     p0, A0 = float(phi_of(c, s)[0]), float(np.hypot(c, s)[0])
-    curves = np.array([etv.Scanner(q.ell).scan(q.y, q.baseline, curves=True)[3][0] for q in S.res])
+    curves = np.array([scan(etv.Scanner(q.ell), q.y, q.baseline, curves=True)[3][0] for q in S.res])
     res = dict(name=name, tier=tier, lines=len(L), range=[float(L.wavenumber_cm.min()), float(L.wavenumber_cm.max())],
                k=k0, k_by_bins=[float(KG[a]) for a in curves.argmax(1)], phi_ln=p0, A=A0, fold_k=kfold[:, 0].tolist(),
                observed=dict(zip(Battery.NAMES, obs.tolist())), sims=n_sim)
@@ -105,8 +105,8 @@ def main(name, sims, out):
     g, T = etv.rng_for(st + 12, 0), 1000
     Y = cox160(S, g, T, s_, L_, (A0, k0, p0))
     B = etv.baseline_of(Y)
-    near = KG[np.abs(KG - k0) <= 3]
-    ks = near[etv.Scanner(r.ell, near).scan(Y, B)[1]] if len(near) > 1 else np.full(T, k0)
+    near = np.abs(KG - k0) <= 3
+    ks = KG[near][scan(bat.full, Y, B, curves=True)[3][:, near].argmax(1)]
     c, s, *_ = fit(Y, B, r.ell, ks)
     ph = phi_of(c, s)
     ci = lambda v: np.quantile(v, [.16, .84]).tolist()
@@ -123,7 +123,7 @@ def main(name, sims, out):
     # random halves of the lines, and halves by multiplet
     def halves(Ya, Yb):
         Ba, Bb = etv.baseline_of(Ya), etv.baseline_of(Yb)
-        k = KG[bat.full.scan(Ya, Ba)[1]]
+        k = KG[scan(bat.full, Ya, Ba)[1]]
         c, s, *_ = fit(Ya, Ba, r.ell, k)
         c2, s2, m0, _, _ = fit(Yb, Bb, r.ell, k)
         return frozen_score(Yb, m0, c, s, k, r.ell), np.cos(phi_of(c, s) - phi_of(c2, s2)), k

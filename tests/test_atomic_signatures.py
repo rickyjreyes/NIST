@@ -60,6 +60,16 @@ def test_holdout_recovers_an_injected_signature_and_ignores_poisson_noise():
 
 
 @needs_compiler
+def test_low_frequencies_are_scanned_in_double_precision():
+    """W II: the single-precision kernel returns NaN near k = 0.6 and would select it."""
+    (HERE / "build").mkdir(exist_ok=True)
+    S = core.setup(core.load("W_II"))
+    st, k, fk = core.Battery(S).run(S.res[1].y[None])
+    assert np.isfinite(st).all()
+    assert k[0] == pytest.approx(45.8, abs=0.1)
+
+
+@needs_compiler
 def test_committed_observed_values_reproduce():
     (HERE / "build").mkdir(exist_ok=True)
     for n in ("Fe_II", "Ti_I", "Ne_I"):

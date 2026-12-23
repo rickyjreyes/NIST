@@ -96,6 +96,14 @@ def frozen_score(Y, mu0, c, s, k, ell):
     return 2 * (Y * np.log(m / mu0)).sum(1)
 
 
+def scan(scanner, Y, B, **kw):
+    """Double-precision scan. Single precision fails at low k on short ranges, so it is never used here."""
+    out = scanner.scan(Y, B, double=True, **kw)
+    if not np.isfinite(out[0]).all():
+        raise FloatingPointError("scan returned a non-finite value")
+    return out
+
+
 class Holdout:
     """Train on one set of bins, freeze k, phi and A, score the other set."""
 
@@ -105,7 +113,7 @@ class Holdout:
 
     def run(self, Y, B):
         a, b, ell = self.a, self.b, self.ell
-        k = KG[self.scan.scan(Y[:, a], B[:, a])[1]]
+        k = KG[scan(self.scan, Y[:, a], B[:, a])[1]]
         c, s, *_ = fit(Y[:, a], B[:, a], ell[a], k)
         c2, s2, m0, _, _ = fit(Y[:, b], B[:, b], ell[b], k)
         return frozen_score(Y[:, b], m0, c, s, k, ell[b]), np.cos(phi_of(c, s) - phi_of(c2, s2)), k
@@ -131,7 +139,7 @@ class Battery:
         B = etv.baseline_of(Y)
         f = [h.run(Y, B) for h in self.four]
         t = [h.run(Y, B) for h in self.two]
-        M, A, _ = self.full.scan(Y, B)
+        M, A, _ = scan(self.full, Y, B)
         D = []
         for k in (K_WCT, K_GW):
             _, _, m0, m1, _ = fit(Y, B, self.r.ell, k)
