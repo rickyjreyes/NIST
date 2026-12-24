@@ -1,7 +1,9 @@
 # Does the recurrence frequency of an atomic spectrum follow a law? Result
 
-**Yes: ordinary atomic structure.** The lines of an ion fall into groups, one for each pair of electron configurations. The energy ratios of these groups set the recurrence frequency k. We calculated the groups from the nuclear charge and the
-configurations alone, froze the predictions, and then opened 335 line lists. For 205 lists that had never been used here we had a prediction. Predicted and listed patterns agree far better than chance.
+**Yes: ordinary atomic structure.** The lines of an ion fall into groups, one for each pair of electron configurations. The energy ratios of these groups set the recurrence frequency k. We calculated the energies of the groups from the nuclear charge and the
+configurations, froze the predictions, and then read the wavelengths of 335 new line lists. For 205 lists that had never been used here we had a prediction. Predicted and listed patterns agree far better than chance.
+
+**What the main prediction takes from a list:** which groups it contains and how many lines each has, but no wavelength. Without this knowledge, from charge and number of lines alone, the prediction is weak.
 
 **There is no simple formula in charge or electron number, and no WCT form is supported.** The prediction is good for highly charged ions and poor for neutral and singly charged atoms. Fe II, where this work began, is out of its reach.
 

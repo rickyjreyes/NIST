@@ -110,8 +110,9 @@ Paper-style account: [`MANUSCRIPT.md`](validation/full_survey/MANUSCRIPT.md).
 - **It does, and the law is conventional.** The lines of an ion form groups, one for each pair of electron
   configurations. The energy ratios of these groups set k. For two groups, exp(2 pi / k) is a root of the ratio of
   their energies. This explains the falling series of Pt IV to Pt VIII.
-- **Tested in advance on 335 more NIST lists.** Predicted and listed curves correlate at 0.58, against 0.08 for
-  exchanged predictions (164 lists never used here before). Many of these lists contain calculated wavelengths; with
+- **Tested in advance on 335 more NIST lists.** The predictions knew which groups a list contains and how many lines each
+  has, but no wavelength. Predicted and listed curves correlate at 0.58, against 0.08 for exchanged predictions (164
+  lists never used here before). From charge and number of lines alone it is only 0.20 against 0.06. Many of these lists contain calculated wavelengths; with
   measured ones only it is 0.44 against 0.04 (97 lists). The best k is right within 3% in 32% (measured only: 20%) of
   the lists, by chance in 4%.
 - **Limits:** the prediction is poor for neutral and singly charged atoms, Fe II among them. One of nine frozen
