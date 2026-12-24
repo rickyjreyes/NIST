@@ -1,5 +1,13 @@
-"""Phase tests of PROTOCOL.md section 3. Writes phases.json."""
+"""Phase tests of PROTOCOL.md section 3. Writes phases.json.
+
+mass_rule: a phase rule linear in Z whose two constants come from an unpublished source. They are not in this repository.
+The values in phases.json were computed with them; to repeat that part set PHASE_RULE="slope,intercept".
+"""
+import os
+
 from laws import *  # noqa: F403
+
+RULE = [float(v) for v in os.environ["PHASE_RULE"].split(",")] if "PHASE_RULE" in os.environ else None
 
 X0 = np.exp(np.arange(np.log(1e3), np.log(1e6), .01))
 
@@ -38,9 +46,13 @@ def main():
         out["origin"][s] = origin(p, k, i)
         ph = {q: phase_at(p, k, x) for q, x in ref(ns).items()}
         out["fixed"][s] = {q: rayleigh(v, stream=i) for q, v in ph.items()}
-        rule = 0.137 * T.Z[ns].to_numpy() - 1.39  # mass/element_match.py
+        if RULE is None:
+            continue
+        rule = RULE[0] * T.Z[ns].to_numpy() + RULE[1]
         out["mass_rule"][s] = {q: rayleigh(ph[q], rule, stream=10 + i) for q in ("20,000 per cm", "R_inf", "own ionization energy")}
-    for f in ("fixed", "mass_rule"):
+    if RULE is None:
+        out["mass_rule"] = json.loads((HERE / "phases.json").read_text())["mass_rule"]
+    for f in ("fixed", "mass_rule") if RULE else ("fixed",):
         a = [(s, q) for s in out[f] for q in out[f][s]]
         for (s, q), h in zip(a, holm([out[f][s][q]["p"] for s, q in a])):
             out[f][s][q]["holm"] = float(h)

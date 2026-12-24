@@ -58,7 +58,7 @@ Simple rank correlations of best k with every property are also reported (20,000
 * **Common origin.** If different notes start from one point, some x0 exists at which all phases agree. Statistic: the largest resultant of phi_i + k_i ln x0 over x0 in [1e3, 1e6] per cm.
   Null: uniform random phases with the same k_i, 20,000 draws. Sets: d-block; the 25 main spectra; stable spectra.
 * Fixed references: 20,000 per cm, R_inf, R_inf (charge + 1)^2, own ionization energy. Rayleigh tests, Holm.
-* **The only element phase rule found in WCT code:** `mass/element_match.py`, phase = 0.137 Z - 1.39 (committed 2026-02-06, its constants set there from nuclear data). Tested as written, at the first, second and fourth reference (V-test).
+* **The only element phase rule found in WCT code:** a phase linear in Z (dated 2026-02-06, its constants set there from nuclear data). Its source is not public; name and constants were removed from this file on 2026-12-24, nothing else was changed. Tested as written, at the first, second and fourth reference (V-test).
 
 ## 4. Conventional explanations
 

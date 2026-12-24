@@ -68,11 +68,10 @@ Isoelectronic pairs are no closer to simple ratios than shuffled spectra (p = 0.
 
 ## 4. Is there a WCT rule for atoms?
 
-The `mass`, `eigen`, `geometry_of_resonance`, `wct-lean`, `wct-sympy` and `math` repositories were searched for an equation that turns a configuration into n, j, curvature, torsion, winding or phase. **None was found.**
+The `geometry_of_resonance`, `wct-lean`, `wct-sympy` and `math` repositories and unpublished WCT code were searched for an equation that turns a configuration into n, j, curvature, torsion, winding or phase. **None was found.**
 
-* `eigen/isoelectronic.py` uses Z only as a curvature strength and returns radii and energies, not a log frequency.
 * `geometry_of_resonance/docs/cross_domain/SECTOR_ASSIGNMENT_AUDIT.md` states that element and ionization stage alone do not select the winding.
-* `mass/element_match.py` has a phase, 0.137 Z - 1.39, with constants set from nuclear data. Tested as written it fails (smallest corrected p = 0.30).
+* Unpublished code has a phase linear in Z, with constants set from nuclear data. Tested as written it fails (smallest corrected p = 0.30). Its constants are not given here.
 
 Curvature, torsion, chirality, entropy, Möbius holonomy, double cover and winding therefore have no value for an atom that could be tested, and none was invented.
 Scalar winding, Möbius reversal and spinor rotation are not identified with each other here. That is the missing step: **without such an equation the data cannot test WCT on this question.**
