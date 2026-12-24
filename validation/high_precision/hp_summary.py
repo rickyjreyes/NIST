@@ -102,6 +102,9 @@ def main():
                       sigma_cox=c["cox"]["sigma"], exceed_levels=c["levels"]["exceedances"] if c["levels"] else np.nan, p_levels=lv, exceed_poisson=c["poisson"]["exceedances"], p_poisson=c["poisson"]["p"], p_holdout=hold[n], same_k_in_unlisted_lines=same,
                       priority=priority(c["cox"]["p"], hold[n], F.stable[n], lv, same)))
     B = pd.DataFrame(B)
+    W = pd.read_csv(HP.parent / "full_survey" / "ranking.csv").set_index("spectrum").loc[B.spectrum]  # all NIST lines, corrected test; shown for comparison, not used for either ranking
+    for a, b in (("lines", "lines"), ("k", "k"), ("p_cox", "p"), ("verdict", "verdict")):
+        B[f"survey_{b}"] = W[a].to_numpy()
     B["p_cox_holm"] = holm(B.p_cox)
     B["sigma_cox_holm"] = [sigma(p) for p in B.p_cox_holm]
     B["rank_significance"] = B.p_cox.rank(method="min").astype(int)

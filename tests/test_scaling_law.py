@@ -134,6 +134,14 @@ def test_what_came_after_the_evaluation():
     assert all(abs(v) < .2 for k, q in h.items() if k.startswith("phase_at") for v in q.values())
 
 
+def test_second_implementation_finds_the_same_match():
+    import independent_check as I
+    v = I.compare("b", limit=40, exchanges=500)
+    assert v["lists"] == 40 and v["own"] > v["largest_exchanged"] + .2 and abs(v["own"] - v["own_in_report"]) < .05
+    v = J("posthoc/independent.json")
+    assert v["tier_b"]["lists"] == 164 and round(v["tier_b"]["own"], 2) == .56 and round(v["tier_b"]["exchanged"], 2) == .09
+
+
 def test_open_predictions_are_unchanged():
     sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
     O, T = J("predictions/open.json"), pd.read_csv(SL / "predictions" / "open.csv")

@@ -113,7 +113,7 @@ More groups of lines lie closer together and give a higher frequency. That fits 
 
 ![calibration](figures/fig9_calibration.png)
 
-**The clumping test of pull requests 12, 14 and 15 was too lenient.** On simulated spectra without a wave it gave false alarms in 12 to 23% of cases at a nominal 5%. The version used here gives 5 to 8%. Same lines, same window (5,000 to 50,000 per cm), new test:
+**The clumping test of pull requests 12, 14 and 15 was too lenient.** On simulated spectra without a wave it gave false alarms in 12 to 23% of cases at a nominal 5%. The version used here gives 5 to 8%. Same window (5,000 to 50,000 per cm) and same lines (for Fe II 533 more, between 5,003 and 5,720 per cm, which the first data file did not hold), new test:
 
 | | Fe II | Co I | Cu II | Ag II | Co II | Ti I |
 |---|---|---|---|---|---|---|

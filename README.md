@@ -63,6 +63,29 @@ extends the Poisson bootstrap to 20,000,000 trials (0 exceedances) and audits it
 counts, and under correlated-background nulls that do, the Fe II scan maximum is not
 extreme. No physical signal is identified.
 
+## Six spectra with 20,000,000 simulations each
+
+[`validation/high_precision/REPORT.md`](validation/high_precision/REPORT.md) tests Fe II, Co I, Cu II, Ag II, Co II and
+Ti I against three kinds of simulated spectra and asks what sets them apart.
+
+| | k | p, any frequency | σ | Corrected for 94 spectra |
+|---|---|---|---|---|
+| Fe II | 31.33 | 0.055 | 1.60 | 1 |
+| Co I | 47.96 | 0.00061 | 3.24 | 0.057 |
+| Cu II | 29.74 | 0.28 | 0.57 | 1 |
+| Ag II | 29.64 | 0.0062 | 2.50 | 0.59 |
+| Co II | 30.24 | 0.24 | 0.72 | 1 |
+| Ti I | 39.06 | 0.0027 | 2.78 | 0.26 |
+
+- **None survives the frozen rules.** The p-values are for the highest peak anywhere, against randomly clumped lines.
+  A better calibrated version of this test gives 0.04 to 0.36 for all six.
+- **Fe II stands out because it has 9,447 lines.** With as few lines as the other spectra its peak is not unusual
+  (median p = 0.08 to 0.33).
+- **Cu II and Ag II:** 13 pairs of the 94 spectra agree this closely, chance gives 17. The agreement disappears when lines
+  beyond 50,000 per cm are included.
+- **All 94 spectra:** [`leaderboard.csv`](validation/high_precision/leaderboard.csv), ranked by significance and by
+  research priority.
+
 ## Survey of all 255 eligible NIST spectra
 
 [`validation/full_survey/REPORT.md`](validation/full_survey/REPORT.md) scans every NIST spectrum with at least 200
@@ -123,7 +146,12 @@ tables/
   nist_master_results.csv
   nist_verdict.csv
 tests/
-  test_nist_scanner.py
+  test_nist_scanner.py  test_*.py             # one file per study in validation/
+validation/                                   # start with the REPORT.md of each folder
+  extreme_tail_20m/  high_precision/          # 20,000,000-trial runs
+  full_survey/                                # all 255 spectra
+  scaling_law/                                # what sets k, frozen predictions
+  expanded_spectra/  atomic_signatures/  configuration_selection/   # earlier studies
 ```
 
 ### CPU canonical script vs optional CuPy script

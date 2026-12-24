@@ -61,15 +61,15 @@ from 19 to 33 (68%). The other three atoms of the first study do not agree: Ag I
 
 Pt IV to Pt VIII contain exactly two arrays: 6s-6p, in which n stays 6, and 5d-6p, in which n rises from 5 to 6. 98 to 99.8% of these lines are measured.
 
-| | Electrons | E₁ (6s-6p) | E₂ (5d-6p) | E₂/E₁ | k observed | k ln(E₂/E₁)/2π | Order m, once array shapes are included | k from the rule |
+| | Electrons | E₁ (6s-6p) | E₂ (5d-6p) | E₂/E₁ | k observed (68%) | k ln(E₂/E₁)/2π | Order m, once array shapes are included | k from the rule |
 |---|---|---|---|---|---|---|---|---|
-| Pt IV | 75 | 75,394 | 134,598 | 1.79 | 23.50 | 2.17 | 2 (off by 0.02) | 23.2 |
-| Pt V | 74 | 84,369 | 169,351 | 2.01 | 21.66 | 2.40 | 2 (0.04) | 21.3 |
-| Pt VI | 73 | 95,627 | 206,349 | 2.16 | 18.70 | 2.29 | 2 (0.02) | 18.6 |
-| Pt VII | 72 | 108,729 | 244,572 | 2.25 | 17.04 | 2.20 | 2 (0.00) | 17.0 |
-| Pt VIII | 71 | 114,811 | 281,159 | 2.45 | 15.93 | 2.27 | 2 (0.03) | 16.2 |
+| Pt IV | 75 | 75,394 | 134,598 | 1.79 | 23.50 (22.9 to 24.1) | 2.17 | 2 (off by 0.02) | 23.2 |
+| Pt V | 74 | 84,369 | 169,351 | 2.01 | 21.66 (21.2 to 22.1) | 2.40 | 2 (0.04) | 21.3 |
+| Pt VI | 73 | 95,627 | 206,349 | 2.16 | 18.70 (18.4 to 19.0) | 2.29 | 2 (0.02) | 18.6 |
+| Pt VII | 72 | 108,729 | 244,572 | 2.25 | 17.04 (16.9 to 17.2) | 2.20 | 2 (0.00) | 17.0 |
+| Pt VIII | 71 | 114,811 | 281,159 | 2.45 | 15.93 (15.6 to 16.2) | 2.27 | 2 (0.03) | 16.2 |
 
-Energies in cm⁻¹, geometric means of the measured lines. The rule is the formula of section 1 with the measured shapes of the two arrays.
+Energies in cm⁻¹, geometric means of the measured lines. The rule is the formula of section 1 with the measured shapes of the two arrays; it lies within the 68% interval of all five k (for Pt VIII at its edge). The recurrence ratios λ are 1.307, 1.337, 1.399, 1.446 and 1.484.
 
 **Structure.** All five k are the second interference maximum of the two arrays. With charge q, Hartree-Fock gives E₁ ≈ 10,000 (q + 4.3) and E₂ ≈ 37,400 (q + 0.57), so
 
@@ -111,7 +111,7 @@ All 32 elements and all 36 isoelectronic sequences with at least three spectra w
 
 ## 4. Which atomic properties matter
 
-37 properties against k, amplitude and phase over 242 spectra, 146 tests with Holm correction (`property_tests.csv`). "Survives" means: also when line count and range are held fixed.
+37 properties against k, amplitude and phase over 242 spectra, 146 tests with Holm correction (`property_tests.csv`). "Survives" means: also when line count and range are held fixed. The recurrence ratio λ = exp(2π/k) falls when k rises, so every entry for k holds for λ with the opposite sign.
 
 | Property | Result |
 |---|---|
@@ -210,6 +210,8 @@ None of this changes a verdict. Code: `posthoc.py`.
 * **Why A3 failed.** The predicted curve of Mo XVII contains numerical garbage: at 863 of 2,500 frequencies the solver of the survey diverged. That one list costs −1,608 nats; the other 101 gain +12.5. With a second, damped solver tier A gains **+12.0 nats (p = 0.0002)**. The prediction for Mo XVII stays wrong
   either way (15.0, observed 10.8). The rehearsal had not shown the problem, and the check for it should have been part of the freeze.
 * **The other curves are sound.** The second solver gives the same best k for all 331 new lists and for 241 of the 242 survey spectra (the range of Ga VII is too short for this check), and no other predicted curve is affected.
+* **A second implementation agrees.** A separate short script uses only the raw lists and the frozen curves, without bins and without the scan code of this study. It gives 0.56 against 0.09 for exchanged predictions in tier B, and 0.21 against 0.06 in tier A (`independent_check.py`).
+  Its best k is right within 3% as often (32% and 12%), but it is the best k of this report in only 65% of the lists. In many short lists several maxima are similarly high, and details of the scan decide which one wins.
 * **Many lists are themselves calculated.** NIST gives calculated wavelengths for many highly charged ions. In tier B 38 of 164 lists have no measured line at all. There, theory is compared with better theory. With measured lines only:
 
 | | Lists | Match | Exchanged | Best k within 3% (chance) | Within 10% (chance) |
@@ -310,9 +312,19 @@ Same scan as in the survey. **Rejected if**, with at least 20 new measured lists
 | `atom.py`, `terms.py`, `terms.cpp`, `model.py`, `run_theory.py` | Hartree-Fock atoms, levels and lines, calculated lists |
 | `agreement.py`, `candidates.py`, `property_tests.py`, `progressions.py`, `platinum.py`, `ordinary.py`, `old_window.py`, `errors.py` | sections 1 to 5 and 9 |
 | `transfer.py`, `thin.py`, `prospective.py`, `PROTOCOL.md`, `predictions/`, `prospective/`, `prospective.json`, `prospective.csv` | section 6 |
-| `posthoc.py`, `posthoc/` | section 7 |
+| `posthoc.py`, `independent_check.py`, `posthoc/` | section 7 |
 | `dshell_map.py`, `open_predictions.py`, `predictions/open.*` | section 10 |
 | `sl_figures.py`, `figures/`, `figures/pdf/` | 12 figures |
 | `../../tests/test_scaling_law.py` | tests |
+
+**Reproduce**, in this folder, with numpy, scipy, pandas, matplotlib and g++ (all inputs are in the repository; results in `match/` are rebuilt):
+
+    python run_theory.py 4 && python observed_theory.py 4
+    python agreement.py && python errors.py && python candidates.py 300 && python property_tests.py && python progressions.py && python platinum.py
+    python ordinary.py 4 && python ordinary.py deep 4 && python ordinary.py excess && python old_window.py && python database.py
+    python prospective.py evaluate          # the frozen test, from the stored predictions and lists
+    python posthoc.py repair 4              # and the other parts of section 7
+    python independent_check.py             # 10 seconds, needs numpy only
+    python sl_figures.py
 
 Commits: `d7dc584` tier A, `4f13262` tier B and raw lists, `bab342e` the evaluation, `04e6458` the open predictions.

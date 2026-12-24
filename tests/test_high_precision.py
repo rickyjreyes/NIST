@@ -66,6 +66,27 @@ def test_leaderboard_covers_all_94():
     assert np.allclose(L.p_cox_holm, H.holm(L.p_cox), rtol=1e-4)
 
 
+def test_verdicts_of_the_report():
+    S = J("significance.json")
+    assert not any(v["verdict"] == "SURVIVES" for v in S.values())
+    assert {n for n, v in S.items() if v["verdict"] == "CANDIDATE"} == {"Co_I", "Ag_II", "Ti_I"}
+    assert min(v["models"]["cox"]["global_94"]["p"] for v in S.values()) > .05
+
+
+def test_comparisons_of_the_report():
+    rank = {}
+    for n in (300, 1000, 1871):
+        q = sorted((v for v in J("compare/size.json")["all_at_common_sizes"] if v["n"] == n), key=lambda v: -v["median_peak"])
+        rank[n] = ([v["species"] for v in q].index("Fe_II") + 1, len(q))
+    assert rank == {300: (34, 77), 1000: (8, 25), 1871: (4, 16)}
+    near = {v["species"]: v["sets"]["E1 allowed"]["share_best_within_1"] for v in J("compare/selection.json")}
+    assert near.pop("Ti_I") > .75 and max(near.values()) < .06
+    p = J("compare/pair.json")["all_pairs"]
+    assert p["close"] == 13 and p["expected"] == pytest.approx(16.84, abs=.01) and p["p"] > .8
+    w = {n: v["jumps"] for n, v in J("compare/widths.json").items()}
+    assert max(v["f-g"]["median_width"] for v in w.values() if "f-g" in v) < min(v["s-p"]["median_width"] for v in w.values())
+
+
 def test_reserved_iron_lines_were_not_used():
     r = J("runs/Fe_II_cox.json")
     assert r["lines"] == 9447

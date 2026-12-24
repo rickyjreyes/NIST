@@ -16,6 +16,28 @@ COL = {"cox": (BLUE, "random clumps (main test)", "o"), "levels": (ORANGE, "ener
 J = lambda f: json.loads((HP / f).read_text())
 
 
+def spread(ax, items, points=(), dx=6, dy=1, size=8.5, line=None):
+    """Name points (x, y, text) without overlaps, rightmost first. A label that would cover another one, a mark (x, low, high) or the horizontal line moves; if it moves far it gets a thin leader line."""
+    fig = ax.figure
+    fig.canvas.draw()
+    r, px = fig.canvas.get_renderer(), fig.dpi / 72
+    at = lambda x, y: ax.transData.transform((x, y))
+    done = [(at(x, a)[0] - 4 * px, at(x, a)[0] + 4 * px, at(x, a)[1] - 4 * px, at(x, b)[1] + 4 * px) for x, a, b in points]
+    if line is not None:
+        h = at(1, line)[1]
+        done.append((-1e9, 1e9, h - px, h + px))
+    for x, y, text in items[::-1]:
+        for up in [0, -3, -6, -9, *range(2, 140, 2)]:
+            a = ax.annotate(text, (x, y), (dx, dy + up), textcoords="offset points", ha="left", va="bottom", fontsize=size)
+            b = a.get_window_extent(r)
+            if not any(b.x0 < q[1] + px and q[0] < b.x1 + 2 * px and b.y0 < q[3] and q[2] < b.y1 for q in done):
+                done.append((b.x0, b.x1, b.y0, b.y1))
+                if up > 6:
+                    ax.annotate("", (x, y), (dx + 2, dy + up), textcoords="offset points", arrowprops=dict(arrowstyle="-", color=MUTED, lw=.6, shrinkA=0, shrinkB=4))
+                break
+            a.remove()
+
+
 def main():
     S = J("significance.json")
     order = sorted(TARGETS, key=lambda n: S[n]["models"]["cox"]["scan"]["p"])
@@ -76,13 +98,13 @@ def main():
             c = ORANGE if v["species"] == "Fe_II" else BLUE if v["species"] in TARGETS else "#b9c3cf"
             ax.plot([i, i], [v["q16"], v["q84"]], color=c, lw=2 if c != "#b9c3cf" else 1.2, alpha=.6)
             ax.plot(i, v["median_peak"], "o", color=c, ms=7 if c != "#b9c3cf" else 4)
-            if v["species"] in TARGETS:
-                ax.annotate(nice(v["species"]), (i, v["q84"]), (0, 5), textcoords="offset points", ha="center", fontsize=8.5)
-        ax.set_title(f"every spectrum cut to {m:,} lines: Fe II is {r} of {len(q)}", fontsize=10)
+        ax.set_title(f"{m:,} lines each: Fe II is number {r} of {len(q)}", fontsize=10.5)
         ax.set_xticks([])
         ax.set_yscale("log")
         ax.set_xlabel("spectra, tallest first")
         ax.grid(axis="y", color=GRID, lw=.7)
+        ax.set_ylim(top=ax.get_ylim()[1] * 1.25)
+        spread(ax, [(i, v["q84"], nice(v["species"])) for i, v in enumerate(q) if v["species"] in TARGETS], [(i, v["q16"], v["q84"]) for i, v in enumerate(q) if v["species"] in TARGETS], dx=-6, dy=5)
     axs[0].set_ylabel("height of the tallest peak")
     title(fig, "With equal numbers of lines, is Fe II still special?", "Dots: median of 1,000 random cuts. Bars: middle 68%. Orange: Fe II. Blue: the other five targets.", .97)
     save(fig, "fig3_matched_size")
@@ -92,24 +114,25 @@ def main():
     fig, ax = plt.subplots(figsize=(12.6, 5.4))
     for i, v in L.iterrows():
         c = ORANGE if v.spectrum == "Fe_II" else BLUE if v.spectrum in TARGETS else "#8f9bab"
-        ax.plot([i, i], [max(v.ci95_lo, 1e-7), v.ci95_hi], color=c, lw=1.6, alpha=.6)
-        ax.plot(i, v.p_cox, "o", color=c if v.stable else "white", mec=c, mew=1.3, ms=6.5)
-        if i < 10 or v.spectrum in TARGETS:
-            ax.annotate(nice(v.spectrum), (i, v.p_cox), (7, -3), textcoords="offset points", fontsize=8.5)
-    u = np.arange(len(L))
-    ax.plot(u, (u + 1) / (len(L) + 1), color=MUTED, lw=1.2, ls=(0, (4, 3)))
+        ax.plot([i + 1, i + 1], [max(v.ci95_lo, 1e-7), v.ci95_hi], color=c, lw=1.6, alpha=.6)
+        ax.plot(i + 1, v.p_cox, "o", color=c if v.stable else "white", mec=c, mew=1.3, ms=6.5)
+    u = np.arange(1, len(L) + 1)
+    ax.plot(u, u / (len(L) + 1), color=MUTED, lw=1.2, ls=(0, (4, 3)))
     ax.axhline(.05 / 94, color=INK, lw=1)
-    ax.text(93, .05 / 94 * .8, "needed for the smallest of 94", ha="right", va="top", fontsize=9)
-    ax.text(52, .43, "what pure chance would give", fontsize=9, color=MUTED, va="top")
+    ax.text(94, .05 / 94 * .93, "the best of 94 must pass this line (5% level)", ha="right", va="bottom", fontsize=9)
+    ax.text(1, .4, "dashed: what pure chance would give", fontsize=9, color=MUTED, va="center")
     ax.set_yscale("log")
-    ax.invert_yaxis()
+    ax.set_ylim(1.4, min(L.p_cox.min(), .05 / 94) / 2.2)
+    ax.set_xlim(-1, 96)
+    ax.set_xticks([1, 20, 40, 60, 80, 94])
+    spread(ax, [(i + 1, v.p_cox, nice(v.spectrum)) for i, v in L.iterrows() if i < 10 or v.spectrum in TARGETS], list(zip(u, L.p_cox, L.p_cox)), line=.05 / 94)
     ax.set_xlabel("rank")
     ax.set_ylabel("p-value (random clumps)")
     ax.grid(axis="y", color=GRID, lw=.7)
     title(fig, "All 94 spectra ranked by significance", "Filled: stable peak. Open: peak moves with the binning. Orange: Fe II. Blue: the other five targets.", .92)
     save(fig, "fig4_leaderboard")
 
-    # 5 what carries the note
+    # 5 what carries the wave
     Q = {v["species"]: v for v in J("compare/proxies.json")}
     fig, axs = plt.subplots(2, 6, figsize=(14.6, 6), sharex=True)
     for row, (lab, keys) in zip(axs, (("angular", ["s-p", "p-d", "d-f", "f-g"]), ("radial", ["n* below 2.5", "n* 2.5-3.5", "n* 3.5-4.5", "n* 4.5-5.5", "n* above 5.5"]))):
@@ -122,6 +145,7 @@ def main():
                     ax.plot(v["share_of_wave"], i, "o", color=BLUE, ms=8)
             ax.set_yticks(range(len(keys)), [k.replace("n* ", "") for k in keys[::-1]] if n == TARGETS[0] else [""] * len(keys), color=INK)
             ax.set_xlim(-.08, 1)
+            ax.set_ylim(-.5, len(keys) - .5)
             ax.set_xticks([0, .5, 1], ["0%", "50%", "100%"])
             ax.axvline(0, color=GRID, lw=.8, zorder=0)
             if lab == "angular":
@@ -129,7 +153,7 @@ def main():
     axs[0, 0].set_ylabel("electron jump")
     axs[1, 0].set_ylabel("upper level: effective\nquantum number")
     fig.legend(handles=[plt.Line2D([], [], marker="o", lw=0, color="white", mec=MUTED, label="share of the lines"), plt.Line2D([], [], marker="o", lw=0, color=BLUE, label="share of the wave")], loc="lower center", ncol=2, frameon=False, bbox_to_anchor=(.5, -.05))
-    title(fig, "Which transitions carry the note?", "Blue to the right of the open circle: this kind of line carries more than its share. Jumps involving more than one electron are left out.", .97)
+    title(fig, "Which transitions carry the wave?", "Blue to the right of the open circle: this kind of line carries more than its share. Jumps involving more than one electron are left out.", .97)
     save(fig, "fig5_carriers")
 
     # 6 Cu II and Ag II
@@ -171,8 +195,8 @@ def main():
         ax.set_title(nice(n), fontsize=10.5)
         ax.set_xlim(left=0)
         ax.set_xlabel("height at k")
-    fig.legend(handles=[plt.Line2D([], [], color="#b9c3cf", lw=7, label="as many random lines"), plt.Line2D([], [], marker="o", lw=0, color=BLUE, ms=8, label="this subset, note stays the tallest"), plt.Line2D([], [], marker="o", lw=0, color="white", mec=BLUE, ms=8, label="another frequency is taller")], loc="lower center", ncol=3, frameon=False, bbox_to_anchor=(.5, -.16))
-    title(fig, "Does the note depend on which lines were catalogued?", "Outside the grey bar: this part of the catalogue differs from a random part of the same size.", 1.0)
+    fig.legend(handles=[plt.Line2D([], [], color="#b9c3cf", lw=7, label="as many random lines"), plt.Line2D([], [], marker="o", lw=0, color=BLUE, ms=8, label="this subset, same tallest peak"), plt.Line2D([], [], marker="o", lw=0, color="white", mec=BLUE, ms=8, label="another peak is taller")], loc="lower center", ncol=3, frameon=False, bbox_to_anchor=(.5, -.16))
+    title(fig, "Does the wave depend on which lines were catalogued?", "Outside the grey bar: this part of the catalogue differs from a random part of the same size.", 1.0)
     save(fig, "fig7_completeness")
 
 
