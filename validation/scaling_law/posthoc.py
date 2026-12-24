@@ -5,7 +5,8 @@ numerics   every observed curve, survey and new lists, again with that solver
 order      tier B again with the rows of every list shuffled: does their order, which is that of the wavelengths, leak in?
 measured   the same comparisons with lines of observed wavelength only: many lists of highly charged ions are themselves calculated
 energy     error of the calculated array energies (errors.py) with measured lines only
-hydrogenic the scaling theorem on ions with one electron: same k, phase turned by k ln(Z^2)
+hydrogenic the scaling theorem on all ions with one electron: same curve, phase turned by k ln(Z^2)
+laws       the 21 laws on the new lists with the Holm correction that section 5 of the protocol asks for (also laws.csv)
 groups     where the predictions work: by charge, valence shell and number of arrays; shuffles among similar ions only
 """
 import json
@@ -208,17 +209,49 @@ def energy(_):
     return [dict(charge=str(k), arrays=len(v), spectra=int(v.spectrum.nunique()), median_error=float(v.error.median()), error_68=float(np.percentile(v.error.abs(), 68.3)), k_limit=float(1 / np.percentile(v.error.abs(), 68.3))) for k, v in g]
 
 
-def hydrogenic(_):
+def scanned(n):
+    """The scan of a new list, with its histogram and background."""
+    import fs_data
+    keep, fs_data.raw = fs_data.raw, lambda name: read_raw(name)
+    try:
+        return F.Spectrum(n, fs_data.lines(n)[0]["wavenumber_cm"].to_numpy())
+    finally:
+        fs_data.raw = keep
+
+
+def hydrogenic(workers):
+    """All 35 new lists of ions with one electron, in groups that list the same transitions."""
     Q, G = pd.read_csv(SL / "prospective.csv").set_index("spectrum"), pd.read_csv(P.UNSEEN_GROUND).set_index("spectrum")
     T = Q.loc[[n for n in Q.index if n in G.index and G.electrons[n] == 1 and np.isfinite(Q.k[n])]]
     T = T.assign(Z=G.Z[T.index]).sort_values("Z")
+    with ProcessPoolExecutor(workers) as ex:
+        C = {n: np.nan_to_num(q["curve"]) for n, q in ex.map(observed, T.index)}
     wrap = lambda a: float((a + np.pi) % (2 * np.pi) - np.pi)
-    out = dict(ions=len(T), values_of_k=len(np.unique(T.k.round(1))))
-    for tag, names in (("k = 77.58", ("He_II", "C_VI", "N_VII", "O_VIII")), ("k = 71.60", ("F_IX", "Ne_X", "Si_XIV", "P_XV"))):
-        a = T.loc[names[0]]
-        out[tag] = [dict(spectrum=n, Z=int(T.Z[n]), k=float(T.k[n]), phase=float(T.phase[n]), phase_expected=wrap(a.phase - 2 * a.k * np.log(T.Z[n] / a.Z)), difference=wrap(T.phase[n] - a.phase + 2 * a.k * np.log(T.Z[n] / a.Z))) for n in names]
+    light, heavy = T.index[T.lines.between(136, 140)], T.index[T.range > 9]
+    M = lambda a, b: matrix([C[n] for n in a], [C[n] for n in b])
+    out = dict(ions=len(T), light_against_heavy=float(M(light, heavy).mean()), neither=[n for n in T.index if n not in light and n not in heavy])
+    for tag, names in (("light", light), ("heavy", heavy)):
+        m = M(names, names)[~np.eye(len(names), dtype=bool)]
+        out[tag] = dict(ions=list(names), lines=[int(T.lines[names].min()), int(T.lines[names].max())], energies_grow_by=float((T.Z[names].max() / T.Z[names].min()) ** 2), match_mean=float(m.mean()), match_lowest=float(m.min()))
+    top = lambda n, k: float(C[n][np.abs(KG - k) < .6].max())
+    out["light"]["two_maxima"] = {n: dict(k=float(T.k[n]), height_at_77_6=top(n, 77.58), height_at_71_6=top(n, 71.60)) for n in light}
+    for k in (77.582, 71.601):  # phase of every light ion at one and the same k, against the turn by k ln(Z^2)
+        turn = {n: np.angle(np.sum((S.y - S.base) * np.exp(1j * k * S.ell))) - 2 * k * np.log(T.Z[n]) for n, S in ((n, scanned(n)) for n in light)}
+        middle = np.angle(np.mean(np.exp(1j * np.array(list(turn.values())))))
+        out["light"][f"phase_at_{k}_minus_theorem"] = {n: round(wrap(v - middle), 4) for n, v in turn.items()}
     out["all"] = [dict(spectrum=n, lines=int(t.lines), range=float(t.range), k=float(t.k)) for n, t in T.iterrows()]
     return out
+
+
+def laws(_):
+    Q = pd.DataFrame([dict(law=n, **v) for n, v in json.loads((SL / "prospective.json").read_text())["laws"].items()]).sort_values(["p", "gain"], ascending=[True, False], kind="stable")
+    Q[["gain", "best_in_hindsight"]] = Q[["gain", "best_in_hindsight"]].round(9) + 0.0
+    Q["p_holm"] = np.minimum(np.maximum.accumulate(Q.p.to_numpy() * (len(Q) - np.arange(len(Q)))), 1)
+    Q["supported"] = (Q.gain > 0) & (Q.p_holm < .01)
+    Q = Q[["law", "kind", "applies", "frozen_b", "gain", "p", "p_holm", "supported", "best_in_hindsight", "p_hindsight"]]
+    Q.to_csv(OUT / "laws.csv", index=False, float_format="%.4g")
+    print(Q.to_string())
+    return json.loads(Q.to_json(orient="records"))
 
 
 def groups(workers):

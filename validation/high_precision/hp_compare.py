@@ -6,7 +6,7 @@ import os
 import re
 import sys
 import time
-from concurrent.futures import ProcessPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, as_completed
 
 import pandas as pd
 
@@ -30,9 +30,25 @@ def write(sec, x):
     (OUT / f"{sec}.json").write_text(json.dumps(x, indent=1) + "\n")
 
 
-def pmap(f, jobs):
-    with ProcessPoolExecutor(WORKERS) as ex:
-        return list(ex.map(f, jobs))
+def pmap(f, jobs, keep=None):
+    """keep: file name in state/ for finished jobs, so that a long section goes on where it was stopped. Every job has its own random stream."""
+    if keep is None:
+        with ProcessPoolExecutor(WORKERS) as ex:
+            return list(ex.map(f, jobs))
+    p, done = HP / "state" / f"{keep}.jsonl", {}
+    if p.exists():
+        done = {json.dumps(j): x for j, x in (json.loads(q) for q in p.read_text().splitlines() if q.endswith("]"))}
+    with ProcessPoolExecutor(WORKERS) as ex, p.open("a") as h:
+        for q in as_completed([ex.submit(kept, f, j) for j in jobs if json.dumps(j) not in done]):
+            j, x = q.result()
+            done[json.dumps(j)] = x
+            h.write(json.dumps([j, x]) + "\n")
+            h.flush()
+    return [done[json.dumps(j)] for j in jobs]
+
+
+def kept(f, j):
+    return j, f(j)
 
 
 def full(t, Y, B_=None):
@@ -108,7 +124,7 @@ def settings_job(a):
 def settings():
     jobs = [(n, i, c, p) for n, q in zip(TARGETS, pmap(tops, TARGETS)) for i, c in enumerate(q) if i for p in range(10)]
     out = {}
-    for n, i, c, (s, f) in pmap(settings_job, jobs):
+    for n, i, c, (s, f) in pmap(settings_job, jobs, "settings"):
         v = out.setdefault(n, {}).setdefault(str(i), dict(s=c[0], L=c[1], trials=0, exceed_scan=0, exceed_fixed=0))
         v["trials"] += 100_000
         v["exceed_scan"] += s
@@ -444,7 +460,7 @@ def leaderboard():
     jobs = [(n, q, p, 50_000) for q in NULLS for n in ns if n not in TARGETS for p in range(4)]
     jobs += [(n, "holdout", p, 1000) for n in ns if not (SIG / "results" / f"{n}.json").exists() for p in range(4)]
     out = {}
-    for n, q, T, s, f, bad in pmap(leader_job, jobs):
+    for n, q, T, s, f, bad in pmap(leader_job, jobs, "leaderboard"):
         v = out.setdefault(n, {}).setdefault(q, dict(trials=0, exceed_scan=0, exceed_fixed=0, invalid=0))
         for key, x in zip(v, (T, s, f, bad)):
             v[key] += x

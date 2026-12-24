@@ -80,6 +80,26 @@ frozen before those lists were downloaded.
 
 Paper-style account: [`MANUSCRIPT.md`](validation/full_survey/MANUSCRIPT.md).
 
+## What sets the recurrence frequency
+
+[`validation/scaling_law/REPORT.md`](validation/scaling_law/REPORT.md) asks whether k follows a law of atomic structure.
+
+- **It does, and the law is conventional.** The lines of an ion form groups, one for each pair of electron
+  configurations. The energy ratios of these groups set k. For two groups, exp(2 pi / k) is a root of the ratio of
+  their energies. This explains the falling series of Pt IV to Pt VIII.
+- **Tested in advance on 335 more NIST lists.** Predicted and listed curves correlate at 0.58, against 0.08 for
+  exchanged predictions (164 lists never used here before). Many of these lists contain calculated wavelengths; with
+  measured ones only it is 0.44 against 0.04 (97 lists). The best k is right within 3% in 32% (measured only: 20%) of
+  the lists, by chance in 4%.
+- **Limits:** the prediction is poor for neutral and singly charged atoms, Fe II among them. One of nine frozen
+  endpoints failed.
+- **Not supported:** 4 pi / ln(3/2), whole numbers of turns, harmonics, confinement conditions, and power laws in
+  nuclear charge, ion charge, radius or ionization energy.
+- **For further use:** a [table of all 255 spectra](validation/scaling_law/DATABASE.md) and frozen predictions for 108 ions
+  with few or no known lines (`validation/scaling_law/predictions/open.csv`).
+
+Paper-style account with the derivation: [`MANUSCRIPT.md`](validation/scaling_law/MANUSCRIPT.md).
+
 ## Repository layout
 
 ```

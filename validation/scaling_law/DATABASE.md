@@ -6,13 +6,13 @@ The 13 spectra with fewer than 200 usable lines are listed but left out of every
 | Column | Filled | Meaning |
 |---|---|---|
 | `spectrum` | 255 | element and stage, I = neutral atom |
-| `element` | 255 | element |
+| `element` | 255 | chemical symbol |
 | `Z` | 255 | nuclear charge |
 | `charge` | 255 | charge of the ion |
 | `electrons` | 255 | number of electrons; the isoelectronic sequence |
-| `period` | 255 | period |
-| `group` | 225 | group |
-| `block` | 255 | block |
+| `period` | 255 | row of the periodic table |
+| `group` | 225 | column of the periodic table; empty for lanthanides and actinides |
+| `block` | 255 | s, p, d or f |
 | `configuration` | 255 | ground configuration (NIST) |
 | `S` | 248 | spin of the ground term |
 | `L` | 248 | orbital angular momentum of the ground term |
@@ -24,7 +24,7 @@ The 13 spectra with fewer than 200 usable lines are listed but left out of every
 | `Zeff_energy` | 255 | n sqrt(2 e), e = Hartree-Fock energy of the outermost electron |
 | `Zeff_radius` | 255 | charge of the hydrogen-like orbital with the same mean radius |
 | `Zeff_Slater` | 255 | Z minus Slater's screening constant |
-| `screening_Slater` | 255 | screening Slater |
+| `screening_Slater` | 255 | Slater's screening constant for the outermost electron |
 | `radius_outer_a0` | 255 | mean radius of the least bound shell, Hartree-Fock, in Bohr radii |
 | `radius_ion_a0` | 255 | mean radius of the largest shell |
 | `radius_core_a0` | 243 | mean radius of the largest inner shell |
@@ -40,34 +40,34 @@ The 13 spectra with fewer than 200 usable lines are listed but left out of every
 | `lines` | 255 | usable lines |
 | `measured_share` | 255 | share of the usable lines with an observed wavelength; the others are calculated from energy levels |
 | `decades` | 255 | range of the list in powers of ten |
-| `lowest_cm` | 255 | lowest cm |
-| `highest_cm` | 255 | highest cm |
+| `lowest_cm` | 255 | smallest wavenumber of the usable lines |
+| `highest_cm` | 255 | largest wavenumber of the usable lines |
 | `sources` | 255 | literature sources in the list |
 | `listed_share` | 226 | share of the allowed pairs of known levels that are listed |
 | `labelled_share` | 255 | lines with two usable configurations |
-| `forbidden_share` | 255 | forbidden share |
+| `forbidden_share` | 255 | lines marked as forbidden (not electric dipole) in the list |
 | `spin_change_share` | 171 | lines that change the spin (LS-labelled lines only) |
 | `same_shell_share` | 207 | lines with no change of n (labelled lines) |
-| `sp_share` | 207 | sp share |
-| `pd_share` | 207 | pd share |
-| `df_share` | 207 | df share |
-| `fg_share` | 207 | fg share |
+| `sp_share` | 207 | lines in which an electron goes between s and p (labelled lines) |
+| `pd_share` | 207 | between p and d |
+| `df_share` | 207 | between d and f |
+| `fg_share` | 207 | between f and g |
 | `arrays` | 212 | number of transition arrays |
 | `arrays_effective` | 212 | 1 / sum of squared shares |
 | `array_1` | 212 | largest array |
-| `array_1_lines` | 212 | array 1 lines |
+| `array_1_lines` | 212 | number of its lines |
 | `array_1_cm` | 212 | geometric mean energy |
 | `array_2` | 210 | second largest array |
-| `array_2_lines` | 210 | array 2 lines |
-| `array_2_cm` | 210 | array 2 cm |
+| `array_2_lines` | 210 | number of its lines |
+| `array_2_cm` | 210 | geometric mean energy |
 | `two_array_share` | 210 | share of the labelled lines in these two |
 | `two_array_ratio` | 210 | higher / lower mean energy |
 | `k_first_order` | 208 | 2 pi / ln(ratio) |
 | `k` | 255 | best frequency in ln E (survey scan, at least 3 cycles) |
-| `k_low` | 255 | 68% interval |
-| `k_high` | 255 | k high |
+| `k_low` | 255 | 68% interval, lower end |
+| `k_high` | 255 | 68% interval, upper end |
 | `recurrence_ratio` | 255 | lambda = exp(2 pi / k) |
-| `amplitude` | 255 | amplitude |
+| `amplitude` | 255 | relative amplitude A of the fitted wave |
 | `phase` | 255 | phase in ln(E / 1 per cm) |
 | `cycles` | 255 | cycles inside the range |
 | `stable` | 255 | same k with three bin sizes |

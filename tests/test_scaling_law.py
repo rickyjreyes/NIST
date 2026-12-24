@@ -105,4 +105,53 @@ def test_frozen_predictions():
     assert "Fe_II" not in J("prospective/manifest.json")
 
 
+def test_evaluation_of_the_frozen_predictions():
+    """The single evaluation of 335 new lists. The failed endpoint A3 stays on record."""
+    P = J("prospective.json")
+    assert P["code_changed_after_freeze"] == [] and P["lists"] == dict(P["lists"], downloaded=335, scanned=331, never_held_scanned=236)
+    a, b = P["tier_a"], P["tier_b"]
+    assert (a["tested"], b["tested"]) == (102, 164)
+    assert a["match"]["mean"] == pytest.approx(.2014, abs=1e-3) and b["match"]["mean"] == pytest.approx(.5752, abs=1e-3)
+    assert a["match"]["p"] < 1e-4 and b["match"]["p"] < 1e-4
+    assert a["best_k"]["gain"] < -1000 and a["best_k"]["p"] > .05  # A3 failed
+    assert b["best_k"]["gain"] > 100 and b["best_k"]["p"] < .001
+    Q = pd.read_csv(SL / "prospective.csv").set_index("spectrum")
+    B = Q[Q.strict & Q.tier_b_match.notna()]
+    assert len(B) == 164 and B.tier_b_match.mean() == pytest.approx(b["match"]["mean"], abs=1e-3)
+    assert (np.abs(np.log(B.tier_b_k / B.k)) < np.log(1.03)).mean() == pytest.approx(b["best_k"]["within_3pct"]["share"], abs=.01)
+
+
+def test_what_came_after_the_evaluation():
+    m = J("posthoc/measured.json")["tier_b"]["measured lines only"]
+    assert m["match"]["spectra"] == 97 and m["match"]["mean"] == pytest.approx(.436, abs=1e-3) and m["match"]["p"] < 1e-4
+    n, o = J("posthoc/numerics.json"), J("posthoc/order.json")
+    assert n["new"]["same_best_k"] == n["new"]["lists"] == 331 and n["survey"]["same_best_k"] == n["survey"]["lists"] == 241
+    assert abs(o["shuffled_rows"]["mean"] - o["frozen"]["mean"]) < .01  # the order of the rows gives nothing away
+    L = pd.read_csv(SL / "posthoc" / "laws.csv").set_index("law")
+    assert len(L) == 21 and set(L.kind[L.supported]) == {"atomic structure"} and not L.supported[L.kind == "WCT"].any()
+    h = J("posthoc/hydrogenic.json")["light"]
+    assert h["energies_grow_by"] > 50 and h["match_lowest"] > .96
+    assert all(abs(v) < .2 for k, q in h.items() if k.startswith("phase_at") for v in q.values())
+
+
+def test_open_predictions_are_unchanged():
+    sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+    O, T = J("predictions/open.json"), pd.read_csv(SL / "predictions" / "open.csv")
+    assert sha(SL / "predictions" / "open.csv") == O["table_sha256"] == OPEN and sha(SL / "predictions" / "curves_open.npz") == O["curves_sha256"]
+    assert sha(SL / "predictions" / "curves_b.npz") == CURVES_B and sha(SL / "prospective" / "manifest.json") == MANIFEST
+    assert len(T) == O["ions"] == 108 and (T.lines_in_database == 0).sum() == 101 and (T.lines_in_database < 60).all()
+    for d, v in J("dshell_formula.json").items():
+        if d != "against the lists":
+            assert v["rms_error_ln_ratio"] < .01
+
+
+def test_ordinary_theory_reaches_the_peaks():
+    H = pd.read_csv(SL / "ordinary.csv").set_index("spectrum").p_height
+    assert len(H.dropna()) == 198 and H["Pt_VIII"] > .9 and H["Fe_II"] > .9
+    assert "Zr_I" not in H.dropna() and "Nb_I" not in H.dropna()
+
+
 TIER_A = "f6c31665ed8bb66156c5ffc8632b047f8fef63dea51bfc1ea947b70b7923fefe"
+CURVES_B = "c6b4bb7682f3d84ee01cd2daa9d53d167377633c7e34d80244348dfe6d62f3ec"
+MANIFEST = "b8bc7d6138818d0e46e3ad05622428dec75a0134e9563dea49ca5f39113e3955"
+OPEN = "f21ecf4d87ca4e88f63f46f30a251ca78454831213d7a4a681270737859b561e"

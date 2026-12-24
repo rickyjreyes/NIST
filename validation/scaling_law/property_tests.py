@@ -1,7 +1,7 @@
 """Every atomic property against k, amplitude and phase: python property_tests.py. Writes property_tests.csv, group_tests.csv.
 
 Rank correlations over the 242 spectra with at least 200 lines; 20,000 permutations; Holm over all tests of the table.
-rho_controlled   line count, range of the list and number of arrays removed (ranks)
+rho_controlled   line count and range of the list removed (ranks)
 rho_twins        mean of the two wave-free twins: what the catalogue alone gives
 rho_beyond       what is left of the k correlation after the k of conventional theory is removed as well (198 spectra)
 Phase is an angle: its correlation is the largest linear-circular correlation, always positive.

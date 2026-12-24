@@ -46,7 +46,8 @@ def grid(ax, axis="y"):
 def significance(T):
     fig, ax = plt.subplots(figsize=(11.5, 5.6))
     tw = np.sort([w["p_scan"] for d in T if d["tw"] and d["lines"] >= 200 for w in d["tw"]["twins"]])
-    p = np.sort([pc(d) for d in T if d["lines"] >= 200])
+    R = pd.read_csv(FS / "ranking.csv").query("lines >= 200").sort_values("p_cox")  # with the runs of up to 20,000,000
+    p = R.p_cox.to_numpy()
     q = np.sort([(d["nulls"]["poisson"]["scan"] + 1) / (d["nulls"]["poisson"]["trials"] + 1) for d in T if d["lines"] >= 200])
     for v, c, w in ((q, AQUA, 1.8), (tw, SOFT, 5), (p, BLUE, 2.4)):
         ax.plot((np.arange(len(v)) + .5) / len(v), v, color=c, lw=w)
@@ -54,12 +55,15 @@ def significance(T):
     ax.set_xscale("log")
     ax.set_yscale("log")
     ax.set_xlim(.4 / len(p), 1)
-    ax.set_ylim(3e-6, 1.3)
+    ax.set_ylim(2e-8, 1.3)
+    for i, n in enumerate(R.spectrum[:4]):
+        ax.plot((i + .5) / len(p), p[i], "o", color=BLUE, ms=6, mec="white", mew=1)
+        ax.annotate(nice(n), ((i + .5) / len(p), p[i]), (8, -13 if n == "Pt_VII" else -4), textcoords="offset points", color=INK, fontsize=9)
     ax.set_xlabel("share of spectra with a smaller p-value")
     ax.set_ylabel("p-value of the highest peak")
     grid(ax)
     ax.legend(handles=[line(BLUE, "real spectra, against random clumps", lw=2.4), line(SOFT, "simulated spectra without a wave, same procedure", lw=5), line(AQUA, "real spectra, against independent lines (historical test)", lw=1.8), line(MUTED, "pure chance", lw=1, ls=(0, (4, 3)))], frameon=False, loc="lower right")
-    title(fig, f"All {len(p)} spectra: are there more strong peaks than clumping gives?", "If the blue line followed the thick grey one, clumping would explain everything. The grey line cannot go below 0.0005 (2,000 simulations each).", .93)
+    title(fig, f"All {len(p)} spectra: are there more strong peaks than clumping gives?", "If the blue line followed the thick grey one, clumping would explain everything.\nThe number of simulations sets the smallest possible value: grey 0.0005, green 0.00005. Pt VIII: none of 20 million.", .93)
     save(fig, "fig1_significance")
 
 

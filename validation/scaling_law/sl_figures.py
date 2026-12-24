@@ -324,7 +324,7 @@ def fig12():
     ax.axhline(0, color=INK, lw=.8)
     ax.set_xticks([0, 1, 2], ["A: Z, charge,\nline count", "B: names of\nthe shells", "B, measured\nlines only"], color=INK, fontsize=9)
     ax.set_xlim(-.5, 2.65)
-    ax.set_title("Correlation of measured and predicted curve", fontsize=10, loc="left")
+    ax.set_title("Correlation of listed and predicted curve", fontsize=10, loc="left")
     ax.legend(handles=[line(SOFT, "one list", marker="o", ls="", ms=5), line(BLUE, "mean, own prediction", lw=3), line(ORANGE, "mean, shuffled predictions", lw=3)], frameon=False, fontsize=8.5, loc="lower center", bbox_to_anchor=(.5, -.36), ncol=3, columnspacing=1.2)
     grid(ax)
     none = set(W.index[W.measured == 0])

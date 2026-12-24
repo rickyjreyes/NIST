@@ -1,74 +1,134 @@
 {
  "ions": 35,
- "values_of_k": 20,
- "k = 77.58": [
-  {
-   "spectrum": "He_II",
-   "Z": 2,
-   "k": 77.582,
-   "phase": 0.75086,
-   "phase_expected": 0.7508599999999999,
-   "difference": 0.0
-  },
-  {
-   "spectrum": "C_VI",
-   "Z": 6,
-   "k": 77.582,
-   "phase": -0.073725,
-   "phase_expected": -0.0682138650497599,
-   "difference": -0.005511134950285879
-  },
-  {
-   "spectrum": "N_VII",
-   "Z": 7,
-   "k": 77.582,
-   "phase": 1.1233,
-   "phase_expected": 1.1458912789518898,
-   "difference": -0.02259127895191071
-  },
-  {
-   "spectrum": "O_VIII",
-   "Z": 8,
-   "k": 77.582,
-   "phase": -0.75101,
-   "phase_expected": -0.7238178047007828,
-   "difference": -0.027192195299246436
-  }
+ "light_against_heavy": 0.5970243620289203,
+ "neither": [
+  "Li_III",
+  "Na_XI"
  ],
- "k = 71.60": [
-  {
-   "spectrum": "F_IX",
-   "Z": 9,
-   "k": 71.601,
-   "phase": -0.53076,
-   "phase_expected": -0.5307599999999999,
-   "difference": 0.0
+ "light": {
+  "ions": [
+   "He_II",
+   "Be_IV",
+   "C_VI",
+   "N_VII",
+   "O_VIII",
+   "F_IX",
+   "Ne_X",
+   "Si_XIV",
+   "P_XV"
+  ],
+  "lines": [
+   136,
+   140
+  ],
+  "energies_grow_by": 56.25,
+  "match_mean": 0.9879512116769287,
+  "match_lowest": 0.9655476017355538,
+  "two_maxima": {
+   "He_II": {
+    "k": 77.582,
+    "height_at_77_6": 118.29242706298828,
+    "height_at_71_6": 109.76419830322266
+   },
+   "Be_IV": {
+    "k": 77.646,
+    "height_at_77_6": 117.8912353515625,
+    "height_at_71_6": 105.75880432128906
+   },
+   "C_VI": {
+    "k": 77.582,
+    "height_at_77_6": 112.5018081665039,
+    "height_at_71_6": 103.94894409179688
+   },
+   "N_VII": {
+    "k": 77.582,
+    "height_at_77_6": 106.98145294189453,
+    "height_at_71_6": 101.2267074584961
+   },
+   "O_VIII": {
+    "k": 77.582,
+    "height_at_77_6": 106.98145294189453,
+    "height_at_71_6": 101.2267074584961
+   },
+   "F_IX": {
+    "k": 71.601,
+    "height_at_77_6": 98.29544830322266,
+    "height_at_71_6": 105.33190155029297
+   },
+   "Ne_X": {
+    "k": 71.601,
+    "height_at_77_6": 95.85261535644531,
+    "height_at_71_6": 104.13130950927734
+   },
+   "Si_XIV": {
+    "k": 71.601,
+    "height_at_77_6": 75.96017456054688,
+    "height_at_71_6": 119.5777816772461
+   },
+   "P_XV": {
+    "k": 71.601,
+    "height_at_77_6": 75.96017456054688,
+    "height_at_71_6": 119.5777816772461
+   }
   },
-  {
-   "spectrum": "Ne_X",
-   "Z": 10,
-   "k": 71.601,
-   "phase": -3.0684,
-   "phase_expected": -3.052225948872877,
-   "difference": -0.016174051127123334
+  "phase_at_77.582_minus_theorem": {
+   "He_II": -0.0756,
+   "Be_IV": 0.1912,
+   "C_VI": -0.0708,
+   "N_VII": -0.0537,
+   "O_VIII": -0.0491,
+   "F_IX": -0.0325,
+   "Ne_X": -0.0199,
+   "Si_XIV": 0.0514,
+   "P_XV": 0.06
   },
-  {
-   "spectrum": "Si_XIV",
-   "Z": 14,
-   "k": 71.601,
-   "phase": -1.0518,
-   "phase_expected": -0.9702407200671068,
-   "difference": -0.08155927993288614
-  },
-  {
-   "spectrum": "P_XV",
-   "Z": 15,
-   "k": 71.601,
-   "phase": 1.6267,
-   "phase_expected": 1.716212711617633,
-   "difference": -0.0895127116176262
+  "phase_at_71.601_minus_theorem": {
+   "He_II": -0.0984,
+   "Be_IV": 0.1678,
+   "C_VI": -0.0765,
+   "N_VII": -0.0506,
+   "O_VIII": -0.0464,
+   "F_IX": -0.0207,
+   "Ne_X": -0.0045,
+   "Si_XIV": 0.061,
+   "P_XV": 0.0689
   }
- ],
+ },
+ "heavy": {
+  "ions": [
+   "S_XVI",
+   "Cl_XVII",
+   "Ar_XVIII",
+   "K_XIX",
+   "Ca_XX",
+   "Sc_XXI",
+   "Ti_XXII",
+   "V_XXIII",
+   "Cr_XXIV",
+   "Mn_XXV",
+   "Fe_XXVI",
+   "Co_XXVII",
+   "Ni_XXVIII",
+   "Cu_XXIX",
+   "Zn_XXX",
+   "Ga_XXXI",
+   "Ge_XXXII",
+   "As_XXXIII",
+   "Se_XXXIV",
+   "Br_XXXV",
+   "Kr_XXXVI",
+   "Rb_XXXVII",
+   "Sr_XXXVIII",
+   "Y_XXXIX"
+  ],
+  "lines": [
+   93,
+   112
+  ],
+  "energies_grow_by": 5.94140625,
+  "match_mean": 0.9260860694311003,
+  "match_lowest": 0.8010375853374742
+ },
  "all": [
   {
    "spectrum": "He_II",

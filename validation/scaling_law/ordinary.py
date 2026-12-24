@@ -123,7 +123,7 @@ def excess(trials=2000):
         out = dict(spectrum=name, arrays=len(both), lines=len(l), lines_in_arrays=sum(map(len, meas.values())), observed=height(l), observed_arrays_only=height(np.concatenate(list(meas.values()))), theory=height(np.concatenate(list(theo.values()))),
                    measured_means=height(np.concatenate([theo[j] - theo[j].mean() + meas[j].mean() for j in both])), measured_shapes=height(np.concatenate([meas[j] - meas[j].mean() + theo[j].mean() for j in both])),
                    one_line_per_array=height(np.concatenate([np.full(len(meas[j]), meas[j].mean()) for j in both])))
-        # versions with the measured shapes, with the measured means, and pure theory with series kept together
+        # versions with the measured shapes, with the measured means, pure theory with series kept together, and pure theory with the error it really has in this spectrum
         conf = sorted({c for j in both for c in names[j].split(">")})
         sd, S = spread(Z - N), F.Spectrum(name, np.exp(l))
         # members of a Rydberg series (same core, same l) move together, by an energy that falls as 1/n^3
@@ -137,15 +137,21 @@ def excess(trials=2000):
         scale = {c: (low[key[c]] / scale[c]) ** 3 for c in key}
         sign, order = np.where(d["reverse"], -1.0, 1.0), sorted(low, key=str)
         pair = [str(a_).split(">") for a_ in d["arrays"]]
-        for how in ("shapes", "means", "series"):
+        own = float(np.quantile(np.abs([np.exp(meas[j]).mean() - np.exp(theo[j]).mean() for j in both]), .68)) / np.sqrt(2)
+        out |= dict(error_eV_class=sd * np.sqrt(2) / 8065.544, error_eV_own=own * np.sqrt(2) / 8065.544)
+        for how in ("shapes", "means", "series", "own_error"):
             Y, n = np.zeros((trials, S.n)), np.zeros(trials)
             for q in range(trials):
                 if how == "shapes":
                     s = dict(zip(conf, g.normal(0, sd, len(conf))))
                     v = np.concatenate([np.log(np.maximum(np.abs(np.exp(meas[j] - meas[j].mean() + theo[j].mean()) + s[names[j].split(">")[1]] - s[names[j].split(">")[0]]), 1e-9)) for j in both])
-                elif how == "series":
-                    m = dict(zip(order, g.normal(0, sd, len(order))))
-                    move = np.array([m[key[b_]] * scale[b_] - m[key[a_]] * scale[a_] for a_, b_ in pair])
+                elif how in ("series", "own_error"):
+                    if how == "series":
+                        m = dict(zip(order, g.normal(0, sd, len(order))))
+                        move = np.array([m[key[b_]] * scale[b_] - m[key[a_]] * scale[a_] for a_, b_ in pair])
+                    else:
+                        m = {c: e for c, e in zip(sorted(key), g.normal(0, own, len(key)))}
+                        move = np.array([m[b_] - m[a_] for a_, b_ in pair])
                     w = dict(d, x=np.maximum(np.abs(sign * d["x"] + move[d["array"].astype(int)]), 1e-9), gA=d["gA"] * np.exp(g.standard_normal(len(d["x"]))))
                     v = np.log(w["x"][select(w)])
                 else:  # measured means, theoretical shapes with uncertain strengths
@@ -157,8 +163,8 @@ def excess(trials=2000):
                 Y[q], n[q] = np.histogram(v, S.n, (S.lo, S.lo + S.R))[0], len(v)
             C = S.curve(F.MAIN, Y)
             h = np.where(np.isfinite(C), C, 0).max(1) / n
-            for tag, o in (("", S.obs / S.N), ("_covered_lines", out["observed_arrays_only"])):  # the theory has no lines with l above 4
-                out[("p_series_together" if how == "series" else f"p_measured_{how}") + tag] = float((np.sum(h >= o) + 1) / (trials + 1))
+            for tag, o in (("", S.obs / S.N), ("_covered_lines", out["observed_arrays_only"])):  # the theory lacks states with l above 4 or very high n, and forbidden lines
+                out[{"series": "p_series_together", "own_error": "p_own_error"}.get(how, f"p_measured_{how}") + tag] = float((np.sum(h >= o) + 1) / (trials + 1))
         rows.append(out)
     X = pd.DataFrame(rows)
     X.to_csv(SL / "ordinary_excess.csv", index=False, float_format="%.5g")
