@@ -14,7 +14,7 @@ os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
 
 import numpy as np
 
-from model import FS, SL, labels, select, theory  # noqa: F401  (sets the paths)
+from model import FS, SL  # sets the paths
 import fs_engine as F
 from fs_data import lines as nist
 

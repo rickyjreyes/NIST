@@ -17,7 +17,7 @@ import pandas as pd
 SL = Path(__file__).resolve().parent
 FS = SL.parent / "full_survey"
 sys.path[:0] = [str(FS), str(SL)]
-from atom import CM, LET, Atom, shells  # noqa: E402
+from atom import CM, LET  # noqa: E402
 from terms import SCALE, Parity, lines, solve_all  # noqa: E402
 
 ORDER = [(1, 0), (2, 0), (2, 1), (3, 0), (3, 1), (3, 2), (4, 0), (4, 1), (4, 2), (5, 0), (5, 1), (4, 3), (5, 2), (6, 0), (6, 1)]  # closed shells of a core, from inside
@@ -124,7 +124,7 @@ TOP = 11  # higher members of a series come from the quantum defect of n = 10 an
 
 
 def theory(name, max_dim=13000, cover=.97, force=False, scale=SCALE):
-    """All lines of the arrays named in the list: x, gA, S, upper energy, array number; and a table of the arrays."""
+    """Lines of the arrays named in the list; cached. Uses the names of the configurations and the number of lines, no line position."""
     f = TH / f"{name}.npz"
     if f.exists() and not force:
         z = np.load(f, allow_pickle=False)
@@ -132,6 +132,18 @@ def theory(name, max_dim=13000, cover=.97, force=False, scale=SCALE):
     n, share = labels(name)
     if not len(n):
         return None
+    d = predict(*ion(name), n, max_dim, cover, scale)
+    if d is not None:
+        d["share"] = share
+        TH.mkdir(exist_ok=True)
+        np.savez_compressed(f, **d)
+    return d
+
+
+def predict(Z, N, n, max_dim=13000, cover=.97, scale=SCALE):
+    """Conventional atomic theory for given arrays. n: Series (lower, upper) -> number of lines.
+
+    Returns x, gA, S and array number of the lines; a table (array, number of lines, energy) of the arrays."""
     keep, got = [], 0
     for (a, b), c in n.items():
         if dimension(a) <= max_dim and dimension(b) <= max_dim and max(s[1] for s in a + b) <= 4:
@@ -141,7 +153,6 @@ def theory(name, max_dim=13000, cover=.97, force=False, scale=SCALE):
             break
     if not keep:
         return None
-    Z, N = ion(name)
     confs = list(dict.fromkeys(c for a, b, _ in keep for c in (a, b)))
     need = list(dict.fromkeys(q for c in confs for q in ((member(c, TOP), member(c, TOP - 1)) if series(c) else (c,))))
     atoms = solve_all(Z, [text(c) for c in need], strict=False)
@@ -170,11 +181,8 @@ def theory(name, max_dim=13000, cover=.97, force=False, scale=SCALE):
     if not out:
         return None
     q = np.concatenate(out)
-    d = dict(x=q[:, 0], gA=q[:, 1], S=q[:, 2], array=q[:, 4].astype(np.int16), reverse=q[:, 5] > 0, table=np.array(T, float),
-             arrays=np.array([f"{text(a)}>{text(b)}" for a, b, _ in keep]), share=share, covered=sum(t[1] for t in T) / n.sum(), eav=np.array([E.get(c, np.nan) for c in confs]), confs=np.array([text(c) for c in confs]))
-    TH.mkdir(exist_ok=True)
-    np.savez_compressed(f, **d)
-    return d
+    return dict(x=q[:, 0], gA=q[:, 1], S=q[:, 2], array=q[:, 4].astype(np.int16), reverse=q[:, 5] > 0, table=np.array(T, float),
+                arrays=np.array([f"{text(a)}>{text(b)}" for a, b, _ in keep]), covered=sum(t[1] for t in T) / n.sum(), eav=np.array([E.get(c, np.nan) for c in confs]), confs=np.array([text(c) for c in confs]))
 
 
 def select(d, counts=True, total=None):

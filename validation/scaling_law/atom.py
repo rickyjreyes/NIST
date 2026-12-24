@@ -127,7 +127,6 @@ class Atom:
         self.w = np.array([s[2] for s in self.sh], float)
         self.N = int(self.w.sum())
         self.b = b = basis or Basis(Z, Z - self.N + 1, max(s[0] for s in self.sh), rel=rel)
-        ls = [s[1] for s in self.sh]
         self.closed = [s[2] == 4 * s[1] + 2 for s in self.sh]
         if start:
             P = [start.get((n, l)) for n, l, _ in self.sh]
@@ -143,7 +142,7 @@ class Atom:
                     e, u = np.linalg.eigh(b.h[l] + (b.f[l] * (b.w * v)) @ b.f[l].T)
                     P[i] = u[:, n - l - 1]
         self.c = P
-        E0, hist, best = 0.0, [], None
+        E0, hist = 0.0, []
         self.c = self.orth(self.c)
         for it in range(maxiter):  # DIIS on the Fock matrices of all shells together
             F, E = self.fock()

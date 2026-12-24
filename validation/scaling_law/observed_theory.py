@@ -1,4 +1,4 @@
-"""Observed curve D(k) against the curve predicted by conventional atomic theory: python compare.py [workers]. Writes match/<spectrum>.npz.
+"""Observed curve D(k) against the curve predicted by conventional atomic theory: python observed_theory.py [workers]. Writes match/<spectrum>.npz.
 
 Every curve lives on the grid KG (0.5 to 80); values below three cycles are nan.
 obs       the NIST list
@@ -65,7 +65,6 @@ def one(name):
 
 
 if __name__ == "__main__":
-    import pandas as pd
     OUT.mkdir(exist_ok=True)
     names = sys.argv[2:] or [p.stem for p in TH.glob("*.npz")]
     with ProcessPoolExecutor(int(sys.argv[1]) if len(sys.argv) > 1 else 2) as ex:

@@ -29,6 +29,7 @@ BB = np.array([0, .5, 1, 1.5, 2.2, 3, 4, 6, 9])  # for laws that name one k
 TAU = np.array([.03, .08, .2])
 HAT = np.geomspace(2, 400, 220)
 K_STAR = 4 * np.pi / np.log(1.5)
+K1 = 1 / np.linspace(1 / 40, 1 / 3, 400)  # base frequencies of the harmonic law
 
 
 def table():
@@ -109,6 +110,19 @@ class Points:
         return np.concatenate(out)
 
 
+class Harmonics:
+    """k = n k1 with one k1 between 3 and 40 for all spectra: s = (1 + cos(2 pi k / k1)) / 2."""
+    applies = None
+
+    def gains(self, D):
+        self.applies = D.n
+        if getattr(self, "of", None) is not D.P0:
+            self.of, s = D.P0, (1 + np.cos(2 * np.pi * KC[None] / K1[:, None])) / 2
+            self.Z = np.log(np.stack([np.exp(b * s) @ D.P0.T for b in BB]))  # [b, k1, spectra]
+        u = (1 + np.cos(2 * np.pi * D.k[None] / K1[:, None])) / 2
+        return (BB[:, None, None] * u[None] - self.Z).reshape(-1, D.n)
+
+
 def held_out(G, fold):
     """Settings chosen on the other folds; gain of every spectrum."""
     t, out = G.sum(1), np.zeros(G.shape[1])
@@ -147,7 +161,7 @@ def neighbour(key, near):
     return f
 
 
-def regression(cols, D, k):
+def refit(cols, D, k):
     """ln k = a + sum b_i ln x_i by a mixture fit (line plus uniform), refitted for every fold."""
     X = np.column_stack([np.ones(D.n)] + [np.log(np.maximum(D.T[c].to_numpy(float), 1e-9)) for c in cols])
     X = np.where(np.isfinite(X), X, 0)
@@ -171,7 +185,7 @@ class Regression:
         self.cols, self.applies = cols, None
 
     def held(self, D):
-        H = regression(self.cols, D, D.k)
+        H = refit(self.cols, D, D.k)
         self.applies, out = D.n, np.zeros(D.n)
         for v, h in H.items():
             G = Points(lambda _, h=h: h).gains(D)
@@ -204,8 +218,26 @@ def from_match(T, tag):
     return S
 
 
-def arrays_only(T, energy):
+def from_versions(T, folder="ordinary"):
+    """Mean of the normalized curves of 200 theoretical versions (ordinary.py): what stays after the known error of the theory."""
+    S = np.zeros((len(T), len(KG)))
+    for i, n in enumerate(T.spectrum):
+        f = SL / folder / f"{n}.npz"
+        if f.exists():
+            c = np.load(f)["score"]
+            S[i, len(KG) - len(c):] = c
+    return S
+
+
+def array_curve(n, z, energy):
     """|sum_a N_a exp(i k ln E_a)|^2 with the arrays' line counts and energies from `energy(name, table)`."""
+    e, w = energy(n, z)
+    ok = np.isfinite(e) & (np.abs(e) > 0)
+    s = np.abs((w[ok, None] * np.exp(1j * KG[None] * np.log(np.abs(e[ok]))[:, None])).sum(0)) ** 2
+    return s / s.max()
+
+
+def arrays_only(T, energy):
     S = np.zeros((len(T), len(KG)))
     for i, n in enumerate(T.spectrum):
         f = TH / f"{n}.npz"
@@ -214,11 +246,7 @@ def arrays_only(T, energy):
         z = np.load(f)
         if float(z["share"]) * float(z["covered"]) < .5:
             continue
-        e, w = energy(n, z)
-        ok = np.isfinite(e) & (np.abs(e) > 0)
-        a = (w[ok, None] * np.exp(1j * KG[None] * np.log(np.abs(e[ok]))[:, None])).sum(0) / w[ok].sum()
-        S[i] = np.abs(a) ** 2
-        S[i] /= S[i].max()
+        S[i] = array_curve(n, z, energy)
     return S
 
 
@@ -309,6 +337,7 @@ def build(T):
         "confinement between shell radii": (Curves(comb(2 * ln(T.radius_largest / T.radius_core))), 0, "WCT"),
         "confinement between nucleus and atom": (Curves(comb(2 * ln(T.radius_largest / nucleus))), 0, "WCT"),
         "scale invariance: one free k for all": (Points(universal), 1, "scale invariance"),
+        "harmonics of one free base frequency": (Harmonics(), 1, "WCT"),
         "coverage: k = c / range": (Points(over_length), 1, "coverage"),
         "power law in Z": (Points(power("Z")), 2, "empirical"),
         "power law in charge + 1": (Points(power("stage")), 2, "empirical"),
@@ -326,6 +355,7 @@ def build(T):
         "arrays, Hartree-Fock means and widths (closed form)": (Curves(gaussian_arrays(T, hf_moments)), 0, "atomic structure"),
         "lines, Hartree-Fock, strongest overall": (Curves(from_match(T, "total")), 0, "atomic structure"),
         "lines, Hartree-Fock, counts per array": (Curves(from_match(T, "labels")), 0, "atomic structure"),
+        "lines, Hartree-Fock, averaged over its energy error": (Curves(from_versions(T)), 0, "atomic structure"),
         # uses the positions: a description, not a prediction
         "arrays, measured means and widths (closed form)": (Curves(gaussian_arrays(T, measured_moments)), 0, "description"),
     }

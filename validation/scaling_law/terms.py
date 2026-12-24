@@ -5,7 +5,6 @@ the usual reduction for neglected correlation (Cowan). Configurations of one par
 """
 import ctypes
 import subprocess
-from math import sqrt
 from pathlib import Path
 
 import numpy as np
