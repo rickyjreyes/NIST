@@ -1,0 +1,284 @@
+{
+ "ions": 35,
+ "values_of_k": 20,
+ "k = 77.58": [
+  {
+   "spectrum": "He_II",
+   "Z": 2,
+   "k": 77.582,
+   "phase": 0.75086,
+   "phase_expected": 0.7508599999999999,
+   "difference": 0.0
+  },
+  {
+   "spectrum": "C_VI",
+   "Z": 6,
+   "k": 77.582,
+   "phase": -0.073725,
+   "phase_expected": -0.0682138650497599,
+   "difference": -0.005511134950285879
+  },
+  {
+   "spectrum": "N_VII",
+   "Z": 7,
+   "k": 77.582,
+   "phase": 1.1233,
+   "phase_expected": 1.1458912789518898,
+   "difference": -0.02259127895191071
+  },
+  {
+   "spectrum": "O_VIII",
+   "Z": 8,
+   "k": 77.582,
+   "phase": -0.75101,
+   "phase_expected": -0.7238178047007828,
+   "difference": -0.027192195299246436
+  }
+ ],
+ "k = 71.60": [
+  {
+   "spectrum": "F_IX",
+   "Z": 9,
+   "k": 71.601,
+   "phase": -0.53076,
+   "phase_expected": -0.5307599999999999,
+   "difference": 0.0
+  },
+  {
+   "spectrum": "Ne_X",
+   "Z": 10,
+   "k": 71.601,
+   "phase": -3.0684,
+   "phase_expected": -3.052225948872877,
+   "difference": -0.016174051127123334
+  },
+  {
+   "spectrum": "Si_XIV",
+   "Z": 14,
+   "k": 71.601,
+   "phase": -1.0518,
+   "phase_expected": -0.9702407200671068,
+   "difference": -0.08155927993288614
+  },
+  {
+   "spectrum": "P_XV",
+   "Z": 15,
+   "k": 71.601,
+   "phase": 1.6267,
+   "phase_expected": 1.716212711617633,
+   "difference": -0.0895127116176262
+  }
+ ],
+ "all": [
+  {
+   "spectrum": "He_II",
+   "lines": 140,
+   "range": 4.4325,
+   "k": 77.582
+  },
+  {
+   "spectrum": "Li_III",
+   "lines": 89,
+   "range": 4.4325,
+   "k": 41.507
+  },
+  {
+   "spectrum": "Be_IV",
+   "lines": 136,
+   "range": 4.4325,
+   "k": 77.646
+  },
+  {
+   "spectrum": "C_VI",
+   "lines": 137,
+   "range": 4.4325,
+   "k": 77.582
+  },
+  {
+   "spectrum": "N_VII",
+   "lines": 137,
+   "range": 4.4325,
+   "k": 77.582
+  },
+  {
+   "spectrum": "O_VIII",
+   "lines": 137,
+   "range": 4.4325,
+   "k": 77.582
+  },
+  {
+   "spectrum": "F_IX",
+   "lines": 137,
+   "range": 4.4325,
+   "k": 71.601
+  },
+  {
+   "spectrum": "Ne_X",
+   "lines": 137,
+   "range": 4.4325,
+   "k": 71.601
+  },
+  {
+   "spectrum": "Na_XI",
+   "lines": 154,
+   "range": 3.7993,
+   "k": 37.657
+  },
+  {
+   "spectrum": "Si_XIV",
+   "lines": 137,
+   "range": 4.4325,
+   "k": 71.601
+  },
+  {
+   "spectrum": "P_XV",
+   "lines": 137,
+   "range": 4.4325,
+   "k": 71.601
+  },
+  {
+   "spectrum": "S_XVI",
+   "lines": 93,
+   "range": 10.419,
+   "k": 64.825
+  },
+  {
+   "spectrum": "Cl_XVII",
+   "lines": 93,
+   "range": 10.304,
+   "k": 64.762
+  },
+  {
+   "spectrum": "Ar_XVIII",
+   "lines": 95,
+   "range": 10.247,
+   "k": 64.825
+  },
+  {
+   "spectrum": "K_XIX",
+   "lines": 109,
+   "range": 10.189,
+   "k": 48.41
+  },
+  {
+   "spectrum": "Ca_XX",
+   "lines": 93,
+   "range": 10.074,
+   "k": 64.825
+  },
+  {
+   "spectrum": "Sc_XXI",
+   "lines": 93,
+   "range": 10.016,
+   "k": 64.698
+  },
+  {
+   "spectrum": "Ti_XXII",
+   "lines": 95,
+   "range": 9.9587,
+   "k": 65.175
+  },
+  {
+   "spectrum": "V_XXIII",
+   "lines": 95,
+   "range": 9.9011,
+   "k": 32.058
+  },
+  {
+   "spectrum": "Cr_XXIV",
+   "lines": 95,
+   "range": 9.8436,
+   "k": 64.857
+  },
+  {
+   "spectrum": "Mn_XXV",
+   "lines": 95,
+   "range": 9.786,
+   "k": 59.067
+  },
+  {
+   "spectrum": "Fe_XXVI",
+   "lines": 95,
+   "range": 9.7284,
+   "k": 64.857
+  },
+  {
+   "spectrum": "Co_XXVII",
+   "lines": 95,
+   "range": 9.6709,
+   "k": 64.698
+  },
+  {
+   "spectrum": "Ni_XXVIII",
+   "lines": 95,
+   "range": 9.6133,
+   "k": 65.016
+  },
+  {
+   "spectrum": "Cu_XXIX",
+   "lines": 95,
+   "range": 9.5557,
+   "k": 47.996
+  },
+  {
+   "spectrum": "Zn_XXX",
+   "lines": 93,
+   "range": 9.4982,
+   "k": 64.794
+  },
+  {
+   "spectrum": "Ga_XXXI",
+   "lines": 103,
+   "range": 9.6133,
+   "k": 32.313
+  },
+  {
+   "spectrum": "Ge_XXXII",
+   "lines": 93,
+   "range": 9.4406,
+   "k": 33.458
+  },
+  {
+   "spectrum": "As_XXXIII",
+   "lines": 93,
+   "range": 9.383,
+   "k": 64.73
+  },
+  {
+   "spectrum": "Se_XXXIV",
+   "lines": 93,
+   "range": 9.3255,
+   "k": 32.822
+  },
+  {
+   "spectrum": "Br_XXXV",
+   "lines": 93,
+   "range": 9.2679,
+   "k": 33.108
+  },
+  {
+   "spectrum": "Kr_XXXVI",
+   "lines": 95,
+   "range": 9.2679,
+   "k": 33.394
+  },
+  {
+   "spectrum": "Rb_XXXVII",
+   "lines": 111,
+   "range": 9.2103,
+   "k": 48.378
+  },
+  {
+   "spectrum": "Sr_XXXVIII",
+   "lines": 112,
+   "range": 9.2103,
+   "k": 50.128
+  },
+  {
+   "spectrum": "Y_XXXIX",
+   "lines": 93,
+   "range": 9.1528,
+   "k": 31.963
+  }
+ ]
+}

@@ -5,6 +5,7 @@ swap       gap of one ion, array shapes of another
 coverage   other windows, other backgrounds, other smallest numbers of cycles
 forces     theory with spin-orbit or electrostatic splitting switched off
 chance     how often five lists without a wave fall in order as cleanly
+shape      the closed form piece by piece: distance, phase and width of the two arrays, and which order wins
 """
 import json
 import os
@@ -158,7 +159,37 @@ def chance(trials=1500):
     return out
 
 
+def shape():
+    """Two arrays: |F|^2 has maxima where k D + t2 - t1 = 2 pi m; the envelope and the rule of three cycles choose m."""
+    q, out = F.etv.SIGMA * np.log(10) / 160, {}
+    for n in PT + OTHER:
+        z = np.load(SL / "theory" / f"{n}.npz")
+        from model import select
+        i = select(z)
+        big = z["table"][np.argsort(-z["table"][:, 1])[:2], 0].astype(int)
+        hf = sorted((np.log(z["x"][i][z["array"][i] == a]) for a in big), key=np.mean)
+        S = scan(np.concatenate(split(n)))
+        out[n] = dict(k_two_arrays=S.k, k_three_cycles=6 * np.pi / S.R)
+        for tag, p in (("measured", split(n)), ("hartree_fock", hf)):
+            m, s = [v.mean() for v in p], [v.std() for v in p]
+            c3 = [((v - v.mean()) ** 3).mean() for v in p]
+            D, w = m[1] - m[0], s[0] ** 2 + s[1] ** 2
+            K = S.K
+            f = [np.exp(1j * K[:, None] * (v - v.mean())).mean(1) for v in p]
+            turn = (K * D + np.unwrap(np.angle(f[1])) - np.unwrap(np.angle(f[0]))) / 2 / np.pi  # number of turns between the arrays
+            env = np.abs(f[0]) * np.abs(f[1]) * (1 - np.exp(-(K * q) ** 2 / 2)) ** 2
+            at = [int(np.argmin(np.abs(turn - j))) for j in range(1, 9) if turn[0] - .02 <= j <= turn[-1]]
+            j = max(at, key=lambda a: env[a])
+            k = K[np.argmin(np.abs(K - S.k))]
+            i = int(np.argmin(np.abs(K - S.k)))
+            order = int(round(turn[i]))
+            out[n][tag] = dict(distance=float(D), widths=[float(v) for v in s], third_cumulants=[float(v) for v in c3], order=order, off_maximum=float(turn[i] - order), shift=float(k * D / 2 / np.pi - order),
+                               shift_from_cumulants=float(k ** 3 * (c3[1] - c3[0]) / 12 / np.pi), envelope_best=float(np.sqrt(2 * np.log(1 + 2 * q * q / w)) / q), k_rule=float(K[j]), order_rule=int(round(turn[j])))
+        print(n, round(S.k, 1), {t: {a: (np.round(b, 3).tolist()) for a, b in out[n][t].items() if a not in ("third_cumulants",)} for t in ("measured", "hartree_fock")}, flush=True)
+    return out
+
+
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
-    for p in sys.argv[1:] or ["moves", "swap", "coverage", "forces", "chance"]:
+    for p in sys.argv[1:] or ["moves", "swap", "coverage", "forces", "chance", "shape"]:
         (OUT / f"{p}.json").write_text(json.dumps(globals()[p](), indent=1) + "\n")

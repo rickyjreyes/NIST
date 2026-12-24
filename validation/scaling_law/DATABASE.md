@@ -38,6 +38,7 @@ The 13 spectra with fewer than 200 usable lines are listed but left out of every
 | `coupling_ratio` | 172 | spin-orbit / F2: small = LS, large = jj coupling |
 | `fine_structure_cm` | 224 | median measured splitting of a term |
 | `lines` | 255 | usable lines |
+| `measured_share` | 255 | share of the usable lines with an observed wavelength; the others are calculated from energy levels |
 | `decades` | 255 | range of the list in powers of ten |
 | `lowest_cm` | 255 | lowest cm |
 | `highest_cm` | 255 | highest cm |
@@ -80,4 +81,5 @@ The 13 spectra with fewer than 200 usable lines are listed but left out of every
 | `verdict` | 255 | survey rule |
 | `k_theory` | 198 | best frequency of the Hartree-Fock line list |
 | `theory_match` | 198 | correlation of the observed with the theoretical curve |
+| `theory_match_measured` | 178 | the same with lines of observed wavelength only |
 | `p_height_theory` | 198 | share of ordinary theoretical lists with a peak at least as high |

@@ -19,21 +19,22 @@ COLUMNS = {
     "radius_outer_a0": "mean radius of the least bound shell, Hartree-Fock, in Bohr radii", "radius_ion_a0": "mean radius of the largest shell", "radius_core_a0": "mean radius of the largest inner shell", "radius_peak_a0": "radius of maximum density of the largest shell",
     "radius_rms_a0": "root mean square radius of all electrons", "ionic_radius_Shannon_pm": "tabulated crystal value, six neighbours where available (mendeleev)", "atomic_radius_pm": "empirical, neutral atoms only (mendeleev)", "polarizability_au": "neutral atoms only (mendeleev)",
     "spin_orbit_cm": "largest spin-orbit constant of an open shell, Hartree-Fock", "repulsion_F2_cm": "largest Slater integral F2 of an open shell, Hartree-Fock", "coupling_ratio": "spin-orbit / F2: small = LS, large = jj coupling", "fine_structure_cm": "median measured splitting of a term",
-    "lines": "usable lines", "decades": "range of the list in powers of ten", "lowest_cm": "", "highest_cm": "", "sources": "literature sources in the list", "listed_share": "share of the allowed pairs of known levels that are listed", "labelled_share": "lines with two usable configurations",
+    "lines": "usable lines", "measured_share": "share of the usable lines with an observed wavelength; the others are calculated from energy levels", "decades": "range of the list in powers of ten", "lowest_cm": "", "highest_cm": "", "sources": "literature sources in the list", "listed_share": "share of the allowed pairs of known levels that are listed", "labelled_share": "lines with two usable configurations",
     "forbidden_share": "", "spin_change_share": "lines that change the spin (LS-labelled lines only)", "same_shell_share": "lines with no change of n (labelled lines)", "sp_share": "", "pd_share": "", "df_share": "", "fg_share": "", "arrays": "number of transition arrays",
     "arrays_effective": "1 / sum of squared shares", "array_1": "largest array", "array_1_lines": "", "array_1_cm": "geometric mean energy", "array_2": "second largest array", "array_2_lines": "", "array_2_cm": "", "two_array_share": "share of the labelled lines in these two", "two_array_ratio": "higher / lower mean energy", "k_first_order": "2 pi / ln(ratio)",
     "k": "best frequency in ln E (survey scan, at least 3 cycles)", "k_low": "68% interval", "k_high": "", "recurrence_ratio": "lambda = exp(2 pi / k)", "amplitude": "", "phase": "phase in ln(E / 1 per cm)", "cycles": "cycles inside the range", "stable": "same k with three bin sizes",
     "p_poisson": "against a smooth list without clumps", "p_cox": "against clumped lists without a wave (primary)", "p_cox_holm": "the same, corrected for 242 spectra", "p_holdout": "k, phase and amplitude learned on 3 of 4 regions, tested on the 4th", "p_levels": "against shifted terms", "p_sources": "against source-by-source coverage", "p_resmooth": "Poisson, background and bin size refitted", "verdict": "survey rule",
-    "k_theory": "best frequency of the Hartree-Fock line list", "theory_match": "correlation of the observed with the theoretical curve", "p_height_theory": "share of ordinary theoretical lists with a peak at least as high",
+    "k_theory": "best frequency of the Hartree-Fock line list", "theory_match": "correlation of the observed with the theoretical curve", "theory_match_measured": "the same with lines of observed wavelength only", "p_height_theory": "share of ordinary theoretical lists with a peak at least as high",
 }
 
 
 def lists(name):
     """What the labels and positions of one list say."""
-    from fs_data import lines as nist
+    from fs_data import lines as nist, num
     L = nist(name)[0]
     x = L["wavenumber_cm"].to_numpy()
-    out = dict(spectrum=name, lowest_cm=x.min(), highest_cm=x.max())
+    seen = [np.isfinite(num(L[c])) for c in L if c.startswith("obs_wl")]
+    out = dict(spectrum=name, lowest_cm=x.min(), highest_cm=x.max(), measured_share=float(seen[0].mean()) if seen else 0.0)
     N = ion(name)[1]
     a, b = L["conf_i"].map(bare), L["conf_k"].map(bare)
     full = {c: complete(c, N) if c else None for c in set(a) | set(b)}
@@ -103,7 +104,9 @@ def main():
     T["correlation_eV"] = T.ionization_energy - T.ionization_hf
     A = pd.read_csv(SL / "agreement.csv").rename(columns=dict(match="theory_match"))[["spectrum", "k_theory", "theory_match"]]
     O = pd.read_csv(SL / "ordinary.csv").rename(columns=dict(p_height="p_height_theory"))[["spectrum", "p_height_theory"]]
-    T = T.merge(A, on="spectrum", how="left").merge(O, on="spectrum", how="left")
+    V = pd.read_csv(SL / "posthoc" / "measured.csv")
+    V = V[V.set == "survey"].rename(columns=dict(match_measured="theory_match_measured"))[["spectrum", "theory_match_measured"]]
+    T = T.merge(A, on="spectrum", how="left").merge(O, on="spectrum", how="left").merge(V, on="spectrum", how="left")
     T = T.rename(columns=dict(ionization_energy="ionization_energy_eV", ionization_hf="ionization_energy_HF_eV", zeff_energy="Zeff_energy", zeff_radius="Zeff_radius", zeff_slater="Zeff_Slater", screening_slater="screening_Slater", radius_outer="radius_outer_a0",
                               radius_largest="radius_ion_a0", radius_core="radius_core_a0", radius_peak="radius_peak_a0", radius_atom="radius_rms_a0", spin_orbit="spin_orbit_cm", repulsion_F2="repulsion_F2_cm", fine_structure="fine_structure_cm", k_lo="k_low", k_hi="k_high"))
     T = T[list(COLUMNS)]

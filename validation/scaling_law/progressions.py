@@ -5,6 +5,7 @@ Every chain of at least 3 neighbouring survey spectra (gaps of one step allowed)
   trend     mean Spearman correlation with charge (or Z); sign shows a common direction
   strength  mean |Spearman|
   ordered   number of chains of 4 or more that rise or fall at every step
+  run       longest unbroken rise or fall anywhere in any chain (this is the test of a single striking chain such as platinum)
 against 20,000 shuffles of k inside every chain. The same for the wave-free twins and for conventional theory.
 """
 import json
@@ -49,6 +50,25 @@ def stats(k, C, g, n=20000):
     return dict(chains=len(C), spectra=int(size.sum()), step=obs[0] / f[0], step_shuffled=m[0], p_step=lo, trend=obs[1] / f[1], p_trend=two, strength=obs[2] / f[2], strength_shuffled=m[2], p_strength=hi[0], ordered=int(obs[3]), ordered_shuffled=m[3], p_ordered=hi[1], eligible_ordered=int((size >= 4).sum()))
 
 
+def longest(P):
+    """Members of the longest unbroken rise or fall in every row."""
+    s, best, now = np.sign(np.diff(P, axis=1)), np.zeros(len(P), int), np.zeros(len(P), int)
+    for j in range(s.shape[1]):
+        now = np.where((j > 0) & (s[:, j] == s[:, j - 1]), now + 1, 1) if j else np.ones(len(P), int)
+        best = np.maximum(best, now)
+    return best + 1
+
+
+def run(k, C, g, n=100000):
+    o, z = {}, np.zeros(n, int)
+    for name, c in C.items():
+        y = np.log(k[c])
+        o[name] = int(longest(y[None])[0])
+        z = np.maximum(z, longest(g.permuted(np.repeat(y[None], n, 0), axis=1)))
+    m = max(o.values())
+    return dict(members=m, chains=[c for c in o if o[c] == m], p=float((np.sum(z >= m) + 1) / (n + 1)))
+
+
 def main():
     g = np.random.default_rng(20261224)
     T = table()
@@ -62,6 +82,7 @@ def main():
         ok = {c: i for c, i in ok.items() if len(i) >= 3}
         out[tag]["theory"] = stats(kt, ok, g)
         out[tag]["observed, spectra with theory"] = stats(T.k.to_numpy(), ok, g)
+        out[tag]["longest run"] = dict(observed=run(T.k.to_numpy(), C, g), twin0=run(np.array([tw[n][0]["k"] for n in T.spectrum]), C, g), twin1=run(np.array([tw[n][1]["k"] for n in T.spectrum]), C, g), theory=run(kt, ok, g))
         # do neighbours change as theory says?
         p = np.array([(np.log(T.k[b] / T.k[a]), np.log(kt[b] / kt[a])) for i in ok.values() for a, b in zip(i[:-1], i[1:])])
         r = lambda a, b: float(np.corrcoef(rankdata(a), rankdata(b))[0, 1])
@@ -74,7 +95,7 @@ def main():
     (SL / "progressions.json").write_text(json.dumps(out, indent=1, default=float) + "\n")
     for t in out:
         for s, v in out[t].items():
-            print(t, s, {a: round(float(b), 4) for a, b in v.items()})
+            print(t, s, v if s == "longest run" else {a: round(float(b), 4) for a, b in v.items()})
     Q = pd.DataFrame(rows)
     print(Q[Q.ordered & (Q.n >= 4)].to_string())
 

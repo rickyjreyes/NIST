@@ -80,11 +80,46 @@
    "p_ordered": 0.6146192690365482,
    "eligible_ordered": 21
   },
+  "longest run": {
+   "observed": {
+    "members": 7,
+    "chains": [
+     "16/0",
+     "78/0"
+    ],
+    "p": 0.008359916400835991
+   },
+   "twin0": {
+    "members": 4,
+    "chains": [
+     "12/0",
+     "14/0",
+     "18/0",
+     "38/0",
+     "54/0"
+    ],
+    "p": 0.994470055299447
+   },
+   "twin1": {
+    "members": 5,
+    "chains": [
+     "78/0"
+    ],
+    "p": 0.47560524394756054
+   },
+   "theory": {
+    "members": 6,
+    "chains": [
+     "78/0"
+    ],
+    "p": 0.07665923340766592
+   }
+  },
   "steps": {
    "pairs": 121,
    "same_sign": 0.6776859504132231,
    "spearman": 0.337711692182631,
-   "p": 0.0003999200159968006
+   "p": 0.0001999600079984003
   }
  },
  "isoelectronic": {
@@ -92,63 +127,63 @@
    "chains": 36,
    "spectra": 160,
    "step": 0.4007249354324694,
-   "step_shuffled": 0.44976200580633036,
-   "p_step": 0.0023498825058747065,
+   "step_shuffled": 0.4498857017819921,
+   "p_step": 0.0026498675066246686,
    "trend": -0.30298220298220296,
-   "p_trend": 0.0023998800059997,
+   "p_trend": 0.0026498675066246686,
    "strength": 0.5990139490139489,
-   "strength_shuffled": 0.539076288480038,
-   "p_strength": 0.07379631018449077,
+   "strength_shuffled": 0.5393901001082263,
+   "p_strength": 0.07414629268536573,
    "ordered": 1,
-   "ordered_shuffled": 0.48615,
-   "p_ordered": 0.3974801259937003,
+   "ordered_shuffled": 0.4811,
+   "p_ordered": 0.3928803559822009,
    "eligible_ordered": 17
   },
   "twin0": {
    "chains": 36,
    "spectra": 160,
    "step": 0.42761440016924945,
-   "step_shuffled": 0.40674596966745447,
-   "p_step": 0.8767061646917654,
+   "step_shuffled": 0.4065034667988534,
+   "p_step": 0.8790560471976401,
    "trend": -0.00829725829725831,
-   "p_trend": 0.9363531823408829,
+   "p_trend": 0.9356032198390081,
    "strength": 0.5204184704184703,
-   "strength_shuffled": 0.539121330868207,
-   "p_strength": 0.6697165141742912,
+   "strength_shuffled": 0.5393412827681587,
+   "p_strength": 0.6715164241787911,
    "ordered": 1,
-   "ordered_shuffled": 0.47605,
-   "p_ordered": 0.3879306034698265,
+   "ordered_shuffled": 0.47285,
+   "p_ordered": 0.3873806309684516,
    "eligible_ordered": 17
   },
   "twin1": {
    "chains": 36,
    "spectra": 160,
    "step": 0.480238370728957,
-   "step_shuffled": 0.49466062378103326,
-   "p_step": 0.2623868806559672,
+   "step_shuffled": 0.4944481006848348,
+   "p_step": 0.263886805659717,
    "trend": -0.11075036075036075,
-   "p_trend": 0.28538573071346435,
+   "p_trend": 0.2822358882055897,
    "strength": 0.5962722462722464,
-   "strength_shuffled": 0.539036633297258,
-   "p_strength": 0.08294585270736463,
+   "strength_shuffled": 0.5390254208754202,
+   "p_strength": 0.08289585520723963,
    "ordered": 1,
-   "ordered_shuffled": 0.4769,
-   "p_ordered": 0.392080395980201,
+   "ordered_shuffled": 0.47925,
+   "p_ordered": 0.3928803559822009,
    "eligible_ordered": 17
   },
   "theory": {
    "chains": 31,
    "spectra": 145,
    "step": 0.3831409814514549,
-   "step_shuffled": 0.401634037099276,
-   "p_step": 0.14449277536123195,
+   "step_shuffled": 0.4018005112937622,
+   "p_step": 0.1465926703664817,
    "trend": -0.13540706605222735,
-   "p_trend": 0.2047897605119744,
+   "p_trend": 0.200089995500225,
    "strength": 0.5522762184052508,
-   "strength_shuffled": 0.5189078910068392,
-   "p_strength": 0.22213889305534723,
+   "strength_shuffled": 0.5184399102778918,
+   "p_strength": 0.22293885305734712,
    "ordered": 0,
-   "ordered_shuffled": 0.4831,
+   "ordered_shuffled": 0.47705,
    "p_ordered": 1.0,
    "eligible_ordered": 17
   },
@@ -156,23 +191,61 @@
    "chains": 31,
    "spectra": 145,
    "step": 0.38639831051059903,
-   "step_shuffled": 0.426846534789582,
-   "p_step": 0.012549372531373431,
+   "step_shuffled": 0.42697848260503923,
+   "p_step": 0.012449377531123443,
    "trend": -0.3034632034632035,
-   "p_trend": 0.003249837508124594,
+   "p_trend": 0.0039998000099995,
    "strength": 0.5504678117581342,
-   "strength_shuffled": 0.5190723840944009,
-   "p_strength": 0.23948802559872007,
+   "strength_shuffled": 0.5184548711772121,
+   "p_strength": 0.2327883605819709,
    "ordered": 1,
-   "ordered_shuffled": 0.48805,
-   "p_ordered": 0.39633018349082544,
+   "ordered_shuffled": 0.48035,
+   "p_ordered": 0.3944302784860757,
    "eligible_ordered": 17
+  },
+  "longest run": {
+   "observed": {
+    "members": 4,
+    "chains": [
+     "4/4",
+     "38/38"
+    ],
+    "p": 0.985910140898591
+   },
+   "twin0": {
+    "members": 4,
+    "chains": [
+     "5/5",
+     "11/11",
+     "18/18",
+     "24/24"
+    ],
+    "p": 0.985510144898551
+   },
+   "twin1": {
+    "members": 4,
+    "chains": [
+     "5/5",
+     "7/7",
+     "8/8",
+     "18/18",
+     "24/24"
+    ],
+    "p": 0.9851201487985121
+   },
+   "theory": {
+    "members": 7,
+    "chains": [
+     "7/7"
+    ],
+    "p": 0.005099949000509995
+   }
   },
   "steps": {
    "pairs": 114,
    "same_sign": 0.6052631578947368,
    "spearman": 0.24338510763249024,
-   "p": 0.00599880023995201
+   "p": 0.004599080183963208
   }
  }
 }

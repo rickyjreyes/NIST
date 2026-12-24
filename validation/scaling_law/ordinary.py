@@ -1,4 +1,6 @@
 """Is the observed peak what conventional atomic theory gives? python ordinary.py [workers]. Writes ordinary/<spectrum>.npz, ordinary.csv.
+python ordinary.py deep [workers]: 20,000 versions for every spectrum with p_height below .03. Writes ordinary_deep.csv.
+python ordinary.py excess: for the spectra that stay above theory, is it the position of the arrays or their shape? Writes ordinary_excess.csv.
 
 200 theoretical versions of every list: configuration energies moved by the known error of the theory (errors.json), line strengths multiplied by a
 lognormal factor (sd 1), then the strongest lines of every array, as many as the list has. No wave is put in and no line position is used.
@@ -14,6 +16,7 @@ from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 import pandas as pd
 
+from atom import shells
 from observed_theory import trimmed
 from model import FS, SL, TH, ion, select
 import fs_engine as F
@@ -80,5 +83,92 @@ def main(workers):
     print("p_height below .05:", (Q.p_height < .05).mean(), "below .01:", (Q.p_height < .01).mean(), "above .95:", (Q.p_height > .95).mean(), "n", len(Q))
 
 
+def deep_one(job):
+    name, h, chunk = job
+    S, C, n = versions(name, dict(np.load(TH / f"{name}.npz")), *ion(name), trials=2000, key=100 + chunk)
+    return name, int(np.sum(np.where(np.isfinite(C), C, 0).max(1) / n >= h))
+
+
+def deep(workers, chunks=10):
+    Q = pd.read_csv(SL / "ordinary.csv").set_index("spectrum")
+    names = list(Q.index[Q.p_height < .03])
+    hits = dict.fromkeys(names, 0)
+    with ProcessPoolExecutor(workers) as ex:
+        for n, c in ex.map(deep_one, [(n, Q.height[n], i) for i in range(chunks) for n in names]):
+            hits[n] += c
+    D = pd.DataFrame([dict(spectrum=n, k=Q.k[n], k_theory=Q.k_theory[n], versions=2000 * chunks, higher=h, p_height=(h + 1) / (2000 * chunks + 1)) for n, h in hits.items()]).sort_values("p_height")
+    p = D.p_height.to_numpy() * (len(Q) - np.arange(len(D)))  # Holm over all spectra that were tested
+    D["p_holm"] = np.minimum(np.maximum.accumulate(p), 1)
+    D.to_csv(SL / "ordinary_deep.csv", index=False, float_format="%.5g")
+    print(D.to_string())
+
+
+def excess(trials=2000):
+    """Theory with the measured array means, and theory with the measured array shapes, against the observed height."""
+    from fs_data import lines as nist
+    from model import bare, complete, text
+    D, rows = pd.read_csv(SL / "ordinary_deep.csv"), []
+    for name in D.spectrum[D.p_holm < .05]:
+        (Z, N), d, L = ion(name), dict(np.load(TH / f"{name}.npz")), nist(name)[0]
+        l = np.log(L["wavenumber_cm"].to_numpy())
+        full = {c: text(complete(c, N)) if c and complete(c, N) else None for c in {*L["conf_i"].map(bare), *L["conf_k"].map(bare)}}
+        tag = np.array([f"{full[a]}>{full[b]}" for a, b in zip(L["conf_i"].map(bare), L["conf_k"].map(bare))])
+        i, g = select(d), F.gen(name, 60)
+        t, a = np.log(d["x"][i]), d["array"][i].astype(int)
+        names = {j: str(d["arrays"][j]) for j in np.unique(a)}
+        both = [j for j in names if (tag == names[j]).any()]
+        height = lambda v: (lambda S: S.obs / S.N)(F.Spectrum(name, np.exp(np.sort(v))))
+        theo = {j: t[a == j] for j in both}
+        meas = {j: l[tag == names[j]] for j in both}
+        out = dict(spectrum=name, arrays=len(both), lines=len(l), lines_in_arrays=sum(map(len, meas.values())), observed=height(l), observed_arrays_only=height(np.concatenate(list(meas.values()))), theory=height(np.concatenate(list(theo.values()))),
+                   measured_means=height(np.concatenate([theo[j] - theo[j].mean() + meas[j].mean() for j in both])), measured_shapes=height(np.concatenate([meas[j] - meas[j].mean() + theo[j].mean() for j in both])),
+                   one_line_per_array=height(np.concatenate([np.full(len(meas[j]), meas[j].mean()) for j in both])))
+        # versions with the measured shapes, with the measured means, and pure theory with series kept together
+        conf = sorted({c for j in both for c in names[j].split(">")})
+        sd, S = spread(Z - N), F.Spectrum(name, np.exp(l))
+        # members of a Rydberg series (same core, same l) move together, by an energy that falls as 1/n^3
+        key, scale = {}, {}
+        for c in {c for a_ in d["arrays"] for c in str(a_).split(">")}:
+            q = shells(c)
+            n_, l_, w_ = q[-1]
+            key[c] = (tuple(q[:-1]), l_) if w_ == 1 else c
+            scale[c] = n_
+        low = {k: min(scale[c] for c in key if key[c] == k) for k in set(key.values())}
+        scale = {c: (low[key[c]] / scale[c]) ** 3 for c in key}
+        sign, order = np.where(d["reverse"], -1.0, 1.0), sorted(low, key=str)
+        pair = [str(a_).split(">") for a_ in d["arrays"]]
+        for how in ("shapes", "means", "series"):
+            Y, n = np.zeros((trials, S.n)), np.zeros(trials)
+            for q in range(trials):
+                if how == "shapes":
+                    s = dict(zip(conf, g.normal(0, sd, len(conf))))
+                    v = np.concatenate([np.log(np.maximum(np.abs(np.exp(meas[j] - meas[j].mean() + theo[j].mean()) + s[names[j].split(">")[1]] - s[names[j].split(">")[0]]), 1e-9)) for j in both])
+                elif how == "series":
+                    m = dict(zip(order, g.normal(0, sd, len(order))))
+                    move = np.array([m[key[b_]] * scale[b_] - m[key[a_]] * scale[a_] for a_, b_ in pair])
+                    w = dict(d, x=np.maximum(np.abs(sign * d["x"] + move[d["array"].astype(int)]), 1e-9), gA=d["gA"] * np.exp(g.standard_normal(len(d["x"]))))
+                    v = np.log(w["x"][select(w)])
+                else:  # measured means, theoretical shapes with uncertain strengths
+                    w = dict(d, gA=d["gA"] * np.exp(g.standard_normal(len(d["x"]))))
+                    k = select(w)
+                    x, b = np.log(w["x"][k]), w["array"][k].astype(int)
+                    v = np.concatenate([x[b == j] - x[b == j].mean() + meas[j].mean() for j in both])
+                v = v[(v > S.lo) & (v < S.lo + S.R)]
+                Y[q], n[q] = np.histogram(v, S.n, (S.lo, S.lo + S.R))[0], len(v)
+            C = S.curve(F.MAIN, Y)
+            h = np.where(np.isfinite(C), C, 0).max(1) / n
+            for tag, o in (("", S.obs / S.N), ("_covered_lines", out["observed_arrays_only"])):  # the theory has no lines with l above 4
+                out[("p_series_together" if how == "series" else f"p_measured_{how}") + tag] = float((np.sum(h >= o) + 1) / (trials + 1))
+        rows.append(out)
+    X = pd.DataFrame(rows)
+    X.to_csv(SL / "ordinary_excess.csv", index=False, float_format="%.5g")
+    print(X.round(4).T.to_string())
+
+
 if __name__ == "__main__":
-    main(int(sys.argv[1]) if len(sys.argv) > 1 else 2)
+    if sys.argv[1:2] == ["excess"]:
+        excess()
+    elif sys.argv[1:2] == ["deep"]:
+        deep(int(sys.argv[2]) if len(sys.argv) > 2 else 2)
+    else:
+        main(int(sys.argv[1]) if len(sys.argv) > 1 else 2)
