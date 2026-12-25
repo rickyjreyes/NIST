@@ -1,5 +1,7 @@
 # Log-periodic structure in atomic line lists: a survey of 255 NIST spectra with frozen predictions
 
+> **Reading note, 25 December 2026.** P1 and P2 are auxiliary hypotheses, not claims of WCT. See [`HYPOTHESES.md`](../HYPOTHESES.md).
+
 *Draft. Authors, affiliations and acknowledgements to be added. Not submitted or deposited anywhere.*
 
 ## Abstract

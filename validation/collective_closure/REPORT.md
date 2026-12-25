@@ -1,10 +1,12 @@
 # Collective interference in atoms, black holes and particle spectra: result
 
-**There is no common physical law behind the four data sets.** They share a way of calculating, the Fourier sum over groups, and that holds for any list of positive numbers.
+> **Reading note, 25 December 2026.** This report asked whether the domains share frequencies, constants or harmonics. That was our question, not the author's claim. The author asks whether one relation explains why the scales *differ*; that is tested in [`scale_relations`](../scale_relations/REPORT.md). See [`HYPOTHESES.md`](../HYPOTHESES.md). Numbers are unchanged.
+
+**No common mechanism was found behind the four data sets.** What they demonstrably share is a way of calculating, the Fourier sum over groups, and that holds for any list of positive numbers.
 
 * **Atoms: the collective calculation works.** 14 ions were predicted before their energies were read. The calculated k is right within 3% for 9 of them (64%, chance 3%); whole curves correlate by 0.79 (chance 0.14). The prediction is Hartree–Fock atomic physics. WCT is not used.
 * **Black holes: a collective explanation exists, and it is an ordinary one.** Two peaks on a broken power law, or three Gaussians, fitted to the first 173 events, describe the 171 later ones better than the frozen wave k = 9.7 (score 29.0 and 34.1 against 15.5).
-* **WCT additions: all failed.** One curvature–torsion loop does not describe atomic lists or black hole masses. Fe II does not keep its frequency 31.33 in the newly opened region. Atomic frequencies are not multiples of 9.7. Harmonics do not agree across domains.
+* **Auxiliary hypotheses: all failed.** They were added in this study and are not claims of WCT. One curvature–torsion loop does not describe atomic lists or black hole masses. Fe II does not keep its frequency 31.33 in the newly opened region. Atomic frequencies are not multiples of 9.7. Harmonics do not agree across domains.
 
 | Question of the request | Short answer | Section |
 |---|---|---|
@@ -12,7 +14,7 @@
 | 2. Are they predictable from independent inputs? | NIST: yes, partly. GWTC: no | 1, 4 |
 | 3. Does scale–winding describe the individual contributions? | Yes, exactly, as an identity. One pair is not enough | 2 |
 | 4. Which invariants beyond Fourier are shared? | None found | 5 |
-| 5. Can WCT derive them? | There is nothing to derive. Its one parameter-free curve fails | 3 |
+| 5. Can WCT derive them? | None was found that would need a derivation. The curve of a single loop, taken as a whole list, fails; WCT does not claim that a list is one loop | 3 |
 | 6. Does WCT beat conventional explanations? | No, in no domain | 1, 3, 4 |
 | 7. What survives independent validation? | The Hartree–Fock prediction of atomic k, curves, side peaks and harmonics | 1 |
 | 8. What would falsify the cross-domain law? | Three frozen tests, two of them already failed | 7 |
@@ -78,9 +80,9 @@ Centres alone give k of the full calculation in 22%, with widths 42%, with eight
 
 All 807 lists with k, range, three side peaks, harmonics, groups and k/9.7: [`spectra.csv`](spectra.csv). By element: [`elements.csv`](elements.csv). The ten strongest pairs of every list: `pairs.csv.gz`.
 
-## 3. What WCT predicts by itself
+## 3. A whole list as the spectrum of one loop
 
-A list that is the spectrum of one curvature–torsion loop has a complete curve without any free number, whatever its size ([derivation](DERIVATION.md), section 5). This is the only collective prediction that follows from the operator alone.
+A list that is the spectrum of one curvature–torsion loop has a complete curve without any free number, whatever its size ([derivation](DERIVATION.md), section 5). It is the only collective prediction that needs no further input. That a line list or a mass catalogue *is* one loop is an assumption of this study; the manuscript leaves the physical map open.
 
 ![Loops](figures/fig3_loops.png)
 

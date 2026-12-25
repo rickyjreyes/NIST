@@ -1,5 +1,7 @@
 # Can atomic transition groups realize the scale–winding relation? Physical inputs, limits and a blind test across the NIST database
 
+> **Reading note, 25 December 2026.** The single pair for a whole spectrum is an auxiliary hypothesis. See [`HYPOTHESES.md`](../HYPOTHESES.md).
+
 *Draft. Authors, affiliations and acknowledgements to be added. Not submitted or deposited anywhere.*
 
 ## Abstract

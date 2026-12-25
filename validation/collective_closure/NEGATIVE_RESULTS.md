@@ -1,5 +1,7 @@
 # What did not work
 
+> **Reading note, 25 December 2026.** Many claims below are auxiliary hypotheses that were added to have something to test: a lasting or universal frequency, multiples of 9.7, linking constants, common harmonics or forms, one loop or one pair for a whole list, orbits as loops. The author of WCT does not claim them. [`HYPOTHESES.md`](../HYPOTHESES.md) sorts them. Results are unchanged.
+
 All studies of this repository and the public WCT repositories used here. *Failed* means tested by a rule and not confirmed. *Undecided* means the data cannot tell.
 
 ## This study
@@ -32,7 +34,7 @@ All studies of this repository and the public WCT repositories used here. *Faile
 | Half of all ions within 3% ("whole periodic table") | 23% | not reached |
 | Configuration mixing improves the blind prediction | +0.015, p = 0.38 | failed |
 | A progression E, qE, q²E … | 514 spectra, p = 0.78 | failed |
-| α = ln q_j/ln q_i between ions | 0.04, p = 0.30 | failed |
+| α = ln q_j/ln q_i between ions, one pair each | 0.04, p = 0.30; followed peak by peak it holds, see [`scale_relations`](../scale_relations/REPORT.md) | failed in this form |
 | Families of one common form | As large as in catalogues without a wave | failed |
 | Universal frequency 31.33 | Each spectrum has its own | failed |
 | Curvature–torsion operator on electron orbits | Curve 0.15 and 0.12, chance 0.14 and 0.13 | failed |

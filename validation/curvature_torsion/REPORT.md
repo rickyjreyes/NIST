@@ -1,5 +1,7 @@
 # Do curvature and torsion of electron orbits set the recurrence frequency of atomic spectra? Result
 
+> **Reading note, 25 December 2026.** The operator is the author's. That electron orbits are its curves, and that all atoms share or keep a frequency, are assumptions of this study. Their failure does not touch the operator or its scaling laws. See [`HYPOTHESES.md`](../HYPOTHESES.md). Numbers are unchanged.
+
 **No.** We calculated the curvature and the torsion of the electron orbits of 4,278 atoms and ions, put them into the operator
 
     H = −d²/ds² + (2/3)(κ² + τ²),     E₀ = ħc √λ,     k = 4π n / |ln(λ₂/λ₁)|

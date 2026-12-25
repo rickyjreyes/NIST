@@ -1,14 +1,16 @@
 # Collective spectral interference in atomic spectra and black hole masses: a common calculation without a common law
 
+> **Reading note, 25 December 2026.** Equal or commensurate scales in different domains are auxiliary hypotheses of this study, not claims of WCT. See [`HYPOTHESES.md`](../HYPOTHESES.md).
+
 *Draft. Authors, affiliations and acknowledgements to be added. Not submitted or deposited anywhere.*
 
 ## Abstract
 
-Log-periodic recurrences have been reported in atomic line lists, in the chirp masses of merging black holes and in particle spectra, and it has been proposed that they follow from one law of geometric confinement and scale–winding. We test this. In all cases the recurrence can be written as a collective sum over groups, S(k) = B(k) Σ w<sub>a</sub>φ<sub>a</sub>(k)e<sup>ikμ<sub>a</sub></sup>. Each pair of groups obeys k = 2πn/|ln q| exactly. This is an identity and no evidence for a mechanism. We therefore ask whether centres, shapes and weights follow from inputs fixed beforehand, and whether anything beyond the identity is shared.
+Log-periodic recurrences have been reported in atomic line lists, in the chirp masses of merging black holes and in particle spectra, and they have been discussed together under one relation of geometric confinement and scale–winding. We test whether they share frequencies, constants or harmonics. In all cases the recurrence can be written as a collective sum over groups, S(k) = B(k) Σ w<sub>a</sub>φ<sub>a</sub>(k)e<sup>ikμ<sub>a</sub></sup>. Each pair of groups obeys k = 2πn/|ln q| exactly. This is an identity and no evidence for a mechanism. We therefore ask whether centres, shapes and weights follow from inputs fixed beforehand, and whether anything beyond the identity is shared.
 
 For atoms the inputs come from Hartree–Fock theory. Predictions for ions that had never been examined were frozen before their energies were read. For 14 ions the frequency was right within 3% in 64% (chance 3%), and whole curves correlated by 0.79 (chance 0.14). Earlier, 74 more diverse ions gave 23%. For 344 black hole mergers, ordinary population models with two or three mass peaks, fitted to 173 events, describe 171 later events better than a log-periodic wave frozen on the same data. A ladder of repeated mergers gives k = 9.76 only if generations do not mix, because mergers between neighbouring rungs always fall half a turn off, and the measured spins disfavour it.
 
-The one collective curve that the curvature–torsion operator predicts without a free number fails on atoms and on black holes. The recurrence of Fe II at k = 31.33 does not continue in 2,738 lines that had been kept closed. Harmonics are not shared between domains, and none of 15 preselected constants connects them. We find a common calculation, no common law, and no evidence that favours the wave-confinement theory over conventional physics.
+The curve of a single curvature–torsion loop, taken as a model of a whole list, fails on atoms and on black holes. The recurrence of Fe II at k = 31.33 does not continue in 2,738 lines that had been kept closed. Harmonics are not shared between domains, and none of 15 preselected constants connects them. We find a common calculation, no shared scale or constant, and no evidence that favours the wave-confinement theory over conventional physics. The theory itself gives each system its own scale; whether one relation explains the differences is a separate question.
 
 ## 1. The question
 
@@ -197,7 +199,7 @@ A collective cross-domain law would need one input, fixed beforehand, that predi
 
 ## 10. Conclusion
 
-Collective interference is the right description of recurrences in atomic line lists, and it is predictive there because atomic theory supplies the groups. The same description fits black hole masses, where conventional peaks supply the groups. Nothing beyond the Fourier sum is common to both. The scale–winding relation holds for every pair of groups and selects none. The one curve that the curvature–torsion operator predicts by itself is not found. We find no evidence for a common physical mechanism, and none that uniquely supports WCT.
+Collective interference is the right description of recurrences in atomic line lists, and it is predictive there because atomic theory supplies the groups. The same description fits black hole masses, where conventional peaks supply the groups. Nothing beyond the Fourier sum is common to both. The scale–winding relation holds for every pair of groups and selects none. The curve of a single curvature–torsion loop is not found; that a list is one loop was our assumption. We find no evidence for a common physical mechanism, and none that uniquely supports WCT.
 
 ## Data and code
 

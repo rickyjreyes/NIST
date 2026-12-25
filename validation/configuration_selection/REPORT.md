@@ -1,5 +1,7 @@
 # Does electronic configuration select the frequency?
 
+> **Reading note, 25 December 2026.** A shared or a constant frequency is an auxiliary hypothesis, not a claim of the author of WCT. See [`HYPOTHESES.md`](../HYPOTHESES.md). Numbers are unchanged.
+
 **Outcome: `NO_CONFIGURATION_DEPENDENCE`** (first rule of `PROTOCOL.md` section 8 that applies).
 
 The fall from Ti I to Fe II to Co II does not extend to the other transition metals. No configuration property, harmonic assignment or phase rule

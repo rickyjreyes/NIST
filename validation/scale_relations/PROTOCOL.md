@@ -49,3 +49,51 @@ The rule, the list of pairs and the predictions are committed (Part B of this fi
 ## 4. Part C: between domains
 
 For atoms, black holes, CMS and LHCb: which inputs of C2 are known independently, and is a transformation between two of them derived? Where one of ratio, β or n is taken from the same spectrum, no test is made and the entry is *open*. No constants are searched.
+
+---
+
+## Notes after Part A
+
+*A1 and A2 failed:* one stretch s for the whole curve, with all pairs of groups weighted w<sub>a</sub>w<sub>b</sub>, does not describe how k changes (correlation 0.02, p = 0.34; with measured centres 0.09).
+
+*Added after this result, on the same examined ions* (`sr_peak.py`): the rule above was derived carelessly. A stretch exists only if all separations change by the same factor. For one peak P'(k) = 0 the first-order shift is
+
+    dk = − Σ_a (∂²P/∂k∂μ_a) dμ_a / P''   →   dk/k = − Σ W_ab Δ_ab dΔ_ab / Σ W_ab Δ_ab²,   W_ab = |S_a||S_b|,
+
+when the pairs that carry the peak are in phase, kΔ_ab = 2πn_ab. This is the scale–winding relation with the winding numbers of *this* peak. The peak is followed in small steps. Control: the same shift with the opposite sign. This is a retrospective test and is reported as such.
+
+---
+
+## Part B: molecules. Frozen before any constant of a test molecule was downloaded
+
+**Why molecules.** Two kinds of modes scale differently with the same quantity: vibration ω ~ μ<sup>−1/2</sup>, rotation B ~ μ<sup>−1</sup>. So a change of mass is not a dilation. It changes ln(ω/B) by a known amount, ½ ln(μ_j/μ_i), and k has to change with it. And if ω and B change by the same factor, k has to stay, however large the factor is.
+
+**Relation tested.** All diatomic molecules in one form: E(v,N) = ω(v+½) − ωx(v+½)² + BN(N+1) − α(v+½)N(N+1) − DN²(N+1)². Divided by B this contains the dimensionless numbers ω/B, x, α/B, D/B only. k and the whole curve depend on nothing else: T0 for a common factor, and one curve P(k; ω/B, x, α/B, D/B) for all molecules. To leading order only ω/B is left.
+
+**List of a molecule.** Levels v = 0 to 3, N = 0 to 10; lines with ΔN = ±1 and Δv = 0 to 3; same grid of k, same statistic as for the atoms. The lists are built from measured constants of the electronic ground state (Huber and Herzberg, NIST Chemistry WebBook); they are not lists of single observed lines, and the splitting by electron spin is left out, everywhere in the same way. αₑ is needed; if ωx or D is not given: x = 0 and D = 4B³/ω².
+
+**Theory.** B3LYP/def2-TZVP energy along the bond, lower of two multiplicities, radial equation for the main isotopes (`sr_potential.py`). No spectroscopic number enters. 40 elements with H, O, F, Cl, S, and with themselves; hydrides also with deuterium. CO, HCl and DCl were used to build the programs and are not evaluated. Molecules without a calculated minimum are left out.
+
+**Predictions** (`predictions.npz`, `predictions.csv`), frozen by hash:
+
+- *direct*: curve from the calculated levels.
+- *one number*: curve of the rigid rotor and harmonic oscillator with the calculated ω/B and nothing else.
+- *isotope*, formulas frozen, applied to the measured constants of the hydride: ω' = ρω, (ωx)' = ρ²ωx, B' = ρ²B, α' = ρ³α, D' = ρ⁴D, ρ = √(μ_H/μ_D). It uses no quantum chemistry and no number of the deuteride.
+- *neighbour*: for molecule j the measured constants of the molecule i with the nearest calculated ln(ω/B) (not an isotopologue), each constant multiplied by the calculated ratio j/i. If αₑ, ωx or D of theory have different signs for i and j, the constant is copied.
+
+**Endpoints,** Holm correction over all eight. Match and "k within 3%" as before. Chance for M3 to M6: predictions change places among the molecules, hydride and deuteride together, 20,000 times.
+
+| | Statement |
+|---|---|
+| M1 | Hydride → deuteride: the *isotope* curve matches the deuteride better than the unchanged curve of the hydride (sign flips over pairs) |
+| M2 | The same for k within 3% |
+| M3 | *Direct* curves match better than exchanged ones |
+| M4 | *Direct* k within 3%, more often than exchanged |
+| M5 | *One number* curves match better than exchanged ones |
+| M6 | *One number* k within 3%, more often than exchanged |
+| M7 | A molecule's curve is more similar to that of the molecule nearest in calculated ω/B than to that of the molecule nearest in calculated ω (sign flips over molecules; cases where both are the same molecule or an isotopologue is chosen are skipped to the next) |
+| M8 | *Neighbour* curves match better than *direct* ones: the relation between two molecules adds something to the theory of one |
+
+M1 to M7 passed would mean: one relation explains the different k of these molecules, with ω/B as the governing number and invariance under a common factor. This is conventional molecular physics written as a scale relation. It would not show that a curvature–torsion operator is at work, and no such claim will be made.
+
+**Not used.** The calculated line lists of ExoMol were considered. Only their index was opened. They are calculated from common potentials, so agreement between isotopologues would be partly built in.

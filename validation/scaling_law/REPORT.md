@@ -1,5 +1,7 @@
 # Does the recurrence frequency of an atomic spectrum follow a law? Result
 
+> **Reading note, 25 December 2026.** The rows named "WCT" (4π/ln(3/2) for every ion, whole turns, harmonics of one frequency, confinement between shells) are forms chosen for this study from WCT texts. The author does not claim that they hold for every ion. See [`HYPOTHESES.md`](../HYPOTHESES.md). Numbers are unchanged.
+
 **Yes: ordinary atomic structure.** The lines of an ion fall into groups, one for each pair of electron configurations. The energy ratios of these groups set the recurrence frequency k. We calculated the energies of the groups from the nuclear charge and the
 configurations, froze the predictions, and then read the wavelengths of 335 new line lists. For 205 lists that had never been used here we had a prediction. Predicted and listed patterns agree far better than chance.
 

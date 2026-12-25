@@ -1,5 +1,7 @@
 # All 255 NIST spectra: result
 
+> **Reading note, 25 December 2026.** P1 (one frequency for all atoms) and P2 (one lasting frequency per atom) are auxiliary hypotheses of this study. They are not claims of the author of WCT, whose relation gives every system its own k. Their failure says nothing about that relation. See [`HYPOTHESES.md`](../HYPOTHESES.md). Numbers are unchanged.
+
 **No spectrum is validated. No universal frequency was found, and no atom's own frequency carries over to new lines.**
 Two rules did pass on spectra nobody here had scanned, and both are ordinary physics: ions with the same electrons have slightly similar frequency curves, and the strength and
 coherence of a wave follow from how the groups of lines happen to add up.
@@ -26,7 +28,7 @@ Every spectrum is listed in [`inventory.csv`](inventory.csv), and the 824 with t
 
 | Prediction, on unseen data | Result | p | Passes (p < 0.01) |
 |---|---|---|---|
-| **P1** One frequency for all atoms, k* = 30.99248 (the WCT candidate) | 147 spectra, beats 63% of other frequencies, 95% needed | 0.29 | **no** |
+| **P1** One frequency for all atoms, k* = 30.99248 (auxiliary) | 147 spectra, beats 63% of other frequencies, 95% needed | 0.29 | **no** |
 | **P2** Each atom's own frequency and phase go on beyond 50,000 per cm | 35 spectra, not one below p = 0.05 | 0.33 | **no** |
 | **P3** Higher peaks than clumping gives | 148 spectra, 14 below 0.05 | 0.034 | **no** |
 | **P4** Ions with the same electrons have similar curves | 150 pairs, mean correlation 0.12 against 0.05 | 0.0001 | **yes** |

@@ -1,5 +1,7 @@
 # Do transition groups realize the scale–winding relation? Result
 
+> **Reading note, 25 December 2026.** That one ratio and one integer give the k of a whole spectrum is an auxiliary hypothesis; the author's relation speaks about one periodic component. How the k of two ions are related is tested in [`scale_relations`](../scale_relations/REPORT.md). See [`HYPOTHESES.md`](../HYPOTHESES.md). Numbers are unchanged.
+
 The relation from the manuscript *Scale-Invariant Spectral Geometry of Curvature–Torsion Confinement* (24 December 2026) is
 
     k = 2π n / |β ln(λ₂/λ₁)|

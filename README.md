@@ -94,7 +94,7 @@ frozen before those lists were downloaded.
 
 - **No spectrum is validated.** Pt VIII exceeds 5 sigma against clumped lines (0 of 20,000,000 trials), but Pt VI to
   Pt VIII come from the spacing of three ordinary groups of lines, and their waves fail to predict lines held back. Zr I (k = 45.2, p = 0.041 after correction) is open.
-- **Failed:** one frequency for all atoms (k* = 30.99, the WCT candidate), and each atom keeping its own frequency
+- **Failed:** two auxiliary hypotheses: one frequency for all atoms (k* = 30.99), and each atom keeping its own frequency
   beyond 50,000 per cm. Both tests had the power to find such waves.
 - **Passed:** isoelectronic ions have weakly similar frequency curves, and the strength and coherence of a wave follow
   from ordinary addition of transition arrays. Neither needs new physics.
@@ -165,7 +165,9 @@ Paper-style account with the derivation: [`MANUSCRIPT.md`](validation/physical_c
 ## Is there a common law behind atoms, black holes and particle spectra?
 
 [`validation/collective_closure/REPORT.md`](validation/collective_closure/REPORT.md) treats every recurrence as a
-collective sum over groups and asks whether NIST spectra, GWTC chirp masses, CMS and LHCb share more than that. They do not.
+collective sum over groups and asks whether NIST spectra, GWTC chirp masses, CMS and LHCb share scales, constants or
+harmonics. They do not. The rows on 31.33, 9.7 and the single loop are auxiliary hypotheses, not claims of WCT
+([`HYPOTHESES.md`](validation/HYPOTHESES.md)).
 
 | Frozen before the data were opened | Value | Chance | |
 |---|---|---|---|
