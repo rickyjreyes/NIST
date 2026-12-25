@@ -4,7 +4,7 @@ import time
 from concurrent.futures import ProcessPoolExecutor
 
 from pc_lists import PC, lines, np, pd, table
-from fs_engine import KG, UNIT, etv, fit, phi_of
+from fs_engine import KG, UNIT, etv
 from scipy.special import erf
 
 DEC, QBG = np.log(10), 6 * np.log(10) / 160  # width of the background in ln E, the survey's at 160 bins per decade

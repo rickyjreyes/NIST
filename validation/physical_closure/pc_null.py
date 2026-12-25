@@ -7,7 +7,7 @@ import sys
 import time
 from concurrent.futures import ProcessPoolExecutor, as_completed
 
-from pc_lists import FS, PC, lines, np, pd, table
+from pc_lists import FS, PC, lines, pd, table
 
 DIR = PC / "null"
 
