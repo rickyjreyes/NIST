@@ -1,0 +1,32 @@
+{
+ "natural_lists": 1079,
+ "held": 1072,
+ "elements": 110,
+ "usable_lines": 275207,
+ "scanned": 807,
+ "scanned_elements": 98,
+ "by_set": {
+  "later": {
+   "lists": 335,
+   "scanned": 333,
+   "lines": 34566
+  },
+  "rest": {
+   "lists": 62,
+   "scanned": 33,
+   "lines": 1624
+  },
+  "survey": {
+   "lists": 255,
+   "scanned": 254,
+   "lines": 230219
+  },
+  "unopened": {
+   "lists": 420,
+   "scanned": 187,
+   "lines": 8798
+  }
+ },
+ "pairs_586": 171405,
+ "pairs": 325221
+}
