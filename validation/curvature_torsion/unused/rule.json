@@ -1,9 +1,12 @@
 {
- "frozen": "2026-12-25T10:01:20+00:00",
+ "frozen": "2026-12-25T11:05:03+00:00",
  "primary": "orbit ground rest",
  "best_before": {
-  "order": "ring ground electron",
-  "curve": "orbit wave rest all"
+  "order": "density ground electron",
+  "curve": "density ground rest",
+  "beside HF": "density ground rest all",
+  "beside HF and size": "orbit ground rest all",
+  "lead": "orbit wave rest all"
  },
  "fitted_on": {
   "lists": 439,
@@ -36,23 +39,65 @@
   },
   "geometry": {
    "orbit ground rest": 0.8614808612967207
+  },
+  "HF + best": {
+   "HF total energy": 0.9153581243839634,
+   "density ground rest all": 0.1450389843053918
+  },
+  "HF + size + best": {
+   "HF total energy": 0.8579015925213499,
+   "size of the orbit": 0.16764815771966932,
+   "orbit ground rest all": 0.05553243194895981
+  },
+  "conventional": {
+   "HF total energy": 0.7404647197644796,
+   "HF eigenvalue": 0.2043177808867954,
+   "energy of the orbit": -0.026889614549876293,
+   "size of the orbit": -0.007572282277486098,
+   "size of the orbit all": 0.1568019863243726
+  },
+  "conventional + best": {
+   "HF total energy": 0.7018079502260978,
+   "HF eigenvalue": 0.19445273648260866,
+   "energy of the orbit": -0.030634734775403048,
+   "size of the orbit": 0.009188835307200471,
+   "size of the orbit all": 0.16284590563687634,
+   "orbit ground rest all": 0.050611932580934514
+  }
+ },
+ "k_rows": {
+  "HF": 72,
+  "HF + best": 75,
+  "weights": {
+   "HF": [
+    2.8284271247461903,
+    0.0
+   ],
+   "HF + best": [
+    2.8284271247461903,
+    1.0
+   ]
   }
  },
  "order_before": {
   "orbit ground rest": 0.7316799512879005,
-  "ring ground electron": 0.8378022048020879,
+  "density ground electron": 0.8855513485209564,
+  "density ground rest": 0.8759476240694953,
+  "density ground rest all": 0.8714200360027017,
+  "orbit ground rest all": 0.6551493300278898,
+  "orbit wave rest all": 0.5661951762095653,
   "size of the orbit": 0.8976157328985553,
   "HF total energy": 0.9665889818321944
  },
  "code_sha256": {
-  "geometry.py": "5b0731de6f46c0cd6904f5b6f816aace209ba6ee39e59c4d8aceeaac47834a02",
+  "geometry.py": "dd69c3f6e1c23b940b6152206425bed292c27eaeec987bf3954a76f1c8dbb47f",
   "gaps.py": "75f8ffdf2368529ad16cda66ae9c28aaf352e28c158faf3caa87bd0833e6bdc5",
-  "arrays.py": "00cfb4b19c27d43c045bcea69ce124a397cbe4c32d2c61f7b64875c7ab67a5cb",
-  "energies.py": "f937159a003bd333263d1f9818aee70452ccf167c4dc4103e5b36c679f00a06b",
+  "arrays.py": "b5cc91b2d1c23f95badd76f987b3fece9bf90c60957d186ed87e7ae6dba3448f",
+  "energies.py": "e87b2bb5c01c4aa6d7c029a9636ab13bfaaf44b752306348ffebe0e196488e8b",
   "observed.py": "1571687d50e1c9c7bca67c62340074ccaaebd6f43b51b5b09425b2e06a083629",
-  "compare.py": "3fe1cf303c930a4b61308191d35a609e9db9dbc6e38817e3813a02bf71c6f548",
-  "unused.py": "9c19ef9e86eb5be8e4dcae25eb72da83c4a6191d040315eb384312060e980da1",
-  "PROTOCOL.md": "636d2b566676e4efd8a289b45046edf6397e4a766fe6b795ca80677bfb1cdb09"
+  "compare.py": "75d8c41623d010fa64d188dbf72d210c303eda390c9d5844893094f14b216d01",
+  "unused.py": "268b06db13280b716be23136b8a5573cab8c3cd74d3314afe502c1b2e5f5b636",
+  "PROTOCOL.md": "bce52f83fa4034fa7bac71fe3ff159d70596ae528eae26bea4bfa8e76bb00256"
  },
  "theory_sha256": {
   "atom.py": "0d3161645ccd6e68e94d73ef62b0b29565048b2f5a0f6c95ec748636c8200eff",
@@ -62,7 +107,7 @@
   "candidates.py": "fcabccef7cdd701ba0d95de4b331e2f5cc36cb93e18f6a0f01dd75c80a95a9bb",
   "agreement.py": "4ba853b32ae16f41c1212f5c9e523328ecb02b4a7d3c1247c444ae89333f055a"
  },
- "arrays_sha256": "acc1aa316f3522f280f56ed424009bb5ed53a1ba619590cd617dece3e950e4da",
- "ions_sha256": "67903d05a177d3ce436f453aea4248c48edf62636f20a0abab7c04dd4718842f",
- "lists_sha256": "06f0c838ed0cd3b2a8a811f4b1d85a0d870d93d179a4f0a544e5f96a36882182"
+ "arrays_sha256": "6a2c5897608785466d42c66dc7ef76957488702ff66694e18c5c096699147462",
+ "ions_sha256": "90e8bf6c3f8b3138a7a0f92abb5152a678d7716d56d4434791cf2b59cdd90bb1",
+ "lists_sha256": "20ced8ea2c7e6630c0193f52765c0ed1ee2fc1be62cda3b64d5615a1f05f9239"
 }

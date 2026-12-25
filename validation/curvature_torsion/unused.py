@@ -24,7 +24,8 @@ import pandas as pd
 import arrays
 import energies as E
 import gaps
-from arrays import GEOMETRY, PRIMARY
+from arrays import PRIMARY
+from compare import B2, Data, Lists, null_within, two  # before `prospective`, which puts a folder with another compare.py on the path
 from geometry import CT, SL
 
 FS, UN = SL.parent / "full_survey", CT / "unused"
@@ -70,13 +71,11 @@ def design(q, columns):
 
 def k_gains(L):
     """Log gain for the observed best k when the curves of Hartree-Fock and of the best version enter with weights (b1, b2): [b1 b2, lists]."""
-    from compare import Data, two
     return two(Data(L.frame, L.k, L.Z), L.curve(HF), L.curve(BEST["curve"]))
 
 
 def k_weights():
     """Rows of k_gains with the highest sum over the lists analysed before: Hartree-Fock alone, and with the best version."""
-    from compare import B2, Lists
     G = sum(k_gains(Lists.read(t)).sum(1) for t in ("survey", "later"))
     alone = int(np.arange(0, len(G), len(B2))[G[::len(B2)].argmax()])
     return {"HF": alone, "HF + best": int(G.argmax()), "weights": {k: [float(B2[i // len(B2)]), float(B2[i % len(B2)])] for k, i in (("HF", alone), ("HF + best", int(G.argmax())))}}
@@ -209,7 +208,6 @@ def evaluate(workers=3):
 
 def judge(T, obs, rule):
     """All endpoints of Part B. T: predictions with measured means; obs: scans."""
-    from compare import Lists, null_within
     Q = E.ions(T, least=LEAST)
     seq = np.array([q.electrons for q in Q])
     S = E.score(Q)
