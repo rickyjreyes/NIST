@@ -34,7 +34,7 @@ Pair and integer are chosen by one fixed rule that never sees the observed k: th
 (a,b,n)=\arg\max\;N_aN_b\,e^{-k_n^2(s_a^2+s_b^2)/2}\,\big(1-e^{-k_n^2Q^2/2}\big)^2,\qquad k_n=\frac{2\pi n}{|\ln(E_b/E_a)|},\qquad \max(0.5,6\pi/R)\le k_n\le80 .
 ```
 
-This is the *pair rule*. The *group rule* takes the highest point of the same law with all groups, the *line rule* the scan of all calculated lines. Energies: Hartree–Fock; Hartree–Fock corrected with the neighbour in the isoelectronic sequence (A5); measured means, which are no prediction and show how far the rule itself can go. Controls: size of the orbit, Slater's rules, hydrogen formula.
+This is the *pair rule*. The *group rule* takes the highest point of the same law with all groups, the *line rule* the scan of all calculated lines. On NIST lists the line rule was tested in the scaling-law study; here it is used for complete lists (A10, Part B). Energies: Hartree–Fock; Hartree–Fock corrected with the neighbour in the isoelectronic sequence (A5); measured means, which are no prediction and show how far the rule itself can go. Controls: size of the orbit, Slater's rules, hydrogen formula.
 
 **A5. Neighbour correction.** ln E is corrected by the error of Hartree–Fock for the same group in ions of other elements with the same number of electrons: mean over those within ±4 in Z, weights f/(f+2)/ΔZ² (f lines), each error multiplied by (charge + 1)/(charge + 1 of the ion to be predicted), total multiplied by the factor (0 to 1.5) with the least mean absolute error in the charge class (0, 1, 2, 3–4, 5–8, 9 and more), found without the element. No line of the element itself is used.
 
@@ -48,7 +48,7 @@ This is the *pair rule*. The *group rule* takes the highest point of the same la
 
 **A10. Null catalogues.** The complete chain from the scan to the classes is run on catalogues without any wave: (i) clumped lines (log-Gaussian Cox process with the strength and range of every list), (ii) clusters of lines with random centres (Neyman–Scott process with the number and widths of the list's own groups). Completeness: only lines with an observed wavelength; the stronger half; all lines that the levels of a list allow, listed or not.
 
-**A11. Counting.** p-values of all tests of Part A are corrected together (Holm). Lists of the same isoelectronic sequence are copies of each other to a large part, so exchanges keep sequences together.
+**A11. Counting.** p-values of all tests of Part A are corrected together (Holm). *Added after the blind test, on examined lists:* ratios α between ions, free choice of pair and integer, and whether the predicted k is one of the four highest peaks (`pc_ratios.py`). *Asked after the blind test, on its ions:* the last question again, and the theory without spin–orbit coupling and with collapsed groups (`pc_after.py`). Lists of the same isoelectronic sequence are copies of each other to a large part, so exchanges keep sequences together.
 
 ## Part B. Blind test on ions nobody has scanned
 
