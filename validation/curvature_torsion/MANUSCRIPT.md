@@ -14,7 +14,9 @@ The recurrence of atomic spectra is the interference of transition arrays, whose
 
 The manuscript *Scale-Invariant Spectral Geometry of Curvature–Torsion Confinement* [1] derives an operator for a field that is locked to the frame of a closed curve,
 
-$$H_\gamma=-\frac{\partial^2}{\partial s^2}+\frac23\,(\kappa^2+\tau^2),\qquad E_{0,j}=\hbar c\sqrt{\lambda_j},\qquad k_n=\frac{4\pi n}{|\ln(\lambda_2/\lambda_1)|}, \qquad (1)$$
+```math
+H_\gamma=-\frac{\partial^2}{\partial s^2}+\frac23\,(\kappa^2+\tau^2),\qquad E_{0,j}=\hbar c\sqrt{\lambda_j},\qquad k_n=\frac{4\pi n}{|\ln(\lambda_2/\lambda_1)|}, \qquad (1)
+```
 
 with arc length s, curvature κ, torsion τ and eigenvalues λ<sub>j</sub>. It says in its section 10 what is missing before a measured frequency can be compared with (1): the curve, the pair of modes, the map from eigenvalue to observed quantity, and the integer n have to be fixed independently of the data. For the atomic line lists of the NIST database [2] all four were open.
 
@@ -26,7 +28,9 @@ Earlier work on the same lists [3, 4] is the yardstick. There is no frequency co
 
 Write Φ = u(s) Q(s), where Q holds the three unit vectors T, N, B of the Frenet frame. The Frenet equations give ‖Q′‖² = 2(κ² + τ²), and so
 
-$$\tfrac13\|\partial_s\Phi\|^2=u_s^2+\tfrac23(\kappa^2+\tau^2)\,u^2 . \qquad (2)$$
+```math
+\tfrac13\|\partial_s\Phi\|^2=u_s^2+\tfrac23(\kappa^2+\tau^2)\,u^2 . \qquad (2)
+```
 
 That is where 2/3 comes from. We checked the three theorems we need, and they hold as stated:
 
@@ -44,17 +48,23 @@ An electron has no curve. It has a wave function, and three objects made from it
 
 Take a stationary state in a central field with definite magnetic number m, spin included. Its current
 
-$$\mathbf j=\mathrm{Im}\,\psi^\dagger\nabla\psi+\tfrac12\nabla\times\psi^\dagger\boldsymbol\sigma\psi \qquad (3)$$
+```math
+\mathbf j=\mathrm{Im}\,\psi^\dagger\nabla\psi+\tfrac12\nabla\times\psi^\dagger\boldsymbol\sigma\psi \qquad (3)
+```
 
 runs around the axis, in the Schrödinger, Pauli and Dirac theory alike. The lines are circles:
 
-$$\kappa=\frac1\varpi,\qquad \tau=0 . \qquad (4)$$
+```math
+\kappa=\frac1\varpi,\qquad \tau=0 . \qquad (4)
+```
 
 A real orbital has no convection current. Its spin current ½∇ρ × **s** is perpendicular to the spin direction **s**, so its lines are plane curves and τ is zero again. A closed shell has no current at all.
 
 For the state m = l with spin up, the only one of a shell that is a single product state with spin-orbit coupling, the current is
 
-$$j_\varphi\;\propto\;\sin^{2l+1}\theta\;w(r),\qquad w=\frac{l\,R^2}{r}-R\,R' . \qquad (5)$$
+```math
+j_\varphi\;\propto\;\sin^{2l+1}\theta\;w(r),\qquad w=\frac{l\,R^2}{r}-R\,R' . \qquad (5)
+```
 
 On the circle the wave function is e<sup>imφ</sup>, a mode with winding number m. So H<sub>γ</sub> has the value (m² + 2/3)/ϖ² on it.
 
@@ -64,13 +74,17 @@ The circles of one state have all radii, so κ² needs an average. There are two
 
 **Weight ρ, the density.** With ⟨sin⁻²θ⟩ = (2l+1)/(2|m|),
 
-$$\langle\varpi^{-2}\rangle_\rho=\frac{2l+1}{2|m|}\,\langle r^{-2}\rangle\;=\;\frac{Z^2}{n^3|m|}\ \text{ in hydrogen}. \qquad (6)$$
+```math
+\langle\varpi^{-2}\rangle_\rho=\frac{2l+1}{2|m|}\,\langle r^{-2}\rangle\;=\;\frac{Z^2}{n^3|m|}\ \text{ in hydrogen}. \qquad (6)
+```
 
 For m = 0 the average diverges logarithmically at the axis. All s states and one state of every other shell have no density average of κ².
 
 **Weight |j|, the current.** The current vanishes on the axis, and the average exists for every l:
 
-$$\langle\kappa^2\rangle_j=\frac{2l+2}{2l+1}\;\frac{\int|w|\,dr}{\int|w|\,r^2dr}. \qquad (7)$$
+```math
+\langle\kappa^2\rangle_j=\frac{2l+2}{2l+1}\;\frac{\int|w|\,dr}{\int|w|\,r^2dr}. \qquad (7)
+```
 
 At a radial node of R the density vanishes. The current (5) runs backwards between a node and the next extremum of R, where the spin part −RR′ has the opposite sign. The circles there are ordinary circles, so a node adds no singular curvature. We weight with |j|. For circular states, l = n − 1, (7) gives 4Z²/[n²(2n−1)²], and for 1s it gives 4Z².
 
@@ -86,15 +100,21 @@ So the eigenvalue of H<sub>γ</sub> is not a function of the energy. One rule is
 
 The curve in the ordinary sense of the word is the orbit. In the field U(r) of the nucleus and the other electrons,
 
-$$\kappa=\frac{|\mathbf v\times\mathbf a|}{v^3}=\frac{L\,U'(r)}{r\,p^3},\qquad p^2=2(E-U),\qquad \tau=0 . \qquad (8)$$
+```math
+\kappa=\frac{|\mathbf v\times\mathbf a|}{v^3}=\frac{L\,U'(r)}{r\,p^3},\qquad p^2=2(E-U),\qquad \tau=0 . \qquad (8)
+```
 
 The orbit that belongs to a level (n, l) follows from the quantum conditions of the semiclassical theory,
 
-$$L=l+\tfrac12,\qquad \frac1{2\pi}\oint p_r\,dr=n-l-\tfrac12 , \qquad (9)$$
+```math
+L=l+\tfrac12,\qquad \frac1{2\pi}\oint p_r\,dr=n-l-\tfrac12 , \qquad (9)
+```
 
 which give hydrogen its exact energies. The orbit has several merits. It exists for all l. It is the same for every m. Its curvature is positive and finite everywhere; the radial nodes of ψ play no part and enter only as the number n − l − 1. In hydrogen it is a Kepler ellipse with
 
-$$a=\frac{n^2}{Z},\qquad e^2=1-\frac{(l+\frac12)^2}{n^2},\qquad \langle\kappa^2\rangle_t=\frac{8-8e^2+3e^4}{8a^2(1-e^2)^{3/2}} . \qquad (10)$$
+```math
+a=\frac{n^2}{Z},\qquad e^2=1-\frac{(l+\frac12)^2}{n^2},\qquad \langle\kappa^2\rangle_t=\frac{8-8e^2+3e^4}{8a^2(1-e^2)^{3/2}} . \qquad (10)
+```
 
 The eigenvalue of H<sub>γ</sub> on this ellipse can be written √λ₀ = g(e)/a. The function g rises from √(2/3) = 0.816 for a circle to π/2 = 1.571 for a needle, on which the field sits in a box of length 2a. So **levels with the same energy get gaps that differ by a factor of up to 1.92** (figure 1). No other weight removes this. Circle and needle would agree for the weight π²/4 in place of 2/3, but between them the gap would still vary by 8%, and no polarization of the field gives a weight above 1.
 
@@ -105,7 +125,9 @@ The eigenvalue of H<sub>γ</sub> on this ellipse can be written √λ₀ = g(e)/
 
 The crudest use of the density is one circle with the average curvature of the spheres on which the electron is found:
 
-$$\bar\kappa=\langle 1/r\rangle,\qquad \sqrt{\lambda}=\sqrt{2/3}\;\langle1/r\rangle . \qquad (11)$$
+```math
+\bar\kappa=\langle 1/r\rangle,\qquad \sqrt{\lambda}=\sqrt{2/3}\;\langle1/r\rangle . \qquad (11)
+```
 
 In hydrogen this is Z/n², and the gap is proportional to the binding energy Z²/2n² for all n and l. **All ratios of hydrogen lines come out exactly.** The reason is the virial theorem: Z⟨1/r⟩ is the potential energy of the electron, and the potential energy is twice the total energy. So (11) is not a new law. It is the Coulomb energy, divided by the nuclear charge. In an atom with several electrons the two part, because the charge that acts on the electron changes with the distance. The farther out the electron and the higher the charge of the ion, the better (11) still works.
 
@@ -113,7 +135,9 @@ In hydrogen this is Z/n², and the gap is proportional to the binding energy Z²
 
 A central force keeps an orbit in its plane, so τ = 0. Spin-orbit coupling tilts the plane. To first order the torsion is (appendix A.4)
 
-$$\tau=\frac1L\,\frac{d}{dt}\big[\mathbf s\cdot(\mathbf G\times\hat{\mathbf L})\big],\qquad \mathbf G=\frac1{c^2}\Big[\mathbf v+\frac{\mathbf r\,\dot r}{2}\,\frac{d}{dr}\ln\frac{U'}{r}\Big],\qquad \langle\tau^2\rangle=\frac{\langle|\dot{\mathbf G}|^2\rangle}{4L^2}. \qquad (12)$$
+```math
+\tau=\frac1L\,\frac{d}{dt}\big[\mathbf s\cdot(\mathbf G\times\hat{\mathbf L})\big],\qquad \mathbf G=\frac1{c^2}\Big[\mathbf v+\frac{\mathbf r\,\dot r}{2}\,\frac{d}{dr}\ln\frac{U'}{r}\Big],\qquad \langle\tau^2\rangle=\frac{\langle|\dot{\mathbf G}|^2\rangle}{4L^2}. \qquad (12)
+```
 
 For a circular orbit this is ⟨τ²⟩ = ξ²/v² with the spin-orbit constant ξ = U′/(2c²r). Integration of the equations of motion agrees with (12) to 0.02%. The torsion is tiny: τ²/κ² = 2.1 × 10⁻⁶ for 2p at Z = 10.
 
@@ -138,7 +162,9 @@ One sign needs care. The tighter orbit has the larger λ. If ħc√λ were the r
 
 On the loops of section 3.1 the kinetic energy of a hydrogen state is ⟨p²⟩ = Z²/n². Written in the form of H<sub>γ</sub>, (m² + c)⟨ϖ⁻²⟩, this and (6) give
 
-$$c=m\,(n-m). \qquad (13)$$
+```math
+c=m\,(n-m). \qquad (13)
+```
 
 The coefficient is a whole number and depends on the state: 1 for 2p, 2 for 3d, n − 1 for circular states. It is never 2/3. The motion along r and θ, which the loop does not contain, is not a constant times the curvature.
 
@@ -148,11 +174,15 @@ A line has the energy E(up) − E(low). The rule (1) takes a ratio of gaps. The 
 
 For a list of lines, k is set by the interference of its arrays [4]. If array a holds N<sub>a</sub> lines with mean μ<sub>a</sub> and width s<sub>a</sub> in ln E,
 
-$$D(k)\;\propto\;\Big|\sum_a N_a\,e^{ik\mu_a-k^2s_a^2/2}\Big|^2\left(1-e^{-k^2q^2/2}\right)^2 , \qquad (14)$$
+```math
+D(k)\;\propto\;\Big|\sum_a N_a\,e^{ik\mu_a-k^2s_a^2/2}\Big|^2\left(1-e^{-k^2q^2/2}\right)^2 , \qquad (14)
+```
 
 with q = 0.0863 from the background of the scan. For two arrays the maxima lie near 2πn/|ln(E₂/E₁)|. This is the form of (1), with energies of arrays in the place of gaps. So the geometry gets its fair chance here: **replace the energies in (14) by differences of geometric gaps**. An array a → b has
 
-$$E_{ab}=\hbar c\,\big|\sqrt{\lambda}\,(\text{orbital that loses the electron, configuration }a)-\sqrt{\lambda}\,(\text{orbital that gains it, configuration }b)\big| . \qquad (15)$$
+```math
+E_{ab}=\hbar c\,\big|\sqrt{\lambda}\,(\text{orbital that loses the electron, configuration }a)-\sqrt{\lambda}\,(\text{orbital that gains it, configuration }b)\big| . \qquad (15)
+```
 
 ### 4.4 Hydrogen
 
@@ -530,11 +560,15 @@ Everything is in `validation/curvature_torsion` of the repository `rickyjreyes/N
 
 Let ψ = R(r) Θ(θ) e<sup>imφ</sup>χ with real R and Θ and spin up along the axis. The convection part of (3) is m|ψ|²/ϖ along φ. The spin part is ½∇×(ρ**ẑ**) = −½ ∂ρ/∂ϖ along φ. Both are azimuthal. For m = l, |Θ|² ∝ sin<sup>2l</sup>θ, and with ∂/∂ϖ = sin θ ∂<sub>r</sub> + (cos θ/r) ∂<sub>θ</sub>
 
-$$j_\varphi\propto\sin^{2l}\theta\Big[\frac{lR^2}{r\sin\theta}-\sin\theta\,RR'-\frac{l\cos^2\theta}{r\sin\theta}R^2\Big]=\sin^{2l+1}\theta\Big[\frac{lR^2}{r}-RR'\Big] ,$$
+```math
+j_\varphi\propto\sin^{2l}\theta\Big[\frac{lR^2}{r\sin\theta}-\sin\theta\,RR'-\frac{l\cos^2\theta}{r\sin\theta}R^2\Big]=\sin^{2l+1}\theta\Big[\frac{lR^2}{r}-RR'\Big] ,
+```
 
 which is (5). In the Dirac theory write the small component as **σ·p** φ/2c. The current is ψ<sub>L</sub>†**σ**(**σ·p**)φ/2 plus its conjugate, and the same steps lead to
 
-$$j_\varphi\propto\sin^{2l+1}\theta\;R_L\Big[\frac{l R_\phi}{r}-R_\phi'\Big] , \qquad (A1)$$
+```math
+j_\varphi\propto\sin^{2l+1}\theta\;R_L\Big[\frac{l R_\phi}{r}-R_\phi'\Big] , \qquad (A1)
+```
 
 with the radial functions R<sub>L</sub> of the large component and R<sub>φ</sub> of φ. Without relativity both are R.
 
@@ -544,7 +578,9 @@ With dV = r² sin θ dr dθ dφ, the angular part of ⟨κ²⟩<sub>j</sub> is �
 
 For the 1s state of a point nucleus the Dirac functions are proportional to r<sup>γ−1</sup>e<sup>−Zr</sup> with γ² = 1 − Z²/c², and (A1) gives
 
-$$\langle\kappa^2\rangle_j(1s)=\frac{4Z^2}{\gamma\,(2\gamma-1)} . \qquad (A2)$$
+```math
+\langle\kappa^2\rangle_j(1s)=\frac{4Z^2}{\gamma\,(2\gamma-1)} . \qquad (A2)
+```
 
 The Hartree-Fock program stores orbitals of the exact two-component theory. They are normalized without the small component and differ from R<sub>L</sub> and R<sub>φ</sub> within a distance 1/c of the nucleus. The program goes back to R<sub>L</sub> and R<sub>φ</sub> before it uses (A1). It then agrees with (A2) to 0.1% at Z = 10 and 0.6% at Z = 30, where the finite size of its nucleus begins to matter. A first version of the program used the stored orbitals directly. Its values for s electrons were too large, by 1% in hydrogen and by a factor of 3 in heavy atoms. The error was found and removed before the unopened lists were read (`PROTOCOL.md`, B5).
 
@@ -564,11 +600,15 @@ By symmetry V is even about both turning points, and half a period with Neumann 
 
 Take h = p²/2 + U(r) + ξ(r) **L·s** with ξ = U′/(2c²r) and s fixed; its precession is of higher order. Hamilton's equations give, to first order in ξ,
 
-$$\ddot{\mathbf r}=-U'\hat{\mathbf r}-\xi'(\mathbf L\cdot\mathbf s)\,\hat{\mathbf r}+2\xi\,\mathbf s\times\mathbf v+\dot\xi\,\mathbf s\times\mathbf r .$$
+```math
+\ddot{\mathbf r}=-U'\hat{\mathbf r}-\xi'(\mathbf L\cdot\mathbf s)\,\hat{\mathbf r}+2\xi\,\mathbf s\times\mathbf v+\dot\xi\,\mathbf s\times\mathbf r .
+```
 
 Let **n** be the normal of the orbital plane. The force along **n** is f = (U′/r) g with g = **s**·(**G**×**n**) and **G** from (12). The plane turns with ṅ = f **r**×**n**/L, and the binormal is tilted against **n** by f (**v**×**n**) r/(LU′) = −(v/L) g **N**. Along the principal normal **N** the two parts are −U′gṙ/(Lv) and (U′ṙg/v − vġ)/L. The terms with g cancel, and since dB/dt = −vτ**N**,
 
-$$\tau=\frac{\dot g}{L} ,$$
+```math
+\tau=\frac{\dot g}{L} ,
+```
 
 which is (12). A spin ½ has ⟨s<sub>x</sub>²⟩ = 1/4 in every direction. The average over directions gives ⟨τ²⟩ = ⟨|Ġ|²⟩/(4L²).
 

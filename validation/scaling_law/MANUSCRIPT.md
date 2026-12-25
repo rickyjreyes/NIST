@@ -23,11 +23,15 @@ If the arrays set the strength, do they also set the frequency? Then k would be 
 
 Let ℓ = ln E. The counts y<sub>j</sub> of lines in bins of ℓ are described by a Poisson model with mean μ₀(ℓ) exp[c + A cos(kℓ + φ)], where μ₀ is the histogram smoothed by a Gaussian of width q. The statistic is the gain in deviance D(k). For small A, and a background without power at k, second-order expansion of the likelihood gives
 
-$$D(k) \simeq \frac{2}{N}\Big|\sum_j (y_j-\mu_0(\ell_j))\,e^{ik\ell_j}\Big|^2 .$$
+```math
+D(k) \simeq \frac{2}{N}\Big|\sum_j (y_j-\mu_0(\ell_j))\,e^{ik\ell_j}\Big|^2 .
+```
 
 Smoothing multiplies the Fourier transform by exp(−k²q²/2). With F(k) = Σ exp(ikℓ), summed over the N lines,
 
-$$D(k) \simeq \frac{2}{N}\,|F(k)|^2\left(1-e^{-k^2q^2/2}\right)^2 . \qquad (1)$$
+```math
+D(k) \simeq \frac{2}{N}\,|F(k)|^2\left(1-e^{-k^2q^2/2}\right)^2 . \qquad (1)
+```
 
 Here q = 6 bins of 1/160 decade = 0.0863. The last factor suppresses k below about 12.
 
@@ -35,11 +39,15 @@ Here q = 6 bins of 1/160 decade = 0.0863. The last factor suppresses k below abo
 
 Sort the lines into arrays. Array a has N<sub>a</sub> lines, whose ℓ have mean μ<sub>a</sub>, variance s<sub>a</sub>² and third cumulant κ<sub>a</sub>. Averaged over the exact positions of its lines, its contribution to F is N<sub>a</sub> times the characteristic function of its shape,
 
-$$F_a(k) = N_a \exp\!\left(ik\mu_a-\tfrac12k^2s_a^2-\tfrac{i}{6}k^3\kappa_a+\dots\right),$$
+```math
+F_a(k) = N_a \exp\!\left(ik\mu_a-\tfrac12k^2s_a^2-\tfrac{i}{6}k^3\kappa_a+\dots\right),
+```
 
 and to second order
 
-$$D(k)\;\propto\;\Big|\sum_a N_a\,e^{ik\mu_a-k^2s_a^2/2}\Big|^2\left(1-e^{-k^2q^2/2}\right)^2,\qquad k^*=\arg\max_k D(k),\qquad \lambda=e^{2\pi/k^*}. \qquad (2)$$
+```math
+D(k)\;\propto\;\Big|\sum_a N_a\,e^{ik\mu_a-k^2s_a^2/2}\Big|^2\left(1-e^{-k^2q^2/2}\right)^2,\qquad k^*=\arg\max_k D(k),\qquad \lambda=e^{2\pi/k^*}. \qquad (2)
+```
 
 This is the closed form of the law. The means and variances of arrays are standard quantities of atomic spectroscopy [4, 5].
 
@@ -47,15 +55,21 @@ This is the closed form of the law. The means and variances of arrays are standa
 
 Let g<sub>a</sub>(k) and θ<sub>a</sub>(k) be modulus and phase of the characteristic function about the mean, and Δ = μ₂ − μ₁ = ln(E₂/E₁), with E the geometric mean energies. Then
 
-$$|F|^2=N_1^2g_1^2+N_2^2g_2^2+2N_1N_2\,g_1g_2\cos\big(k\Delta+\theta_2-\theta_1\big).$$
+```math
+|F|^2=N_1^2g_1^2+N_2^2g_2^2+2N_1N_2\,g_1g_2\cos\big(k\Delta+\theta_2-\theta_1\big).
+```
 
 Apart from the slow factors, the maxima lie where the argument is a multiple of 2π:
 
-$$k_m=\frac{2\pi\,(m+\delta_m)}{\ln(E_2/E_1)},\qquad \delta_m=\frac{\theta_1(k_m)-\theta_2(k_m)}{2\pi}\simeq\frac{k_m^3(\kappa_2-\kappa_1)}{12\pi},\qquad m=1,2,\dots \qquad (3)$$
+```math
+k_m=\frac{2\pi\,(m+\delta_m)}{\ln(E_2/E_1)},\qquad \delta_m=\frac{\theta_1(k_m)-\theta_2(k_m)}{2\pi}\simeq\frac{k_m^3(\kappa_2-\kappa_1)}{12\pi},\qquad m=1,2,\dots \qquad (3)
+```
 
 or, in terms of the recurrence ratio,
 
-$$\boxed{\;\lambda^{\,m+\delta_m}=\frac{E_2}{E_1}\;}\qquad (4)$$
+```math
+\boxed{\;\lambda^{\,m+\delta_m}=\frac{E_2}{E_1}\;}\qquad (4)
+```
 
 **The recurrence ratio is a root of an energy ratio.** For symmetric arrays δ = 0. Which order m is the highest depends on three things: the widths, which suppress high orders by exp[−k²(s₁² + s₂²)/2]; the background factor in (1), which suppresses low ones; and the rule of the survey that at least three cycles must fit into the range R of the list, k ≥ 6π/R.
 
@@ -63,7 +77,9 @@ $$\boxed{\;\lambda^{\,m+\delta_m}=\frac{E_2}{E_1}\;}\qquad (4)$$
 
 Multiply all energies of an ion by g. Then ℓ → ℓ + ln g, F(k) → exp(ik ln g) F(k), and D(k) does not change:
 
-$$E\to gE\;:\qquad k,\ \lambda,\ A\ \text{unchanged},\qquad \varphi\to\varphi-k\ln g . \qquad (5)$$
+```math
+E\to gE\;:\qquad k,\ \lambda,\ A\ \text{unchanged},\qquad \varphi\to\varphi-k\ln g . \qquad (5)
+```
 
 So k can depend on energies only through dimensionless ratios. A law k = f(Z), k = f(ionization energy) or k = f(radius) can hold only as far as the quantity happens to follow those ratios. For ions with one electron all energies scale with Z², and k must be the same for all Z.
 
@@ -75,7 +91,9 @@ At fixed order (3) gives d ln k = −d ln Δ. Arrays without change of the princ
 
 If the calculated energies have independent relative errors ε, every term in (2) gets a random phase kε. The pattern survives only if
 
-$$k \lesssim k_{\max} = 1/\varepsilon . \qquad (6)$$
+```math
+k \lesssim k_{\max} = 1/\varepsilon . \qquad (6)
+```
 
 ### 2.7 Energies
 
@@ -118,7 +136,9 @@ spin-orbit splitting of 6p contributes; without it the calculated k of Pt V to V
 
 The calculated energies are E₁ ≈ 10,000 (q + 4.3) cm⁻¹ and E₂ ≈ 37,400 (q + 0.57) cm⁻¹ for charge q. With the mean shift,
 
-$$\lambda^{2.27}\simeq 3.74\,\frac{q+0.57}{q+4.3},$$
+```math
+\lambda^{2.27}\simeq 3.74\,\frac{q+0.57}{q+4.3},
+```
 
 which lowers k by a factor of 1.52 from Pt IV to Pt VIII. Observed: 1.48. The formula would level off at k ≈ 10.8 for large q.
 
