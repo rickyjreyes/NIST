@@ -1,5 +1,5 @@
 {
- "frozen": "2026-12-25T11:05:03+00:00",
+ "frozen": "2026-12-25T11:23:05+00:00",
  "primary": "orbit ground rest",
  "best_before": {
   "order": "density ground electron",
@@ -97,7 +97,7 @@
   "observed.py": "1571687d50e1c9c7bca67c62340074ccaaebd6f43b51b5b09425b2e06a083629",
   "compare.py": "75d8c41623d010fa64d188dbf72d210c303eda390c9d5844893094f14b216d01",
   "unused.py": "268b06db13280b716be23136b8a5573cab8c3cd74d3314afe502c1b2e5f5b636",
-  "PROTOCOL.md": "bce52f83fa4034fa7bac71fe3ff159d70596ae528eae26bea4bfa8e76bb00256"
+  "PROTOCOL.md": "f0c136388d1f05c7575262b761239567be5c75fe6607b6f24f0f375518b153cf"
  },
  "theory_sha256": {
   "atom.py": "0d3161645ccd6e68e94d73ef62b0b29565048b2f5a0f6c95ec748636c8200eff",
