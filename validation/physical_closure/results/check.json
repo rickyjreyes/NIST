@@ -1,0 +1,16 @@
+{
+ "ions": 71,
+ "of": 74,
+ "same number of lines": 71,
+ "same k within 3%": 0.6338028169014085,
+ "all calculated lines": {
+  "k within 3%": 0.23943661971830985,
+  "exchanged": 0.04144014084507042,
+  "p": 0.00024993751562109475
+ },
+ "one ratio, one integer": {
+  "k within 3%": 0.04225352112676056,
+  "exchanged": 0.022485915492957743,
+  "p": 0.2131967008247938
+ }
+}

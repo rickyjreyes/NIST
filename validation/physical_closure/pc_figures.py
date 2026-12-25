@@ -115,17 +115,17 @@ def periodic():
             r, c = cell(int(z))
             x = v.get(e, np.nan)
             ok = np.isfinite(x)
-            ink = "white" if ok and n(x) > .55 else INK
+            ink = "white" if ok and n(x) > .5 else INK
             ax.add_patch(plt.Rectangle((c, -r), .94, .94, fc=BLUES(np.clip(n(x), 0, 1)) if ok else "white", ec=GRID, lw=.8))
             ax.text(c + .47, -r + .68, e, ha="center", va="center", fontsize=9.5, color=ink, weight="bold")
-            ax.text(c + .47, -r + .43, f"{c_} ion{'s' * (int(c_) != 1)}" if int(c_) else "", ha="center", va="center", fontsize=6.5, color=ink)
+            ax.text(c + .47, -r + .43, f"{c_} list{'s' * (int(c_) != 1)}" if int(c_) else "", ha="center", va="center", fontsize=6.5, color=ink)
             ax.text(c + .47, -r + .18, fmt.format(x) if ok else "–", ha="center", va="center", fontsize=8, color=ink)
         ax.set_xlim(.9, 19.1)
         ax.set_ylim(-9.4, .1)
         ax.set_aspect("equal")
         ax.axis("off")
         ax.set_title(t, fontsize=11.5, loc="left")
-    title(fig, "Every element with a usable spectrum", f"{len(T)} spectra of {T.element.nunique()} elements. Darker: larger. Small print: number of scanned ions; – : none, or no named groups.")
+    title(fig, "Every element with a usable spectrum", f"{len(T)} spectra of {T.element.nunique()} elements. Darker: larger. Small print: number of scanned lists; – : none, or no named groups.")
     save(fig, "fig3_periodic")
 
 
@@ -137,7 +137,7 @@ def sequences():
     el = {1: "hydrogen", 2: "helium", 3: "lithium", 4: "beryllium", 5: "boron", 6: "carbon", 7: "nitrogen", 8: "oxygen", 9: "fluorine", 10: "neon", 11: "sodium", 12: "magnesium", 13: "aluminium", 14: "silicon", 15: "phosphorus", 16: "sulfur", 17: "chlorine", 18: "argon", 19: "potassium", 20: "calcium", 28: "nickel", 29: "copper", 30: "zinc"}
     for ax, e in zip(axs.flat, S):
         d = T[T.electrons == e].sort_values("Z")
-        ax.plot(d.Z, d.k_groups_calculated, color=AQUA, lw=1.6)
+        ax.plot(d.Z, d.k_groups_calculated, "_", color=AQUA, ms=9, mew=2.2, zorder=3)
         for s, fc in ((False, "white"), (True, BLUE)):
             q = d[d.steady == s]
             ax.plot(q.Z, q.k, "o", ms=6.5, mfc=fc, mec=BLUE, mew=1.4)
@@ -148,8 +148,8 @@ def sequences():
         ax.set_ylabel("frequency k")
     for ax in axs[-1]:
         ax.set_xlabel("atomic number Z")
-    fig.legend(handles=[line(BLUE, "measured, steady", marker="o", ls="", ms=7), plt.Line2D([], [], marker="o", ls="", ms=7, mfc="white", mec=BLUE, mew=1.4, label="measured, depends on the binning"), line(AQUA, "calculated from all groups")], frameon=False, fontsize=9.5, ncols=3, loc="upper left", bbox_to_anchor=(.12, .06))
-    title(fig, "Along isoelectronic sequences the frequency stays level, with jumps between competing peaks", "The nine sequences with most scanned spectra.")
+    fig.legend(handles=[line(BLUE, "measured, steady", marker="o", ls="", ms=7), plt.Line2D([], [], marker="o", ls="", ms=7, mfc="white", mec=BLUE, mew=1.4, label="measured, depends on the binning"), line(AQUA, "calculated from all groups", marker="_", ls="", ms=9, mew=2.2)], frameon=False, fontsize=9.5, ncols=3, loc="upper left", bbox_to_anchor=(.12, .06))
+    title(fig, "Isoelectronic sequences: level stretches, broken by jumps between competing peaks", "The nine sequences with most scanned spectra. Level stretches are clearest with one, two and three electrons.")
     save(fig, "fig4_sequences")
 
 
@@ -177,7 +177,7 @@ def matrices():
     c = fig.colorbar(im, ax=axs, shrink=.75, pad=.015)
     c.set_label("similarity")
     c.outline.set_visible(False)
-    title(fig, f"All {R['pairs']:,} pairs of spectra", "Blocks along the diagonal are isoelectronic sequences. They are clear on the common frequency axis and weak after rescaling.")
+    title(fig, f"All {R['pairs']:,} pairs of spectra", "Blocks along the diagonal are isoelectronic sequences. The large block in the harmonics: ions with three electrons, whose lists hold a few sharp groups.")
     save(fig, "fig5_pairs")
 
 
@@ -270,9 +270,9 @@ def blind():
     B, T = J("blind"), pd.read_csv(PC / "levels" / "blind.csv")
     T = T[T["calculated levels too"].astype(str) == "False"]
     o = B["measured levels"]
-    fig, axs = plt.subplots(1, 2, figsize=(12.6, 5.4), gridspec_kw=dict(wspace=.62, width_ratios=(1, 1)))
+    fig, axs = plt.subplots(1, 2, figsize=(12.6, 5.4), gridspec_kw=dict(wspace=.78, width_ratios=(1.1, 1)))
     ax = axs[0]
-    c = "k, lines with neighbour"
+    c = "k, lines mixed"
     h = np.abs(np.log(T[c] / T.k)) < .03
     ax.plot([0, 80], [0, 80], color=MUTED, lw=1, ls=(0, (4, 3)))
     ax.plot(T[c][~h], T.k[~h], "o", ms=6, mfc="white", mec=ORANGE, mew=1.3)
@@ -284,7 +284,7 @@ def blind():
     ax.set_title(f"{h.sum()} of {len(T)} ions within 3% (blue)", fontsize=10.5, loc="left")
     grid(ax, "both")
     ax = axs[1]
-    R = (("lines with neighbour", "calculated lines, corrected"), ("lines", "calculated lines, Hartree–Fock"), ("groups with neighbour", "all groups, closed form"), ("pairs with neighbour", "one ratio, one integer"), ("copy", "copy of the nearest known ion"))
+    R = (("lines mixed", "all calculated lines"), ("lines single", "the same, configurations unmixed"), ("groups mixed", "all groups, closed form"), ("pairs mixed", "one ratio, one integer"), ("copy", "copy of the nearest known ion"))
     for i, (r, lab) in enumerate(R):
         v = o[r]["k within 3%"]
         ax.plot([v["chance"], v["value"]], [-i, -i], color=SOFT, lw=3, solid_capstyle="round")
