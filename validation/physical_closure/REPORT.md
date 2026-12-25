@@ -105,7 +105,7 @@ All 325,221 pairs were compared, and the whole chain from the scan to the famili
 
 * **No common form.** The largest families are as large as without a wave, and the harmonics look the same. Their phase ψ₂ gathers around zero, but it does so without a wave too.
 * **Ions with equal electron numbers are alike.** This goes clearly beyond the null. It is what an equal shell structure gives.
-* **The tight families are mostly lithium-like ions.** Of the 58 lists in the four largest, 47 have three electrons, and 40 contain exactly the same 26 transitions.
+* **The largest density families are mostly lithium-like ions.** Of the 58 lists in the four largest, 47 have three electrons, and 40 contain exactly the same 26 transitions.
 * **Templates:** the mean of the other ions with equal electron number predicts a withheld ion better than a foreign mean (0.26 against 0.12 for the curve). The likeness is real but small.
 * With 20 catalogues of each kind the smallest possible p-value is 0.048. None of these comparisons can pass the correction for all tests, so the table gives distances instead.
 
