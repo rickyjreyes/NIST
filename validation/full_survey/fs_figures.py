@@ -205,7 +205,7 @@ def cell(z):
     for a, r in ((55, 6), (87, 7)):
         if z < a + 32:
             i = z - a
-            return (r, i + 1) if i < 2 else (r + 2.3, i + 2) if i < 16 else (r, i - 13 + 1)
+            return (r, i + 1) if i < 2 else (r + 2.3, i + 2) if i < 16 else (r, i - 13)
 
 
 def periodic(T):
