@@ -73,3 +73,14 @@ Reported without a verdict: all other rules of the earlier test (one pair and on
 **B4. GWTC-7.** The registered test of the GWTC repository stays as it is. In addition the densities of eleven models are frozen in `predictions/gwtc7.csv.gz` with the scoring rule in `predictions/gwtc7.json`: does the frozen wave or the ordinary two-peak model, both fixed with the same 173 events, describe the new events better?
 
 **B5. Order.** Rule, protocol and code are committed; then the level tables are downloaded; predictions are computed and committed; then the reserved Fe II lines are downloaded; the evaluation is run once. *Collective law confirmed* needs N1 and N2. *Evidence only for WCT* would need N5 together with N1, or the old Fe II prediction together with N6. *Common scale of atoms and black holes* needs N6.
+
+## Notes after the evaluation
+
+Nothing above this line was changed after the closed data were read. The code named in `blind/rule.json` still has its frozen hashes.
+
+- *A2 was counted again* (`cc_shares.py`). The first version named groups with the state of the core, which splits one pair of configurations into many groups, and it accepted pairs less than half a turn apart. It also read measured lists at the k of the likelihood scan but exchanged versions at their own maximum. Now both are read in the same way. The conclusion did not change.
+- *B2.* Of the 21 ions 14 were evaluated. For the other seven (Co VII, Ni VII, Ni VIII, In V, Zn VI, Zn VII, Sn VI) the calculation covers less than half of the lines, or they have only one group or too few lines. That was known and committed before the energies were read.
+- *N2.* For Se VIII both curves fall from the lowest allowed k, so the hit means little. Without the two lists below 100 lines the rate is 8 of 12.
+- *Fe II with all its lines, windows, lists near 9.7, comparison with the 74 earlier ions* (`cc_after.py`) were looked at after the evaluation. They are descriptions, not tests.
+- *A fault of the shared scan.* For 21 lithium-like lists with 23 to 26 lines the fit diverges at low k and returns large negative values (932 of 1.84 million points). A separate scan with a safeguarded fit gives the same k for all 807 lists (`cc_recheck.py`), so no frequency was affected. The kernel is left as it is, because frozen studies use it.
+- *A separately written scan* first disagreed for four ions because it used a plain sum in place of the likelihood fit. With the fit of the definition it gives the same k for all 14.

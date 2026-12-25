@@ -5,6 +5,7 @@ import gzip
 import json
 
 import cc_blind as C
+import cc_population as P
 import pc_blind as B
 import pc_levels as V
 from cc_law import CC, KG, NEAR, OLD, PC, RES, np, pd
@@ -21,11 +22,11 @@ def shape(n, raw):
     return dict(spectrum=n, configurations=int(L.conf.nunique()), groups=len(c), effective=float(c.sum() ** 2 / (c ** 2).sum()), lines=int(ok.sum()), largest=float(c.max() / c.sum()))
 
 
-def direct(x, k):
+def direct(x, k, trim=.005):
     """The scan written again without shared code. Counts in bins of ln x are fitted by background * exp(c0 + c1 ln x) with and without a wave
     (Poisson likelihood, Newton steps, all k at once); the result is twice the gain of ln likelihood"""
     l = np.sort(np.log(np.unique(x)))
-    q = int(.005 * len(l))  # the outer 0.5% at each end are left out
+    q = int(trim * len(l))  # for complete lists the outer 0.5% at each end are left out
     l = l[q:len(l) - q]
     u = np.log(10) / 40
     R = max(4, int(np.ceil((l[-1] - l[0]) / u - 1e-9))) * u
@@ -81,6 +82,19 @@ def main():
     from scipy.stats import beta
     h, n = int(T.hit[T.test == "new"].sum()), int((T.test == "new").sum())
     out["interval of the 14"] = [float(beta.ppf(.025, h, n - h + 1)), float(beta.ppf(.975, h + 1, n - h))]
+    # without the lists whose peak lies at the lowest allowed k, where a hit means little
+    z, pred, obs = np.load(C.PRED), {}, {}
+    for q in z.files:
+        n, c = q.split("~")
+        pred.setdefault(n, {})[c] = z[q]
+    B.RAW = C.RAW
+    for n in a.spectrum:
+        x, g, _ = V.observed(B.levels(n, True))
+        obs[n] = V.scan(x[V.visible(x, g)])
+    edge = [n for n in obs if obs[n].k <= obs[n].K[0] * 1.02 or obs[n].N < 100]
+    keep = {n: s for n, s in obs.items() if n not in edge}
+    q = C.compare(keep, {n: pred[n] for n in keep}, {n: C.numbers(n)[1:] for n in keep})[0]
+    out["without peaks at the edge and lists below 100 lines"] = dict(left_out=edge, ions=len(keep), curve=q["rules"][B.MAIN]["curve"], hits=q["rules"][B.MAIN]["k within 3%"], four=q["four highest peaks"], harmonics=q["harmonics"])
     # Fe II with all lines
     old = V.lines("Fe_II")[0].wavenumber_cm.to_numpy(float)
     f = C.BL / "tmp.csv"
@@ -106,6 +120,15 @@ def main():
     out["Fe II"] |= dict(settings_low_high=[float(min(k)), float(max(k))], reweighted_near_9_7=near(r, 9.7), reweighted_near_31_17=near(r, O.k), windows=win,
                          lists_near_9_7={f"{t:.0%}": [int((c < t).sum()), float(np.mean([(np.abs(np.log(q / 9.7)) < t).sum() for q in null]))] for t in (.01, .03, .1, .2)},
                          sequences_near_9_7={f"{t:.0%}": sorted(int(v) for v in set(el[c < t])) for t in (.01, .03, .1, .2)}, lithium_like_lists=int((el == 3).sum()), without_lithium_like={f"{t:.0%}": int(((c < t) & (el != 3)).sum()) for t in (.01, .03, .1, .2)})
+    # share of repeated mergers that the fitted ladder puts into each range of the spin comparison
+    q = json.loads((RES / "models.json").read_text())["parameters"]["ladder, r = 1.9032"]
+    g, w = P.LG, np.array(q["shares"])
+    M = np.array([P.norm(g, np.log(q["first"]) + P.position(i, j, P.RUNG), q["width"]) for i, j in P.PAIRS]) * w[1:, None]
+    wide, out["ladder: repeated mergers"] = w[0] * P.norm(g, 3., .8), {}
+    for t, v in json.loads((RES / "spin.json").read_text())["rungs"].items():
+        i = (g > np.log(v["chirp_mass"][0])) & (g < np.log(v["chirp_mass"][1]))
+        rep = np.array([max(p) > 1 for p in P.PAIRS])
+        out["ladder: repeated mergers"][t] = dict(share=float(M[rep][:, i].sum() / (M[:, i].sum() + wide[i].sum())), allowed=v["share_high"])
     # the measured side of the test with separate code
     B.RAW, k2 = C.RAW, {}
     for n in a.spectrum:

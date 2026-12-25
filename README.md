@@ -162,6 +162,27 @@ can be scanned.
 Paper-style account with the derivation: [`MANUSCRIPT.md`](validation/physical_closure/MANUSCRIPT.md)
 ([PDF](validation/physical_closure/MANUSCRIPT.pdf)).
 
+## Is there a common law behind atoms, black holes and particle spectra?
+
+[`validation/collective_closure/REPORT.md`](validation/collective_closure/REPORT.md) treats every recurrence as a
+collective sum over groups and asks whether NIST spectra, GWTC chirp masses, CMS and LHCb share more than that. They do not.
+
+| Frozen before the data were opened | Value | Chance | |
+|---|---|---|---|
+| Hartree-Fock curves of 14 unopened ions | 0.79 | 0.14 | passed |
+| Their k within 3% | 9 of 14 | 3% | passed |
+| Fe II keeps k = 31.33 beyond 50,000 cm⁻¹ | -211 | needed > 0 | failed |
+| Spectrum of one curvature-torsion loop | p = 0.33 | | failed |
+| Atomic k are multiples of the GWTC value 9.7 | p = 0.37 | | failed |
+
+Ordinary mass peaks describe later black hole mergers better than the frozen wave k = 9.7 (score 29 and 34 against 15.5).
+With its newly opened lines Fe II has k = 9.69. That is a coincidence found afterwards, not evidence (section 1 of the report).
+Densities for GWTC-7 are frozen in `validation/collective_closure/predictions`.
+
+Paper-style account: [`MANUSCRIPT.md`](validation/collective_closure/MANUSCRIPT.md)
+([PDF](validation/collective_closure/MANUSCRIPT.pdf)). Everything that failed, in all studies:
+[`NEGATIVE_RESULTS.md`](validation/collective_closure/NEGATIVE_RESULTS.md).
+
 ## Repository layout
 
 ```
@@ -192,6 +213,7 @@ validation/                                   # start with the REPORT.md of each
   scaling_law/                                # what sets k, frozen predictions
   curvature_torsion/                          # curvature-torsion operator on electron orbits
   physical_closure/                           # scale-winding relation and transition groups, all NIST lists, blind test
+  collective_closure/                         # atoms, black holes, particle spectra: collective law, reserved data, GWTC-7
   expanded_spectra/  atomic_signatures/  configuration_selection/   # earlier studies
 ```
 
