@@ -124,6 +124,25 @@ Paper-style account: [`MANUSCRIPT.md`](validation/full_survey/MANUSCRIPT.md).
 
 Paper-style account with the derivation: [`MANUSCRIPT.md`](validation/scaling_law/MANUSCRIPT.md).
 
+## Curvature and torsion of electron orbits
+
+[`validation/curvature_torsion/REPORT.md`](validation/curvature_torsion/REPORT.md) tests the operator
+H = -d^2/ds^2 + (2/3)(kappa^2 + tau^2) with E = hbar c sqrt(lambda) and k = 4 pi n / |ln(lambda2/lambda1)|. Curvature and
+torsion were calculated for the electron orbits of 4,278 atoms and ions. Nothing was fitted and no integer was chosen.
+
+- **It does not explain k.** The predicted k is within 10% for 9% of the lists; predictions for other ions do that in 10%.
+  Hartree-Fock theory reaches 31%. Whole curves, phase and harmonics fail as well.
+- **It does not give the energies.** The gap is 296 times too large for neutral atoms, and 2s and 2p of hydrogen come out
+  425 eV apart.
+- **It does sort the lines.** 72% of the pairs of transition arrays are in the right order (guessing: 50%). The plain size of
+  the same orbit gives 91%, Hartree-Fock 96%.
+- **Frozen test on 420 NIST lists that nobody had opened:** one of 16 endpoints passed, the comparison with guessing.
+- **Open lead, neutral atoms:** there the geometry sorts the lines nearly as well as Hartree-Fock and adds a little to it. A
+  frozen test on new energy levels confirmed one endpoint of four, and three atoms (Co, Ni, Pt) carry most of the gain.
+
+Paper-style account with the derivation: [`MANUSCRIPT.md`](validation/curvature_torsion/MANUSCRIPT.md)
+([PDF](validation/curvature_torsion/MANUSCRIPT.pdf)).
+
 ## Repository layout
 
 ```
@@ -152,6 +171,7 @@ validation/                                   # start with the REPORT.md of each
   extreme_tail_20m/  high_precision/          # 20,000,000-trial runs
   full_survey/                                # all 255 spectra
   scaling_law/                                # what sets k, frozen predictions
+  curvature_torsion/                          # curvature-torsion operator on electron orbits
   expanded_spectra/  atomic_signatures/  configuration_selection/   # earlier studies
 ```
 

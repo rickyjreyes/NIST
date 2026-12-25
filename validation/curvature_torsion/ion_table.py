@@ -79,13 +79,36 @@ def uncertainty(d, draws=5000, seed=6):
     return out
 
 
+def rough(draws=1000):
+    """Rank correlation and typical error of the k from rule R4, with the energies where they belong and exchanged within the ion. Whatever remains after the
+    exchange comes from the number and the widths of the arrays, not from their energies."""
+    from scipy.stats import rankdata
+
+    from arrays import read
+    from compare import Lists, null_within
+    neutral = read().query("charge == 0").spectrum.unique()
+    out = {}
+    for tag in ("survey", "later"):
+        L, out[tag] = Lists.read(tag), {}
+        for v in (PRIMARY, "density ground rest", "size of the orbit", "HF total energy", "measured"):
+            M, K = null_within(L, v, draws)  # K: ln(predicted / measured) for the real assignment, then for the exchanged ones
+            ok, n0 = np.isfinite(K).all(0), np.isin(L.names, neutral)
+            rho = np.array([np.corrcoef(rankdata(p), rankdata(L.k[ok]))[0, 1] for p in K[:, ok] + np.log(L.k[ok])])
+            err = np.median(np.abs(K[:, ok]), 1)
+            out[tag][v] = dict(spectra=int(ok.sum()), rank=dict(own=float(rho[0]), exchanged=float(rho[1:].mean()), p=float((np.sum(rho[1:] >= rho[0]) + 1) / (draws + 1))),
+                               median_error=dict(own=float(err[0]), exchanged=float(err[1:].mean()), p=float((np.sum(err[1:] <= err[0]) + 1) / (draws + 1))))
+            for name, x in (("neutral_curve", M[:, n0].mean(1)), ("neutral_within_10pct", np.nanmean(np.abs(K[:, n0]) < .1, 1))):
+                out[tag][v][name] = dict(lists=int(n0.sum()), own=float(x[0]), exchanged=float(x[1:].mean()), p=float((np.sum(x[1:] >= x[0] - 1e-12) + 1) / (draws + 1)))
+    return out
+
+
 def main():
     T = table()
     T.to_csv(CT / "spectra.csv", index=False, float_format="%.5g")
     R = {}
     for tag, d in (("survey", T[T.set == "survey"]), ("later", T[T.set == "later"]), ("together", T)):
         R[tag] = {r: test(d.k.to_numpy(float), d[f"k_{r}"].to_numpy(float), d.Z.to_numpy()) for r in RULES}
-    R["uncertainty"] = uncertainty(T[T.set == "survey"])
+    R["uncertainty"], R["rough"] = uncertainty(T[T.set == "survey"]), rough()
     err = lambda d, c: float(np.exp(np.abs(np.log(d[c] / d.k)).median())) if d[c].notna().any() else np.nan
     E = [dict(Z=int(z), element=d.element.iloc[0], spectra=len(d), k_lowest=d.k.min(), k_highest=d.k.max(), **{f"typical_factor_{r}": err(d, f"k_{r}") for r in RULES}, **{c: d[c].mean() for c in d if c.startswith("match_")}) for z, d in T.groupby("Z")]
     pd.DataFrame(E).to_csv(CT / "elements.csv", index=False, float_format="%.4g")
