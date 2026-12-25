@@ -12,10 +12,23 @@ import pytest
 
 CT = Path(__file__).resolve().parents[1] / "validation" / "curvature_torsion"
 SL = CT.parent / "scaling_law"
-sys.path[:0] = [str(CT), str(SL)]
 J = lambda f: json.loads((CT / f).read_text())  # noqa: E731
 sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()  # noqa: E731
 needs_compiler = pytest.mark.skipif(shutil.which("g++") is None, reason="g++ not available")
+
+
+@pytest.fixture(scope="module", autouse=True)
+def modules_of_this_study():
+    """extreme_tail_20m has a compare.py too. Use the one of this study here, and leave the other one as it was."""
+    path, other = sys.path[:], sys.modules.pop("compare", None)
+    sys.path[:0] = [str(CT), str(SL)]
+    import compare
+    assert Path(compare.__file__).parent == CT
+    yield
+    sys.path[:] = path
+    del sys.modules["compare"]
+    if other is not None:
+        sys.modules["compare"] = other
 
 
 # ------------------------------------------------------------------- derivation
