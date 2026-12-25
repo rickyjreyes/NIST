@@ -103,5 +103,11 @@
   "rows": 50,
   "sha256": "fc5f10d4fbd08cdc7171d2139da7b331df0e391982889f263181e02471585e97",
   "retrieved": "2026-12-25T22:04:04+00:00"
+ },
+ "Fe_II beyond 50,000 per cm": {
+  "rows": 3089,
+  "sha256": "fcb8956df26f597bbb9e8de93f611d6a520cf0da21256f6ce3fc0a8e9fb8a104",
+  "retrieved": "2026-12-25T22:06:08+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Fe+II&limits_type=0&low_w=&upp_w=200&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
  }
 }
