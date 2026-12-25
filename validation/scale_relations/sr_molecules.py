@@ -1,4 +1,4 @@
-"""Part B (PROTOCOL.md): python sr_molecules.py freeze | fetch | evaluate"""
+"""Part B (PROTOCOL.md): python sr_molecules.py freeze | fetch | read | evaluate. raw/ is not in git, constants.csv is"""
 import hashlib
 import html
 import json
@@ -52,7 +52,7 @@ def sha(p):
 
 def freeze():
     T = pd.read_csv(SR / "theory.csv", keep_default_na=False)
-    T = T[[(a, b) not in DEV for a, b in zip(T.a, T.b)] & (T.omega > 0) & (T.B > 0)].reset_index(drop=True)
+    T = T[np.array([(a, b) not in DEV for a, b in zip(T.a, T.b)]) & (T.omega > 0) & (T.B > 0)].reset_index(drop=True)
     assert not RAW.exists()
     d = [scan(T.loc[i, [f"E{v}_{n}" for v in range(VMAX + 1) for n in range(NMAX + 1)]].to_numpy(float).reshape(VMAX + 1, NMAX + 1)) for i in T.index]
     o = [scan(levels(r)) for r in T.omega / T.B]
@@ -107,25 +107,28 @@ def constants(page, a, b):
             q = re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)
             if len(q) >= 11 and re.sub(r"<.*?>", "", html.unescape(q[0])).strip().startswith("X"):
                 z = [number(q[i]) for i in (2, 3, 5, 6, 8)]
-                return np.array([x for x, _ in z]), [u for _, u in z]
+                if all(np.isfinite(z[i][0]) for i in (0, 2, 3)):
+                    return np.array([x for x, _ in z]), [u for _, u in z]
     return None
 
 
-def measured():
+def read():
+    """raw/ -> constants.csv"""
     T, out = pd.read_csv(SR / "predictions.csv", keep_default_na=False), []
     for a, b in zip(T.a, T.b):
         for f in [RAW / f"{a}-{b}.html", *sorted(RAW.glob(f"{a}-{b}_*.html"))]:
             c = constants(f.read_text(errors="replace"), a, b) if f.exists() else None
             if c:
                 break
-        if not c or not np.isfinite(c[0][[0, 2, 3]]).all():
+        if not c:
             continue
         z = c[0].copy()
         given = np.isfinite(z)
         z[1] = z[1] if given[1] else 0.
         z[4] = z[4] if given[4] else 4 * z[2] ** 3 / z[0] ** 2
         out.append(dict(a=a, b=b, **dict(zip(C5, z)), in_brackets=any(c[1]), anharmonicity_given=bool(given[1])))
-    return pd.DataFrame(out)
+    pd.DataFrame(out).to_csv(SR / "constants.csv", index=False)
+    print(len(out), "molecules with constants of", len(T))
 
 
 # --------------------------------------------------------------- evaluation
@@ -154,7 +157,7 @@ def evaluate():
     assert all(sha(p) == h for p, h in json.loads((SR / "rule.json").read_text())["sha256"].items())
     r = np.random.default_rng(27)
     T, z = pd.read_csv(SR / "predictions.csv", keep_default_na=False), np.load(SR / "predictions.npz")
-    M = measured()
+    M = pd.read_csv(SR / "constants.csv", keep_default_na=False)
     key = {(a, b): i for i, (a, b) in enumerate(zip(T.a, T.b))}
     M["t"] = [key[q] for q in zip(M.a, M.b)]
     S = [scan(levels(*q)) for q in M[C5].to_numpy(float)]
