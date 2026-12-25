@@ -38,3 +38,38 @@ Q is the width of the smooth background that is subtracted; the last factor remo
 **A7. Constants.** Only these, each with its reason, are compared with R_i = k_i/9.7: 2 and 3 (harmonics); 1/2 (x = λ instead of √λ); √2, √3, √(3/2), √6, 6 (norms of the 2–3–6 geometry); π (half turn); η = 0.95162 and 2η (merger). *Test 1:* share of lists with R or 1/R within 3% of a constant. *Test 2:* k_i close to whole multiples of a base frequency k₀: mean of cos(2πk_i/k₀) for k₀ = 9.7000, 9.7632, 9.0647 (= 2π/ln 2), 7.0134 (√6) and 30.9925/2 (3/2). Chance: the 20 Cox and 20 cluster catalogues of the earlier study, with the same number of lists. Holm correction over all constants and both tests. A constant that passes would still need the physical derivation; one that fails is recorded.
 
 **A8. Classes.** Every result gets one of the nine labels of the task: mathematical identity; proven scaling property; numerical verification; retrospective correspondence; conventional explanation; independent physical prediction; prospective validation; evidence for a common mechanism; evidence only for WCT.
+
+### Additions after the first runs of Part A
+
+- *A4.* Weights 1/E for the modes were added (they spread the modes evenly over ln E). The first run gave one template a much better match with the measured curves than with null curves (torus knot (3,2), differences: 0.200 against 0.145 ± 0.007) but no more hits in k (3.4% against 3.3%). A match of that kind can come from the broad shape of the curves alone. Control added: the same template with its k axis stretched by 0.8, 0.9, 1.1 and 1.2. Only the part of the match that is lost by stretching (*specific*) speaks for the template. Both numbers are reported and corrected.
+- *A4.* All 27 numbers of the loop templates are corrected together. The whole comparison is repeated with the second kind of null catalogue (clusters of lines).
+- *A5.* Added: the models multiplied with the frozen wave and with a wave of k = 9.7 whose amplitude and phase are fitted to the training events (does the wave add anything to ordinary peaks?); masses proportional to √λ of one circular loop, with the lowest mass and the width fitted; and a tenfold cross-validation with all 344 events. The comparison uses chirp masses above 4 solar masses; below, every model has the frozen smooth density.
+
+## Part B. Data that were never opened
+
+Frozen before the download. What was closed until now: the 108 ions of the open predictions of the scaling-law study (`../scaling_law/predictions/open.csv`) and Fe II beyond 50,000 per cm. NIST holds at least 15 levels for 21 of the 108 ions; only that number was read.
+
+**B1. Ions.** All 21. The quantity, the prediction and the comparison are those of Part B of [`../physical_closure`](../physical_closure/PROTOCOL.md), by the same unchanged code: the measured levels fix a complete line list; the prediction reads configurations and J, not energies. Chance: isoelectronic sequences exchange their predictions, 20,000 times. An ion counts under the same conditions as there.
+
+**B2. Endpoints,** corrected together (Holm, 5%).
+
+| | Endpoint | What it speaks for |
+|---|---|---|
+| N1 | curve of all calculated lines correlates with the measured curve better than exchanged ones | collective law with ordinary atomic physics (third replication) |
+| N2 | its highest peak is within 3% of the measured k more often than exchanged ones | same |
+| N3 | share of the four highest separate peaks that are among the four highest calculated ones (3%) | same, secondary frequencies |
+| N4 | likeness of the harmonics 2 to 4 | same, harmonics |
+| N5 | spectrum of one circular loop, modes with even weights: part of the match that is lost by stretching its k axis is positive (sign flips by sequence) | WCT operator as direct source |
+| N6 | mean of cos(2πk/9.7) is higher than for random k | common scale with the black holes |
+| N7 | Fe II beyond 50,000 per cm: curve from the known levels matches better than curves from other ions | collective law, new region |
+
+Reported without a verdict: all other rules of the earlier test (one pair and one integer, groups, single configurations, neighbour correction), the rules *mean* and *vote* (known size of the energy errors taken into account), the torus knot (3,2), correlation of ln k. Numbers expected from ions opened before: `results/blind_development.json`, `results/iron_development.json`.
+
+**B3. Old frozen predictions, on their own track and by their own rules.**
+
+- *Fe II beyond 50,000 per cm* ([`../atomic_signatures/predictions/Fe_II.json`](../atomic_signatures/predictions/Fe_II.json)): the wave with k = 31.3265 and its phase goes on. Evaluated by `../atomic_signatures/predict.py`, unchanged. This is the test of a *constant* scale of iron.
+- *The 108 open predictions:* their rule asks for 20 lists with 60 or more measured lines. None of the 21 ions has 60. The rule stays undecided; the frozen curves are compared with the complete lists for information only.
+
+**B4. GWTC-7.** The registered test of the GWTC repository stays as it is. In addition the densities of eleven models are frozen in `predictions/gwtc7.csv.gz` with the scoring rule in `predictions/gwtc7.json`: does the frozen wave or the ordinary two-peak model, both fixed with the same 173 events, describe the new events better?
+
+**B5. Order.** Rule, protocol and code are committed; then the level tables are downloaded; predictions are computed and committed; then the reserved Fe II lines are downloaded; the evaluation is run once. *Collective law confirmed* needs N1 and N2. *Evidence only for WCT* would need N5 together with N1, or the old Fe II prediction together with N6. *Common scale of atoms and black holes* needs N6.

@@ -1,0 +1,118 @@
+{
+ "frozen": "2026-12-25T22:03:40+00:00",
+ "ions": [
+  {
+   "ion": "Mn_IV",
+   "levels": 104
+  },
+  {
+   "ion": "Co_IV",
+   "levels": 297
+  },
+  {
+   "ion": "Co_V",
+   "levels": 268
+  },
+  {
+   "ion": "Co_VI",
+   "levels": 180
+  },
+  {
+   "ion": "Co_VII",
+   "levels": 65
+  },
+  {
+   "ion": "Cu_V",
+   "levels": 249
+  },
+  {
+   "ion": "Cu_VI",
+   "levels": 255
+  },
+  {
+   "ion": "Ni_VI",
+   "levels": 273
+  },
+  {
+   "ion": "Ni_VII",
+   "levels": 45
+  },
+  {
+   "ion": "Ni_VIII",
+   "levels": 44
+  },
+  {
+   "ion": "Mo_IV",
+   "levels": 81
+  },
+  {
+   "ion": "In_V",
+   "levels": 42
+  },
+  {
+   "ion": "Hg_IV",
+   "levels": 61
+  },
+  {
+   "ion": "Zn_V",
+   "levels": 158
+  },
+  {
+   "ion": "Zn_VI",
+   "levels": 193
+  },
+  {
+   "ion": "Zn_VII",
+   "levels": 134
+  },
+  {
+   "ion": "Sn_VI",
+   "levels": 37
+  },
+  {
+   "ion": "Ge_VI",
+   "levels": 105
+  },
+  {
+   "ion": "Ge_VII",
+   "levels": 168
+  },
+  {
+   "ion": "Se_VIII",
+   "levels": 37
+  },
+  {
+   "ion": "As_VII",
+   "levels": 50
+  }
+ ],
+ "code_sha256": {
+  "cc_law.py": "d43f75617f21766141ae654ab6aded72051b9b839e7a7828afd7cec13df96e87",
+  "cc_loops.py": "560c24b29fcb8b3708fd5ced2ec51691ccfc5cc125d8abced0d2100000a03f9d",
+  "cc_rule.py": "202b5d69b9368f8089e5a20a400e87c91aa9f748bcc9abf405f7af0d6afd8db5",
+  "cc_blind.py": "f2fc739ee3e8401db80b5891e07630a8459a989d74aa290bdcda5f1cf930aeb6",
+  "cc_domains.py": "b5880187ded1913393b84d7fb654580a937b6e24631e7439289946db5332163d"
+ },
+ "earlier_code_sha256": {
+  "pc_lists.py": "8f1208958d742291f86802f5f82c5e3dca8f646e4eaee56fb226ee9a8ff79eeb",
+  "pc_measure.py": "0bc4cca7f24ad2105c0759951f82384b2afd1d18a137375b66104ea361bdaeb9",
+  "pc_groups.py": "9b38e19b5930399526ad06cbc300db9933982e38001127f5ed48d0b7a4b13a3b",
+  "pc_closure.py": "5c3467de6dca5efe7d699942f643be1a1ec1c086f5d2238e050fcb0316ec0a1d",
+  "pc_levels.py": "0b4162dc7c3e02d2436e08c577ba0ce0d30d4dacedf24009c7316e217883e13a",
+  "pc_blind.py": "3b5aac92632e685b24f8ff803339106edf735b9c5588d916894f3fe35027d0e0"
+ },
+ "theory_sha256": {
+  "atom.py": "0d3161645ccd6e68e94d73ef62b0b29565048b2f5a0f6c95ec748636c8200eff",
+  "terms.py": "8c97df6ce1cce9fe18e1c8d211d97e42fb297d7335c8bb44db714624b4988dda",
+  "terms.cpp": "a55ad6f178bce4b26a257bc200924f1156c93e69b1e18dcacc1fc7fb03d5cf86",
+  "model.py": "e72cf3acbe5a5d0b5eb3188380b7761574a81e2bf2f670fdd1c77b3779802d7c",
+  "candidates.py": "fcabccef7cdd701ba0d95de4b331e2f5cc36cb93e18f6a0f01dd75c80a95a9bb",
+  "agreement.py": "4ba853b32ae16f41c1212f5c9e523328ecb02b4a7d3c1247c444ae89333f055a"
+ },
+ "earlier_predictions_sha256": {
+  "scaling_law/predictions/open.json": "daec4814e207a3c4a52ff800f5cafa57e5ac3b680a39c32efffa23a9e6002570",
+  "scaling_law/predictions/curves_open.npz": "73725f10f6129e34eca53ef5efcd8654ed1dfe5faea599d1630892f1da6f1ad4",
+  "atomic_signatures/predictions/Fe_II.json": "062bd5b86d7a9e3b3dd857cda1e050f3ad8db820c1075d73cfba487f22798412",
+  "atomic_signatures/predict.py": "2633282f9525b722e49975496e17b0ed85f24d532e0c3009fc123459924d8910"
+ }
+}
