@@ -3,12 +3,13 @@
 alpha_ij = k_i / k_j. The relation of the manuscript predicts (n_i / n_j) ln q_j / ln q_i, for fundamentals ln q_j / ln q_i, with q from the pair rule.
 Chance: isoelectronic sequences exchange their predictions. -> results/ratios.json, results/tests.json"""
 import json
+from concurrent.futures import ProcessPoolExecutor
 
 from pc_closure import exchange, moments, pair_table, rules
 from pc_lists import PC, np, pd
 from pc_measure import kmin
 
-DRAWS = 5000
+DRAWS = 20000
 
 
 def holm(p):
@@ -32,7 +33,7 @@ def test(k, p, seq, charge, tol=.03):
     P = exchange(seq, charge, np.random.default_rng(12), DRAWS)
     r = float(np.corrcoef(a, b)[0, 1])
     z = np.array([np.corrcoef(a, b[q])[0, 1] for q in P])
-    s = np.array([within(a, b[q], seq, tol) for q in P[:3000]])
+    s = np.array([within(a, b[q], seq, tol) for q in P])
     w = within(a, b, seq, tol)
     return dict(ions=int(ok.sum()), pairs=int(ok.sum() * (ok.sum() - 1) // 2), correlation_ln_k=r, chance=float(z.mean()), p=float((np.sum(z >= r - 1e-12) + 1) / (DRAWS + 1)),
                 ratios_within_3=w, ratios_within_3_chance=float(s.mean()), ratios_p=float((np.sum(s >= w - 1e-12) + 1) / (len(s) + 1)))
@@ -41,12 +42,13 @@ def test(k, p, seq, charge, tol=.03):
 def ratios():
     C = pd.read_csv(PC / "closure.csv")
     k, seq, q = C.k.to_numpy(), C.electrons.to_numpy(), C.charge.to_numpy()
-    out = {}
-    for c, name in (("measured", "measured energies"), ("HF", "Hartree-Fock"), ("HFN", "Hartree-Fock with neighbour"), ("size", "size of the orbit")):
-        out[f"one ratio, one integer; {name}"] = test(k, C[f"k_pair_{c}"].to_numpy(), seq, q)
-        out[f"fundamental only, n = 1; {name}"] = test(k, 2 * np.pi / np.abs(np.log(C[f"q_{c}"].to_numpy())), seq, q)
-        out[f"all groups; {name}"] = test(k, C[f"k_groups_{c}"].to_numpy(), seq, q)
-    return out
+    jobs = {}
+    with ProcessPoolExecutor(3) as ex:
+        for c, name in (("measured", "measured energies"), ("HF", "Hartree-Fock"), ("HFN", "Hartree-Fock with neighbour"), ("size", "size of the orbit")):
+            jobs[f"one ratio, one integer; {name}"] = ex.submit(test, k, C[f"k_pair_{c}"].to_numpy(), seq, q)
+            jobs[f"fundamental only, n = 1; {name}"] = ex.submit(test, k, 2 * np.pi / np.abs(np.log(C[f"q_{c}"].to_numpy())), seq, q)
+            jobs[f"all groups; {name}"] = ex.submit(test, k, C[f"k_groups_{c}"].to_numpy(), seq, q)
+        return {a: j.result() for a, j in jobs.items()}
 
 
 def any_peak():
@@ -96,7 +98,10 @@ def tests():
                 else:
                     walk(b, f"{name} / {a}" if name else a)
     for f in ("closure.json", "inputs.json", "pairs.json", "ratios.json"):
-        walk(J(f), f[:-5])
+        d = J(f)
+        if f == "closure.json":  # the same tests with more exchanges
+            d["rules"] = {a: {b: (J("draws.json")["rules"][a][b] if "p" in c else c) for b, c in v.items()} for a, v in d["rules"].items()}
+        walk(d, f[:-5])
     n = list(out)
     h = holm(np.array([out[a] for a in n]))
     return dict(tests=len(n), significant=int((h < .05).sum()), p={a: [out[a], float(b)] for a, b in sorted(zip(n, h), key=lambda t: out[t[0]])})

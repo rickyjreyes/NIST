@@ -187,6 +187,8 @@ def overlays():
     col = "family, scaled density"
     n = F[col].value_counts()
     top = n.index[:4]
+    e = F.electrons[F[col].isin(top)]
+    li, tot = int((e == 3).sum()), len(e)
     fig, axs = plt.subplots(2, 2, figsize=(12.4, 7), gridspec_kw=dict(hspace=.42, wspace=.14))
     for ax, c in zip(axs.flat, top):
         d = F[F[col] == c]
@@ -218,8 +220,8 @@ def overlays():
         grid(ax, "x")
     for ax in axs[-1]:
         ax.set_xlabel("cycles of the own wave")
-    fig.legend(handles=[line(SOFT, "single spectra"), line(BLUE, "mean of the family", lw=2.2)], frameon=False, fontsize=9.5, ncols=2, loc="upper left", bbox_to_anchor=(.12, .05))
-    title(fig, "The largest families after the fundamental is removed", "Line density divided by its background, every spectrum rescaled to its own frequency, shifted by whole cycles.")
+    fig.legend(handles=[line(SOFT, "single spectra (at most 14 drawn)"), line(BLUE, "mean of the whole family", lw=2.2)], frameon=False, fontsize=9.5, ncols=2, loc="upper left", bbox_to_anchor=(.12, .05))
+    title(fig, "The largest families share a few spikes, not a common wave", f"{li} of these {tot} lists belong to ions with three electrons. Line density without its background and its fundamental, on the scale of the own wave.")
     save(fig, "fig6_overlays")
 
 

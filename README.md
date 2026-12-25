@@ -143,6 +143,25 @@ torsion were calculated for the electron orbits of 4,278 atoms and ions. Nothing
 Paper-style account with the derivation: [`MANUSCRIPT.md`](validation/curvature_torsion/MANUSCRIPT.md)
 ([PDF](validation/curvature_torsion/MANUSCRIPT.pdf)).
 
+## Do transition groups realize the scale-winding relation?
+
+[`validation/physical_closure/REPORT.md`](validation/physical_closure/REPORT.md) asks whether atoms supply the inputs of
+k = 2 pi n / |beta ln(lambda2/lambda1)|. All 1,072 available NIST line lists are in it once; 807 of them, from 98 elements,
+can be scanned.
+
+- **The relation has a counterpart in atoms.** Two groups of lines with mean energies E1 and E2 interfere at
+  k = 2 pi n / ln(E2/E1). n counts turns of phase, and beta cannot be measured alone.
+- **One ratio with one integer does not predict k.** Blind test on 74 ions whose frequency nobody had calculated: 4.1% within
+  3%, chance 3.1%. Measured energies do not help.
+- **All ratios of an ion together do, in part:** 23.0%, chance 4.6%. The bar set in advance for "across the periodic table"
+  was 50%. Neutral atoms do worst (3 to 10%).
+- **No progression.** The groups are spaced as irregularly as random ones.
+- **k depends on the list.** Only a third of the frequencies survive a change of the binning, and only a quarter of those stay
+  when all allowed lines are used.
+
+Paper-style account with the derivation: [`MANUSCRIPT.md`](validation/physical_closure/MANUSCRIPT.md)
+([PDF](validation/physical_closure/MANUSCRIPT.pdf)).
+
 ## Repository layout
 
 ```
@@ -172,6 +191,7 @@ validation/                                   # start with the REPORT.md of each
   full_survey/                                # all 255 spectra
   scaling_law/                                # what sets k, frozen predictions
   curvature_torsion/                          # curvature-torsion operator on electron orbits
+  physical_closure/                           # scale-winding relation and transition groups, all NIST lists, blind test
   expanded_spectra/  atomic_signatures/  configuration_selection/   # earlier studies
 ```
 

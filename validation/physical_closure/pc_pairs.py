@@ -138,7 +138,7 @@ def cluster_lines(m, s, w, g):
 def null_one(job):
     name, kind, i, s, L, groups = job
     g = np.random.default_rng([20261225, 7, i, int.from_bytes(name.encode(), "big") % 2 ** 61])
-    for _ in range(20):
+    for _ in range(2000):  # a list too short for a scan is drawn again
         x = cluster_lines(*groups, g) if kind == "clusters" and groups is not None else cox_lines(name, s, L, g)
         if len(x) >= 15 and np.log(x.max() / x.min()) >= .25:
             return structure(Scan(x))
@@ -177,7 +177,7 @@ def jump_type(pair):
     return "|".join(sorted(out))
 
 
-def templates(V, klass, avoid, g, draws=2000):
+def templates(V, klass, avoid, g, draws=20000):
     """Mean structure of the other lists of the class as a prediction for a withheld one: own class against exchanged classes.
 
     V: one row per list; avoid: lists with the same value never enter the template"""
