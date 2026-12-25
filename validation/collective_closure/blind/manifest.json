@@ -1,0 +1,107 @@
+{
+ "Mn_IV": {
+  "rows": 104,
+  "sha256": "e2caf0797c9d074f0c805272d116f1068a42cc152f9144bda63f12a96a6b7d97",
+  "retrieved": "2026-12-25T22:03:50+00:00"
+ },
+ "Co_IV": {
+  "rows": 297,
+  "sha256": "13b1957101c53041a88fcac8281a8e627ba36e14b5bc9e76536fda1976340d72",
+  "retrieved": "2026-12-25T22:03:51+00:00"
+ },
+ "Co_V": {
+  "rows": 268,
+  "sha256": "06c8b577124baf0d3c5a0da10bdcaa95c24bbe4a33d8cffa7a9625df79637a43",
+  "retrieved": "2026-12-25T22:03:52+00:00"
+ },
+ "Co_VI": {
+  "rows": 180,
+  "sha256": "3c7353a44134774c3f6f94924659d54c761105a817674321470573685772c9f2",
+  "retrieved": "2026-12-25T22:03:53+00:00"
+ },
+ "Co_VII": {
+  "rows": 65,
+  "sha256": "ea767358c034025e1fe8d2f28160a0210818e92404fe4d227060b7c48aed422c",
+  "retrieved": "2026-12-25T22:03:53+00:00"
+ },
+ "Cu_V": {
+  "rows": 249,
+  "sha256": "f1be6f4e39c7cbe39256940d5896260f082a46d22562efba00670105d566060d",
+  "retrieved": "2026-12-25T22:03:54+00:00"
+ },
+ "Cu_VI": {
+  "rows": 255,
+  "sha256": "4c024eab3e88694fc4e64ca63eed533c4a37e5ab7413c776afbc155ae60fda49",
+  "retrieved": "2026-12-25T22:03:55+00:00"
+ },
+ "Ni_VI": {
+  "rows": 273,
+  "sha256": "919e7d12551b8d6e40a831606e133bd0d76b26c083b4497610638eec4999b7c4",
+  "retrieved": "2026-12-25T22:03:55+00:00"
+ },
+ "Ni_VII": {
+  "rows": 45,
+  "sha256": "44f986167a1ff77989dce43f1fdbb0b6bb7fe4486a842f28631ca46148ac8124",
+  "retrieved": "2026-12-25T22:03:56+00:00"
+ },
+ "Ni_VIII": {
+  "rows": 44,
+  "sha256": "5075af2ede344cf239ffdfbedf06dfab6e46cc9f9bf2d96c2f72b825c57c6f3c",
+  "retrieved": "2026-12-25T22:03:57+00:00"
+ },
+ "Mo_IV": {
+  "rows": 81,
+  "sha256": "5d926a85be80791c16f0effb2c1fa503ab4c924141e324cb94e4a20428d87f91",
+  "retrieved": "2026-12-25T22:03:57+00:00"
+ },
+ "In_V": {
+  "rows": 42,
+  "sha256": "42928a0f6adb7373485bcf041500a274ef33fc1e6988fd6861353f8201bf360c",
+  "retrieved": "2026-12-25T22:03:58+00:00"
+ },
+ "Hg_IV": {
+  "rows": 61,
+  "sha256": "3c426be7c3b63f8e917b3b9bb9c8e8ba1ae3806b2842f8862ed30b01612a7e9b",
+  "retrieved": "2026-12-25T22:03:59+00:00"
+ },
+ "Zn_V": {
+  "rows": 158,
+  "sha256": "ec1f47ea84fbda7a063cf7f43bfddf42820589003de18588aa7a87ab7d92b91b",
+  "retrieved": "2026-12-25T22:03:59+00:00"
+ },
+ "Zn_VI": {
+  "rows": 193,
+  "sha256": "606dc0c3c8a5fbd16eb366becbfa9bb0d9e0f6709c2689a55816d1776a4b8afa",
+  "retrieved": "2026-12-25T22:04:00+00:00"
+ },
+ "Zn_VII": {
+  "rows": 134,
+  "sha256": "1c2572121c9649565f44f0a6af7c443d5ee1fd6d3b9603ef1df53b87f860d905",
+  "retrieved": "2026-12-25T22:04:01+00:00"
+ },
+ "Sn_VI": {
+  "rows": 37,
+  "sha256": "9cba233987a15f6d3908e6b36f2d6b9917745bfb9d4fe4844c1060392515278a",
+  "retrieved": "2026-12-25T22:04:02+00:00"
+ },
+ "Ge_VI": {
+  "rows": 105,
+  "sha256": "1ea405a53bcdc65857d9f2c85bcceb99f4042d74c4077c6b4f5e3934149dcc6f",
+  "retrieved": "2026-12-25T22:04:02+00:00"
+ },
+ "Ge_VII": {
+  "rows": 168,
+  "sha256": "181ec1034470cae455a7108be268cda32ab4e6515ba13a5820dc8f2eab0963b5",
+  "retrieved": "2026-12-25T22:04:03+00:00"
+ },
+ "Se_VIII": {
+  "rows": 37,
+  "sha256": "a67afe6479dcef2b919e94ba176357fc14845f73a2f3c8d4c5802c844388edb5",
+  "retrieved": "2026-12-25T22:04:03+00:00"
+ },
+ "As_VII": {
+  "rows": 50,
+  "sha256": "fc5f10d4fbd08cdc7171d2139da7b331df0e391982889f263181e02471585e97",
+  "retrieved": "2026-12-25T22:04:04+00:00"
+ }
+}
