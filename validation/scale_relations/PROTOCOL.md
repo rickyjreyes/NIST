@@ -72,7 +72,7 @@ when the pairs that carry the peak are in phase, kΔ_ab = 2πn_ab. This is the s
 
 **List of a molecule.** Levels v = 0 to 3, N = 0 to 10; lines with ΔN = ±1 and Δv = 0 to 3; same grid of k, same statistic as for the atoms. The lists are built from measured constants of the electronic ground state (Huber and Herzberg, NIST Chemistry WebBook); they are not lists of single observed lines, and the splitting by electron spin is left out, everywhere in the same way. ω, B and α are needed; if ωx or D is not given: x = 0 and D = 4B³/ω². Values in brackets are used as given and flagged. The first row of state X with the three numbers counts.
 
-**Theory.** B3LYP/def2-TZVP energy along the bond, lower of two multiplicities, radial equation for the main isotopes (`sr_potential.py`). No spectroscopic number enters. 40 elements with H, O, F, Cl, S, and with themselves; hydrides also with deuterium. CO, HCl and DCl were used to build the programs and are not evaluated. Molecules without a calculated minimum are left out.
+**Theory.** B3LYP/def2-TZVP energy along the bond, lower of two multiplicities, radial equation for the main isotopes (`sr_potential.py`). No spectroscopic number enters. 40 elements with H, O and F, and the 15 lightest of them with themselves; hydrides also with deuterium. (First planned with Cl, S and all 40 pairs of equal atoms as well. Shortened for computing time after 73 potentials, before any constant had been read.) CO, HCl and DCl were used to build the programs and are not evaluated. Molecules without a calculated minimum are left out.
 
 **Predictions** (`predictions.npz`, `predictions.csv`), frozen by hash:
 

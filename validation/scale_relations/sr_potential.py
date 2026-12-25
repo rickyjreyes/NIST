@@ -14,7 +14,8 @@ from scipy.interpolate import make_interp_spline
 SR = Path(__file__).resolve().parent
 CACHE = SR / "cache"
 ELEMENTS = "H Li Be B C N O F Na Mg Al Si P S Cl K Ca Cu Zn Ga Ge As Se Br Rb Sr Ag Cd In Sn Sb Te I Cs Ba Au Hg Tl Pb Bi".split()
-PARTNERS = "H O F Cl S".split()
+PARTNERS = "H O F".split()
+PAIRS = "H Li Be B C N O F Na Mg Al Si P S Cl".split()  # with themselves
 COARSE = np.array([.75, .85, .95, 1.05, 1.2, 1.4, 1.7])  # times the sum of covalent radii
 FINE = np.array([.65, .75, .83, .9, .96, 1.02, 1.1, 1.2, 1.35, 1.55, 1.85, 2.3])  # times the minimum
 VMAX, NMAX = 3, 10
@@ -24,7 +25,7 @@ D2 = 2.01410177812
 
 def molecules():
     out = [(a, b) for b in PARTNERS for a in ELEMENTS if not (a in PARTNERS and PARTNERS.index(a) < PARTNERS.index(b)) and a != b]
-    return out + [(a, a) for a in ELEMENTS]
+    return out + [(a, a) for a in PAIRS]
 
 
 def mass(a):
