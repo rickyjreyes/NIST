@@ -81,6 +81,8 @@ The needed factor grows as (charge + 1)<sup>1.03</sup>. This is the strength of 
 
 0.728 of the pairs are in the right order with the primary version, 0.500 by chance, 0.896 with the size of the same orbit, 0.874 with ⟨1/r⟩, 0.965 with Hartree-Fock (439 lists). None of the 32 versions beats the size. The weight of κ² shows why. The smaller the weight, the more the gap depends on the shape of the orbit, and the worse the order: 0.59 at 1/4, 0.66 at 1/2, 0.73 at 2/3, 0.90 at 1. The energy depends mostly on the size, in hydrogen on nothing else.
 
+A pair counts with the product of its two numbers of lines, and pairs closer than 5% in energy are left out. If every pair counts once, the numbers are 0.746 (geometry), 0.891 (size) and 0.961 (Hartree-Fock). `check.py`, a second program without the code of these tests, repeats the values above.
+
 ![By charge](figures/fig14_charge.png)
 
 The average hides a contrast. In neutral atoms the geometry is far better than the size of the orbit (86% against 73%, p = 0.0001). From charge 2 on it is far worse. The reason is plain: in a neutral atom an electron with small l dives into the core, sees much more charge there, and is bound more tightly than one with large l. Its orbit is bent sharply in the core, so its gap is larger too. In a highly charged ion the energy hardly depends on l, and the same term is an error.
@@ -260,6 +262,7 @@ Among all rules, versions and n = 1 to 5 there are 400 predictions per list. The
 | `unused.py`, `power.py`, `unused/` | the frozen test on unopened lists: lists, rule, raw data, predictions, power |
 | `levels.py`, `levels/` | the frozen test on energy levels of neutral atoms |
 | `after.py` | what is behind the two results, after the fact |
+| `check.py` | second calculation of the main numbers without the code of the tests |
 | `ct_figures.py`, `figures/` | charts as PNG and PDF |
 
 To repeat everything (about one hour on four processors):
@@ -267,6 +270,6 @@ To repeat everything (about one hour on four processors):
     python exact.py; python ions.py; python gaps.py 4; python observed.py 4; python arrays.py 4
     python absolute.py; python sequences.py; python energies.py; python compare.py 4
     python links.py; python ion_table.py; python assumptions.py; python corrections.py 4; python neutral.py 4
-    python after.py; python ct_figures.py
+    python after.py; python check.py; python ct_figures.py
 
 `python unused.py evaluate` and `python levels.py evaluate` repeat the frozen tests from the stored data.

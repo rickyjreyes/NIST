@@ -261,6 +261,29 @@ def test_reserved_data_stay_closed():
     assert held <= set(pd.read_csv(CT / "ions.csv").ion)
 
 
+def test_second_calculation_agrees():
+    """check.py shares no code with the tests of the study: orbits from Newton's equations, order of the arrays from the tables alone."""
+    import check
+    from geometry import Orbit, coulomb
+    o = Orbit(coulomb(10), 3, 1)
+    a, g = check.orbit(coulomb(10), o.E, o.L, points=20000)
+    assert a == pytest.approx(o.a, rel=2e-5) and g == pytest.approx(np.sqrt(o.ground()), rel=1e-4)
+    S, T = J("results/check.json"), check.tables()
+    assert all(q["gap_check"] == pytest.approx(q["gap"], rel=1e-4) for q in S["orbits"].values())
+    old, new, lev = J("results/energies.json")["together"]["versions"], J("results/after.json")["unopened"]["by_charge"]["all"]["order"], J("results/levels.json")["endpoints"]
+    want = {"earlier lists": lambda v: old[v]["order"], "unopened lists": lambda v: new[v]}
+    for name, (t, least) in T.items():
+        q = check.share(t, True, least)
+        kept = S["order"][name]["as in the study"]
+        assert q.pop("neutral") == pytest.approx(kept.pop("neutral")) and q == pytest.approx(kept)
+        if name in want:
+            assert {k: q[k] for k in check.VERSIONS} == pytest.approx({k: want[name](v) for k, v in check.VERSIONS.items()}, abs=2e-6)
+    n1 = next(v for k, v in lev.items() if k.startswith("N1 "))
+    assert (q["geometry"], q["size"]) == pytest.approx((n1["value"], n1["reference"]), abs=1e-4)
+    for w in S["order"].values():  # the order of the theories does not depend on the weights
+        assert all(x["geometry"] < x["HF"] for x in w.values())
+
+
 def test_reported_numbers():
     """The main numbers of the report and the manuscript are those of the result files."""
     en, it, un, lv, ab, ex = (J(f"results/{f}.json") for f in ("energies", "ion_table", "unused", "levels", "absolute", "exact"))

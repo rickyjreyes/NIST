@@ -248,6 +248,10 @@ Iron II beyond 50,000 cm⁻¹ and the ions of 108 older frozen predictions stay 
 
 The size of the orbit is the important control. Curvature is an inverse length. Whatever is made from an orbit will sort atoms by size, and small orbits are strongly bound. A test of curvature has to beat 1/a.
 
+**How the order is counted.** Used are arrays with at least three lines, at most the 25 largest of an ion; on the unopened lists one line is enough. A pair of arrays counts with the product of its two numbers of lines, so that the share refers to pairs of lines. Pairs closer than 5% in energy are left out. A prediction further than a factor of 12 from the median of its ion is set to that limit. The share is taken for every ion and then averaged over the ions. In the regressions an array counts with its number of lines and every ion once. For the new levels of section 7.2 every array counts once.
+
+**Second calculation.** `check.py` repeats the main numbers without the code of these tests. Orbits from Newton's equations and the eigenvalue on a grid of arc length agree within 0.003% for nine levels of H, Na I and Pt VIII. The order of the arrays is the same in all four digits. For k it searches the full range up to 80: 7.7% of the lists are within 10%, 9.7% with the predictions for other lists. If every pair counts once and nothing is left out, the geometry, the size and Hartree-Fock put 0.746, 0.891 and 0.961 of the pairs in the right order on the earlier lists, and 0.703, 0.932 and 0.933 on the unopened ones. The conclusions do not depend on the weights.
+
 ## 6. Results on the lists analysed before
 
 These lists had been analysed in the earlier studies. This section is development, not confirmation.
