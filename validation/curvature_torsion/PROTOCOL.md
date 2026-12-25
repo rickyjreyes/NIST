@@ -84,3 +84,48 @@ Data: survey (255 spectra) and the 335 later lists, wherever the names of the co
 ## A8. What stays closed
 
 Fe II beyond 50,000 per cm. The 108 frozen predictions in `../scaling_law/predictions/open.csv` and the lists of their ions. All verdicts of the earlier studies. The lists with fewer than 60 lines, until Part B is committed.
+
+# Part B: the test on lists that nobody has opened
+
+Added after the analysis of the existing data and committed before any of these lists was requested from NIST.
+
+## B1. Data
+
+All NIST lists with 1 to 59 lines, except separate isotopes, ions without a known ground state, the ions of the 108 frozen predictions in `../scaling_law/predictions/open.csv`, and elements or lists of which this repository already holds lines (Ti, Cr, Mn, Fe, Co, Ni; Nb II, Nd I, Pd I, Pd II, Sm I, Ta II). That leaves 421 lists with 9,112 lines: `unused/lists.csv`.
+
+## B2. What is fixed
+
+`unused/rule.json` holds the constants and the SHA-256 of all code. They come from the 439 lists analysed before. Constants enter only in the regressions (E3, E4), where conventional theory has them too. The geometric energies have none.
+
+* Primary version: **orbit, ground, rest, active, weight 2/3**, as in Part A.
+* Best earlier versions: "ring ground electron" ordered the arrays best among the 24 versions, "orbit wave rest all" matched the curves best. They get their second chance here (A7).
+
+Order of steps: commit the rule; download; read **only the names** of the configurations and the number of lines per array; commit the predictions; read the positions; evaluate once.
+
+## B3. Endpoints
+
+Arrays with at least one line, lists with at least two arrays. Curves and k: lists with at least 20 lines that span 0.3 in ln x. Null for arrays: energies exchanged between the arrays of an ion, the same exchange for the same arrays throughout an isoelectronic sequence. Differences between two predictions: signs flipped for whole sequences. p < 0.05, Holm correction over all endpoints except E7. E7 is the only positive lead that the earlier lists left, chosen on the survey, so it is one single test.
+
+| | Claim | On the earlier lists |
+|---|---|---|
+| E1 | geometry orders the arrays better than chance | yes: 0.73 against 0.50 |
+| E2 | ... better than the size of the same orbit | no: 0.73 against 0.90 |
+| E3 | geometry improves Hartree-Fock | no: R2 changes by 0.00001 |
+| E4 | geometry improves Hartree-Fock together with the size | open: 0.0005, p = 0.06 after correction |
+| E5 | best earlier version orders the arrays better than the size | no: 0.84 against 0.90 |
+| E6 | curve of the geometry matches better than with exchanged energies | no |
+| E7 | curve of the best earlier version ("orbit wave rest all") matches better than with exchanged energies | open: 0.176 against 0.156 on the survey (best of 24, p = 0.02 after correction), 0.161 against 0.142 on the later lists (p = 0.004). Hartree-Fock: 0.31 against 0.23, 0.51 against 0.35 |
+| E8 | k of the geometry (rule R4) within 10% more often than with exchanged energies | no |
+| E9 | k from the two lowest modes of the outermost orbit (R1) within 10% more often than for exchanged ions | no |
+| E10 | k from two orbitals of the ion (R2) within 10% more often than for exchanged ions | no |
+
+Controls that should succeed, to show that the test can: Hartree-Fock orders better than the size; its curve beats exchanged energies; so does the curve from the measured means. If one of these three fails, the lists are too short for the endpoint beside it, and that endpoint says nothing.
+
+Reported without a verdict: the version of E7 without its curvature term ("momentum of the orbit all"); all other versions; the arrays with an observed wavelength only.
+
+## B4. Reading of the result
+
+* The formulation explains spectral structure beyond atomic physics only if E3 or E4 passes.
+* Curvature, rather than size, is supported only if E2 or E5 passes.
+* E1 alone means: the geometric gap follows the binding energy roughly, because every length of an orbit does.
+* k is predicted only if one of E8 to E10 passes. E6 or E7 alone means: a weak trace of the energies in the shape of the curve, to be compared with the trace that Hartree-Fock leaves.
