@@ -1,4 +1,6 @@
-# Collective spectral interference in atomic spectra and black hole masses: a common calculation without a common law
+# Collective spectral interference in atomic spectra and black hole masses: tests of candidate common laws
+
+*Interpretation corrected 25 December 2026. See [RESEARCH_SCOPE.md](../../RESEARCH_SCOPE.md). The rendered PDF is a historical pre-clarification snapshot. No numerical result or frozen endpoint has been changed.*
 
 *Draft. Authors, affiliations and acknowledgements to be added. Not submitted or deposited anywhere.*
 
@@ -8,7 +10,7 @@ Log-periodic recurrences have been reported in atomic line lists, in the chirp m
 
 For atoms the inputs come from Hartree–Fock theory. Predictions for ions that had never been examined were frozen before their energies were read. For 14 ions the frequency was right within 3% in 64% (chance 3%), and whole curves correlated by 0.79 (chance 0.14). Earlier, 74 more diverse ions gave 23%. For 344 black hole mergers, ordinary population models with two or three mass peaks, fitted to 173 events, describe 171 later events better than a log-periodic wave frozen on the same data. A ladder of repeated mergers gives k = 9.76 only if generations do not mix, because mergers between neighbouring rungs always fall half a turn off, and the measured spins disfavour it.
 
-The one collective curve that the curvature–torsion operator predicts without a free number fails on atoms and on black holes. The recurrence of Fe II at k = 31.33 does not continue in 2,738 lines that had been kept closed. Harmonics are not shared between domains, and none of 15 preselected constants connects them. We find a common calculation, no common law, and no evidence that favours the wave-confinement theory over conventional physics.
+The one collective curve that the curvature–torsion operator predicts without a free number fails on atoms and on black holes. The recurrence of Fe II at k = 31.33 does not continue in 2,738 lines that had been kept closed. Harmonics are not shared between domains, and none of 15 preselected constants connects them. We establish a common calculation, but no shared physical law or evidence favouring wave-confinement theory over conventional physics in these tested models. The results do not exclude every possible independently derived variable-scale relationship.
 
 ## 1. The question
 
@@ -173,7 +175,7 @@ With u = k ln(x/x₀) all main waves coincide by construction. The harmonics do 
 
 *Figure 12. Atomic frequencies in units of 9.7, and Fe II in different ranges.*
 
-Our decision among the four statements of section 1 is the first: **only standard Fourier behaviour is shared.** Both kinds of data have structure made of groups, which one could call a statistical class, but almost any structured list belongs to it, and it predicts nothing.
+Among the four statements of section 1, standard Fourier behaviour is the only shared structure established by these tests. The tested numerical transfers and common templates are not supported. This is not a logical rejection of a different, independently derived map between variable scales.
 
 This agrees with an audit of the four published correspondences by their author [3]: leaving one domain out, the others miss it by 16% to 136%.
 
@@ -183,9 +185,9 @@ This agrees with an audit of the four published correspondences by their author 
 
 *Figure 13. The frozen test for GWTC-7.*
 
-Densities of eleven models are frozen for GWTC-7. With 200 new events the sign of one number separates the wave from ordinary peaks in 99% of simulated catalogues. If the wave wins, the conventional explanation of section 6 is wrong.
+Densities of eleven models are frozen for GWTC-7. With 200 new events the sign of one number separates the wave from ordinary peaks in 99% of simulated catalogues. If the wave wins, it would favour the frozen wave over the specified competing models under this scoring protocol, not reject all conventional explanations.
 
-A collective cross-domain law would need one input, fixed beforehand, that predicts numbers in two domains better than the ordinary model of each. It would be falsified if the constants it names change with the region, as happened for Fe II, or if its parameter-free curves match no better than stretched copies, as happened for the loop.
+A collective cross-domain law would need one input, fixed beforehand, that predicts numbers in two domains better than the ordinary model of each. The prior constant-frequency Fe II continuation and the selected parameter-free loop template fail their respective tests. Such outcomes constrain those models. A general variable-scale relationship requires its own independently specified map and falsifiable predictions; it does not require a universal k or fixed multiples of 9.7.
 
 ## 9. Limits
 
@@ -197,7 +199,7 @@ A collective cross-domain law would need one input, fixed beforehand, that predi
 
 ## 10. Conclusion
 
-Collective interference is the right description of recurrences in atomic line lists, and it is predictive there because atomic theory supplies the groups. The same description fits black hole masses, where conventional peaks supply the groups. Nothing beyond the Fourier sum is common to both. The scale–winding relation holds for every pair of groups and selects none. The one curve that the curvature–torsion operator predicts by itself is not found. We find no evidence for a common physical mechanism, and none that uniquely supports WCT.
+Collective interference is the right description of recurrences in atomic line lists, and it is predictive there because atomic theory supplies the groups. The same description fits black hole masses, where conventional peaks supply the groups. No shared invariant beyond the Fourier sum has been established by the tested transfers. The scale–winding relation holds for every pair of groups and selects none. The one curve that the curvature–torsion operator predicts by itself is not found. We find no evidence for a common physical mechanism, and none that uniquely supports WCT.
 
 ## Data and code
 

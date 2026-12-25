@@ -16,8 +16,7 @@ and the same number indicates which spectra are coherent (p = 0.0015). Oscillati
 A scale-invariant system can show structure that repeats in the logarithm of a variable. Line lists of complex atoms are a natural place to look, because they hold thousands of positions known to a few parts per million. In Fe II such a pattern is stable under changes of bin width, and in 20 million simulated
 spectra of independent lines none is as strong [1]. This excludes independent lines. It does not say what replaces them. Lines are not independent: they come in multiplets and transition arrays, and any clumped set of points has peaks in its spectrum.
 
-Three explanations make different predictions. (i) A universal mechanism gives one frequency in all atoms. (ii) Each atom has its own frequency, a real property that must then hold outside the range where it was measured. (iii) The pattern is an accident of where a finite number of line groups fall, and then
-its strength, but not its frequency, can be computed from the groups. We test all three on every NIST spectrum large enough.
+Three candidate restrictions or explanations make different predictions. (i) A particular fixed-frequency model gives one frequency in all atoms; this is not required by a universal governing mechanism. (ii) A specific persistent-frequency model assigns each atom its own frequency that continues outside the range where it was measured. (iii) The pattern reflects the placement of a finite number of line groups, with strength calculable from the groups. We test these candidates on every eligible NIST spectrum. See [RESEARCH_SCOPE.md](../../RESEARCH_SCOPE.md) for the distinction between these historical tests and the broader variable-scale question; their frozen outcomes are unchanged.
 
 ## 2. Data
 

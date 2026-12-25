@@ -20,7 +20,13 @@ This is a Fourier transform. It holds for any list of positive numbers and is no
 P(k)=B(k)^2\sum_{a,b}w_aw_b|\varphi_a||\varphi_b|\cos\!\big(k(\mu_a-\mu_b)+\theta_a-\theta_b\big),\qquad \varphi_a=|\varphi_a|e^{i\theta_a}.
 ```
 
-A pair is brightest when k(μ_a − μ_b) + θ_a − θ_b = 2πn. For narrow symmetric groups this is the scale–winding relation k_n = 2πn/|ln q_ab|, with q_ab the ratio of the two centres, or k_n = 2πn/(β|ln(λ₂/λ₁)|) if x = Cλ^β. So **scale–winding describes every pair term exactly and the whole list only as the sum of all pairs.** A single k makes all pairs bright only if the separations are commensurate: k|μ_a − μ_b| = 2πn_ab with n_ab + n_bc = n_ac for every triple. Real lists do not fulfil that; the peak is a compromise.
+The cosine factor of a pair is maximal when k(μ_a − μ_b) + θ_a − θ_b = 2πn. For narrow symmetric groups with negligible relative shape phase this gives the scale–winding candidate k_n = 2πn/|ln q_ab|, where q_ab = exp(μ_a − μ_b), or k_n = 2πn/|β ln(λ₂/λ₁)| if x = Cλ^β. It is a phase condition, not necessarily the maximum of the weighted pair or the collective likelihood. The full pair term includes the k-dependent shape phases and amplitudes. A single k makes all pairs bright only if the separations are commensurate: k|μ_a − μ_b| = 2πn_ab with n_ab + n_bc = n_ac for every triple. Real lists do not fulfil that; the peak is a compromise.
+
+## Scope of scaling and frequency transformations
+
+See [RESEARCH_SCOPE.md](../../RESEARCH_SCOPE.md). The pairwise phase relation does not impose a universal k. For an independently justified log-coordinate map ell' = a + b ell, the pushforward of the same normalized weighted measure has S'(k) = exp(ika) S(bk) and P'(k) = P(bk), so corresponding frequencies obey k' = k/|b|. The residual form needs the baseline, window and weights transformed consistently. Uniform multiplicative scaling is b = 1, which leaves k invariant; changing dimensionless geometry or the observable map may change k.
+
+These are mathematical identities, not evidence for a physical map between NIST and GWTC. A fixed-frequency model or fixed-multiple model must be tested and interpreted only within its own assumptions.
 
 ## 3. What moves the peak
 

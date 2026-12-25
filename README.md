@@ -2,8 +2,15 @@
 
 This repository contains a reproducible log-cosine spectral-density scan over
 **public NIST Atomic Spectra Database** line lists for transition metals
-(Fe, Ni, Co, Cr, Mn, Ti). The primary result is a stable Fe II log-cosine
-spectral-density mode in logarithmic wavenumber coordinates.
+(Fe, Ni, Co, Cr, Mn, Ti). The initial reference observation is a bin-stable Fe II log-cosine mode in the specified original line window.
+Its later regional continuation and realistic-null limitations are reported below. Fe II is not privileged as a universal reference.
+
+## Scope of the cross-domain research
+
+Read [RESEARCH_SCOPE.md](RESEARCH_SCOPE.md) before interpreting the investigations below. The central question is whether
+**a common predictive relationship governs different characteristic scales**, not whether all spectra have the same k.
+The fixed-frequency and single-ratio tests below are specific model restrictions, not general WCT requirements.
+Their negative results stand. No common physical mechanism or WCT-specific predictive improvement has been established.
 
 ## What the scanner does
 
@@ -94,7 +101,7 @@ frozen before those lists were downloaded.
 
 - **No spectrum is validated.** Pt VIII exceeds 5 sigma against clumped lines (0 of 20,000,000 trials), but Pt VI to
   Pt VIII come from the spacing of three ordinary groups of lines, and their waves fail to predict lines held back. Zr I (k = 45.2, p = 0.041 after correction) is open.
-- **Failed:** one frequency for all atoms (k* = 30.99, the WCT candidate), and each atom keeping its own frequency
+- **Failed:** the fixed-frequency candidate k* = 30.99 for all atoms, and each atom keeping its own frequency
   beyond 50,000 per cm. Both tests had the power to find such waves.
 - **Passed:** isoelectronic ions have weakly similar frequency curves, and the strength and coherence of a wave follow
   from ordinary addition of transition arrays. Neither needs new physics.
@@ -107,9 +114,9 @@ Paper-style account: [`MANUSCRIPT.md`](validation/full_survey/MANUSCRIPT.md).
 
 [`validation/scaling_law/REPORT.md`](validation/scaling_law/REPORT.md) asks whether k follows a law of atomic structure.
 
-- **It does, and the law is conventional.** The lines of an ion form groups, one for each pair of electron
-  configurations. The energy ratios of these groups set k. For two groups, exp(2 pi / k) is a root of the ratio of
-  their energies. This explains the falling series of Pt IV to Pt VIII.
+- **Conventional atomic structure predicts part of the observed pattern.** The lines of an ion form groups, one for each pair of electron
+  configurations. Their shapes and energy ratios contribute to k. For narrow symmetric groups a pairwise phase closure gives a candidate k;
+  the collective maximum is not necessarily fixed by one pair. This model explains the falling series of Pt IV to Pt VIII.
 - **Tested in advance on 335 more NIST lists.** The predictions knew which groups a list contains and how many lines each
   has, but no wavelength. Predicted and listed curves correlate at 0.58, against 0.08 for exchanged predictions (164
   lists never used here before). From charge and number of lines alone it is only 0.20 against 0.06. Many of these lists contain calculated wavelengths; with
@@ -130,9 +137,9 @@ Paper-style account with the derivation: [`MANUSCRIPT.md`](validation/scaling_la
 H = -d^2/ds^2 + (2/3)(kappa^2 + tau^2) with E = hbar c sqrt(lambda) and k = 4 pi n / |ln(lambda2/lambda1)|. Curvature and
 torsion were calculated for the electron orbits of 4,278 atoms and ions. Nothing was fitted and no integer was chosen.
 
-- **It does not explain k.** The predicted k is within 10% for 9% of the lists; predictions for other ions do that in 10%.
+- **The tested electron-orbit mapping does not explain k.** The predicted k is within 10% for 9% of the lists; predictions for other ions do that in 10%.
   Hartree-Fock theory reaches 31%. Whole curves, phase and harmonics fail as well.
-- **It does not give the energies.** The gap is 296 times too large for neutral atoms, and 2s and 2p of hydrogen come out
+- **The tested electron-orbit mapping does not give the energies.** The gap is 296 times too large for neutral atoms, and 2s and 2p of hydrogen come out
   425 eV apart.
 - **It does sort the lines.** 72% of the pairs of transition arrays are in the right order (guessing: 50%). The plain size of
   the same orbit gives 91%, Hartree-Fock 96%.
@@ -149,8 +156,9 @@ Paper-style account with the derivation: [`MANUSCRIPT.md`](validation/curvature_
 k = 2 pi n / |beta ln(lambda2/lambda1)|. All 1,072 available NIST line lists are in it once; 807 of them, from 98 elements,
 can be scanned.
 
-- **The relation has a counterpart in atoms.** Two groups of lines with mean energies E1 and E2 interfere at
-  k = 2 pi n / ln(E2/E1). n counts turns of phase, and beta cannot be measured alone.
+- **The relation has a counterpart in atoms.** For two narrow symmetric groups of lines with mean energies E1 and E2, the pairwise phase-closure candidate is
+  k = 2 pi n / |ln(E2/E1)|; the actual maximum also depends on group shapes, weights and other groups.
+  n counts turns of phase, and beta cannot be measured alone.
 - **One ratio with one integer does not predict k.** Blind test on 74 ions whose frequency nobody had calculated: 4.1% within
   3%, chance 3.1%. Measured energies do not help.
 - **All ratios of an ion together do, in part:** 23.0%, chance 4.6%. The bar set in advance for "across the periodic table"
@@ -160,12 +168,12 @@ can be scanned.
   when all allowed lines are used.
 
 Paper-style account with the derivation: [`MANUSCRIPT.md`](validation/physical_closure/MANUSCRIPT.md)
-([PDF](validation/physical_closure/MANUSCRIPT.pdf)).
+([historical PDF; pre-clarification wording](validation/physical_closure/MANUSCRIPT.pdf)).
 
 ## Is there a common law behind atoms, black holes and particle spectra?
 
 [`validation/collective_closure/REPORT.md`](validation/collective_closure/REPORT.md) treats every recurrence as a
-collective sum over groups and asks whether NIST spectra, GWTC chirp masses, CMS and LHCb share more than that. They do not.
+collective sum over groups and tests selected candidate physical mappings and cross-domain invariants. None of those tests established a shared physical mechanism beyond standard Fourier structure. This is not a proof that no common governing relationship can exist.
 
 | Frozen before the data were opened | Value | Chance | |
 |---|---|---|---|
@@ -173,14 +181,14 @@ collective sum over groups and asks whether NIST spectra, GWTC chirp masses, CMS
 | Their k within 3% | 9 of 14 | 3% | passed |
 | Fe II keeps k = 31.33 beyond 50,000 cm⁻¹ | -211 | needed > 0 | failed |
 | Spectrum of one curvature-torsion loop | p = 0.33 | | failed |
-| Atomic k are multiples of the GWTC value 9.7 | p = 0.37 | | failed |
+| Auxiliary candidate: atomic k are multiples of the GWTC value 9.7 | p = 0.37 | | failed |
 
 Ordinary mass peaks describe later black hole mergers better than the frozen wave k = 9.7 (score 29 and 34 against 15.5).
 With its newly opened lines Fe II has k = 9.69. That is a coincidence found afterwards, not evidence (section 1 of the report).
 Densities for GWTC-7 are frozen in `validation/collective_closure/predictions`.
 
 Paper-style account: [`MANUSCRIPT.md`](validation/collective_closure/MANUSCRIPT.md)
-([PDF](validation/collective_closure/MANUSCRIPT.pdf)). Everything that failed, in all studies:
+([historical PDF; pre-clarification wording](validation/collective_closure/MANUSCRIPT.pdf)). The tested models and endpoints that did not pass:
 [`NEGATIVE_RESULTS.md`](validation/collective_closure/NEGATIVE_RESULTS.md).
 
 ## Repository layout
