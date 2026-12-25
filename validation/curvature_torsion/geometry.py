@@ -1,12 +1,13 @@
 """Curvature and torsion of atomic orbitals, and the eigenvalues of H = -d2/ds2 + a (kappa^2 + tau^2) on the curves they define. Atomic units.
 
-Three curves follow from an atom without a choice of numbers (derivation: MANUSCRIPT.md, sections 3 and 4):
+Four curves follow from an atom without a choice of numbers (derivation: MANUSCRIPT.md, sections 3 and 4):
 
 orbit   the classical orbit that belongs to a level (n, l): angular momentum l + 1/2, radial action n - l - 1/2, in the potential of the
         Hartree-Fock atom. The same curve for all m, defined for every l, curvature positive everywhere, torsion zero for a central force.
 loop    the streamlines of the probability current of the electron, spin included: circles around the axis, curvature 1/(r sin theta),
         torsion zero. The orbital state with m = l and spin up, averaged with the current itself.
 ring    one circle with the mean radius <r> of the orbital: the crudest version.
+density one circle with the mean curvature <1/r> of the orbital, averaged with the density.
 
 shell(a, i) gives the numbers of one shell; gap(row, version) turns them into sqrt(lambda), an inverse length.
 """
@@ -215,11 +216,30 @@ FIELDS = ("n", "l", "w", "eps", "energy", "a", "half", "turns", "angle", "p2", "
 
 
 def loop(a, i):
-    """<1/rho^2> over the current of the state m = l, spin up. The current is sin^(2l+1) (l R^2/r - R R'), R = P/r (MANUSCRIPT.md, eq. 9)."""
-    r, w, l = a.b.r, a.b.w, a.sh[i][1]
-    dP = a.c[i] @ derivative(a.b, l)
-    j = np.abs(((l + 1) * a.P[i] / r - dP) * a.P[i] / r ** 2)
-    return float((2 * l + 2) / (2 * l + 1) * (j @ w) / ((j * r * r) @ w))
+    """<1/rho^2> over the current of the state m = l, spin up (MANUSCRIPT.md, eq. 9). The Dirac current is sin^(2l+1) R_L (l R_p/r - R_p'),
+    R_L being the large component and sigma.p R_p / 2c the small one. Without relativity both equal the orbital R = P/r."""
+    b, l = a.b, a.sh[i][1]
+    f, d = b.f[l], derivative(b, l)
+    big = same = a.c[i]
+    if b.rel:  # the stored orbitals are normalized without the small component; undo that, otherwise s electrons get a false cusp near the nucleus
+        R, s = large(b, l)
+        big, same = R @ a.c[i], s @ a.c[i]
+    r = b.r
+    j = np.abs((big @ f) * ((l + 1) * (same @ f) / r - same @ d) / r ** 2)
+    return float((2 * l + 2) / (2 * l + 1) * (j @ b.w) / ((j * r * r) @ b.w))
+
+
+def large(b, l):
+    """Matrices that turn a stored orbital into the large component R_L and into R_p (exact two-component theory without spin-orbit terms)."""
+    if not hasattr(b, "_large"):
+        b._large = {}
+    if l not in b._large:
+        f, s = b.f[l], b.sr[l]
+        g = derivative(b, l) - f / b.r
+        T = .5 * ((g * b.w) @ g.T + l * (l + 1) * ((f * (b.w / b.r ** 2)) @ f.T))
+        e, u = np.linalg.eigh(np.eye(len(T)) - s.T @ T @ s / (2 * C * C))
+        b._large[l] = (u * np.sqrt(np.maximum(e, 0))) @ u.T, s
+    return b._large[l]
 
 
 def derivative(b, l):
@@ -252,11 +272,11 @@ def gap2(s, curve="orbit", mode="ground", weight=TRIAD):
         if mode == "wave":
             return f("p2") + weight * f("k2")
         return f(f"lam{int(np.argmin(np.abs(np.array(WEIGHTS) - weight)))}")
-    k2 = f("loop") if curve == "loop" else f("r") ** -2.0
+    k2 = f("loop") if curve == "loop" else f("rinv") ** 2 if curve == "density" else f("r") ** -2.0
     return (weight + (f("l") ** 2 if mode == "wave" else 0)) * k2
 
 
 # energy of one electron from the eigenvalue, in hartree: rest energy hbar c sqrt(lambda), or kinetic energy of an electron
 MAPS = {"rest": lambda lam: C * np.sqrt(lam), "electron": lambda lam: lam / 2}
-VERSIONS = [(c, m, e) for c in ("orbit", "loop", "ring") for m in ("ground", "wave") for e in MAPS]
+VERSIONS = [(c, m, e) for c in ("orbit", "loop", "ring", "density") for m in ("ground", "wave") for e in MAPS]
 PRIMARY = ("orbit", "ground", "rest")

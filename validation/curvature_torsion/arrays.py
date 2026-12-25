@@ -25,6 +25,8 @@ F = {k: i for i, k in enumerate(FIELDS)}
 VALUE = {" ".join(v): (lambda r, v=v: MAPS[v[2]](gap2(r, v[0], v[1]))) for v in VERSIONS}
 SENS = {f"weight {w:.3g}": (lambda r, w=w: C * np.sqrt(gap2(r, weight=w))) for w in WEIGHTS if abs(w - 2 / 3) > 1e-9}
 SENS |= {"mean curvature": lambda r: C * r[:, F["k1"]]}
+AXIS = np.array([np.pi / 2, 3 * np.pi / 8, 45 * np.pi / 128, 175 * np.pi / 512, 11025 * np.pi / 32768])  # <1/sin theta> of the density with m = l = 0 to 4
+SENS |= {"density around the axis": lambda r: C * AXIS[np.minimum(r[:, 1], 4).astype(int)] * r[:, F["rinv"]]}  # circles around the axis instead of the center
 CONTROL = {"HF eigenvalue": lambda r: -r[:, F["eps"]], "energy of the orbit": lambda r: -r[:, F["energy"]], "size of the orbit": lambda r: C / r[:, F["a"]]}
 MOMENTUM = "momentum of the orbit"  # sqrt<p^2>: the "wave" versions without their curvature term. Added after the first comparison, not in PROTOCOL.md
 CONTROL[MOMENTUM] = lambda r: C * np.sqrt(r[:, F["p2"]])
@@ -86,7 +88,8 @@ def rows_of(name, group, Z, N, table, arrays, moments, M=None):
                 q[k] = photon(G[lo], G[up], f)
             for k in GEOMETRY:
                 q[k + " all"] = photon(G[lo], G[up], VALUE[k], True)
-            q[MOMENTUM + " all"] = photon(G[lo], G[up], CONTROL[MOMENTUM], True)
+            for k in (MOMENTUM, "size of the orbit"):
+                q[k + " all"] = photon(G[lo], G[up], CONTROL[k], True)
         rows.append(q)
     return rows
 

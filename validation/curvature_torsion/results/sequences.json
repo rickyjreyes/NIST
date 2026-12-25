@@ -1,0 +1,37 @@
+{
+ "pairs": 12472,
+ "sequences": 41,
+ "inner_and_outer": {
+  "pairs": 4333,
+  "sequences": 40,
+  "median_slope": {
+   "measured": 0.6527850169524295,
+   "Hartree-Fock": 0.6938452052587827,
+   "geometry": 0.3126630668454543,
+   "size": 0.581821923781284,
+   "density": 0.5655736716938176
+  }
+ },
+ "all_pairs": {
+  "median_slope": {
+   "measured": 0.47759468223460255,
+   "Hartree-Fock": 0.48422022478032456,
+   "geometry": 0.1810212836948995,
+   "size": 0.3941861930895668,
+   "density": 0.39439597497233214
+  }
+ },
+ "correlation_with_measured": {
+  "Hartree-Fock": 0.9267604069110579,
+  "geometry": 0.5562171070624317,
+  "size": 0.9042811721694589,
+  "density": 0.7194481840198834
+ },
+ "median_error": {
+  "Hartree-Fock": 0.012265720711822761,
+  "geometry": 0.04846129263746315,
+  "size": 0.022741089695281512,
+  "density": 0.049486746837723444
+ },
+ "error_if_no_change": 0.11413581521801322
+}

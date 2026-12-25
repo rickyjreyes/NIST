@@ -52,11 +52,11 @@ def ellipse(e2, weight=2 / 3, nodes=4000, periods=1, second=False):
 
 
 def shape():
-    e2 = [0, .19, .36, .51, .64, .75, .84, .91, .96, .99, .999, .9999]
-    g = [sqrt(ellipse(v, nodes=20000)) for v in e2]
+    e2 = [*np.linspace(0, .98, 50) ** 2, .98, .99, .999, .9999]
+    g = [sqrt(ellipse(v, nodes=12000)) for v in e2]
     # other weights of kappa^2 (polarization of the field against the frame); pi^2/4 is the only one that is nearly blind to the shape, and no
     # polarization reaches it: tangent and normal give 1, binormal 0
-    w = {str(round(q, 3)): [sqrt(ellipse(v, q, 8000)) for v in e2] for q in (1 / 4, 1 / 3, 1 / 2, 1, pi ** 2 / 4)}
+    w = {str(round(q, 3)): [sqrt(ellipse(v, q, 6000)) for v in e2] for q in (1 / 4, 1 / 3, 1 / 2, 1, pi ** 2 / 4)}
     return dict(eccentricity=[sqrt(v) for v in e2], gap_times_a=g, circle=sqrt(2 / 3), needle=pi / 2, largest_ratio=pi / 2 / sqrt(2 / 3), other_weights=w)
 
 
@@ -78,7 +78,7 @@ def row(n, l, Z=1.0):
     w = np.gradient(r)
     j = np.abs(l * R * R / r - R * dR)
     loop = (2 * l + 2) / (2 * l + 1) * (j * w).sum() / (j * r * r * w).sum()
-    v = dict.fromkeys(FIELDS, np.nan) | dict(n=n, l=l, w=1, eps=-Z * Z / 2 / n ** 2, energy=o.E, a=o.a, half=o.half, p2=o.mean(o.p ** 2), k1=o.mean(o.kappa), k2=o.mean(o.kappa ** 2), loop=loop, r=(3 * n * n - l * (l + 1)) / 2 / Z, second=o.second())
+    v = dict.fromkeys(FIELDS, np.nan) | dict(n=n, l=l, w=1, eps=-Z * Z / 2 / n ** 2, energy=o.E, a=o.a, half=o.half, p2=o.mean(o.p ** 2), k1=o.mean(o.kappa), k2=o.mean(o.kappa ** 2), loop=loop, r=(3 * n * n - l * (l + 1)) / 2 / Z, rinv=Z / n ** 2, second=o.second())
     v |= {f"lam{i}": o.ground(q) for i, q in enumerate(WEIGHTS)}
     return np.array([v[f] for f in FIELDS], float)
 
@@ -219,33 +219,30 @@ def lines_of(psi, x, w, h=1e-3):
     return k2, t2, w / w.sum()
 
 
-def shells(draws=300):
-    """States of one l-shell (same energy, same radial function): (2/3) <kappa^2> r^2 of the current lines, averaged with the current.
-    The lines lie on spheres. <tau^2> is not averaged: it diverges logarithmically at the saddle points that the current of almost every
-    superposition has (MANUSCRIPT.md, section 3.2)."""
+def shells(draws=300, n=100):
+    """States of one l-shell, all with the same energy and radial function: (2/3) <kappa^2> r^2 and (2/3) <kappa^2 + tau^2> r^2 of the current lines,
+    averaged with the current. The lines lie on spheres. Pure states of a shell are plane circles: 8/9 for d, m=2, and 8/3 for d, m=1."""
     g = np.random.default_rng(20261225)
-    z, wz = np.polynomial.legendre.leggauss(48)
-    f = (np.arange(96) + .5) * 2 * pi / 96
+    z, wz = np.polynomial.legendre.leggauss(n)
+    f = (np.arange(2 * n) + .5) * pi / n
     s = np.sqrt(1 - z * z)
-    x = np.stack([np.outer(s, np.cos(f)), np.outer(s, np.sin(f)), np.outer(z, np.ones(96))], -1).reshape(-1, 3)
-    w = np.repeat(wz, 96)
+    x = np.stack([np.outer(s, np.cos(f)), np.outer(s, np.sin(f)), np.outer(z, np.ones(2 * n))], -1).reshape(-1, 3)
+    w = np.repeat(wz, 2 * n)
     def p(c):
         return lambda y: (y @ c, np.broadcast_to(c, y.shape))
     def d(M):
         return lambda y: (np.einsum("...i,ij,...j", y, M, y), 2 * y @ M)
     def random_d():
-        c = g.normal(size=5) + 1j * g.normal(size=5)
-        a, b, e, q, u = c
+        a, b, e, q, u = g.normal(size=5) + 1j * g.normal(size=5)
         return np.array([[q - u / sqrt(3), a, b], [a, -q - u / sqrt(3), e], [b, e, 2 * u / sqrt(3)]])
     def value(psi):
-        """(2/3) <kappa^2>, and the median of tau^2/kappa^2, both over the current."""
         k2, t2, v = lines_of(psi, x, w)
-        q, i = t2 / k2, np.argsort(t2 / k2)
-        return float(2 / 3 * (v * k2).sum()), float(q[i][np.searchsorted(v[i].cumsum(), .5)])
-    out = dict(p=dict(m1=value(p(np.array([1, 1j, 0])))[0], random=[value(p(g.normal(size=3) + 1j * g.normal(size=3)))[0] for _ in range(20)]))
-    out["d"] = dict(m2=value(d(np.array([[1, 1j, 0], [1j, -1, 0], [0, 0, 0]])))[0], m1=value(d(np.array([[0, 0, 1], [0, 0, 1j], [1, 1j, 0]])))[0])
+        return float(2 / 3 * (v * k2).sum()), float(2 / 3 * (v * t2).sum())
+    out = dict(p=dict(m1=value(p(np.array([1, 1j, 0])))[0], exact=4 / 3, random=[value(p(g.normal(size=3) + 1j * g.normal(size=3)))[0] for _ in range(20)]))
+    out["d"] = dict(m2=value(d(np.array([[1, 1j, 0], [1j, -1, 0], [0, 0, 0]])))[0], m2_exact=8 / 9, m1=value(d(np.array([[0, 0, 1], [0, 0, 1j], [1, 1j, 0]])))[0], m1_exact=8 / 3)
     q = np.array([value(d(random_d())) for _ in range(draws)])
-    out["d"] |= dict(random_percentiles={str(v): float(np.percentile(q[:, 0], v)) for v in (0, 5, 50, 95, 100)}, median_tau2_over_kappa2=float(np.median(q[:, 1])))
+    pc = lambda v: {str(t): float(np.percentile(v, t)) for t in (0, 5, 50, 95, 100)}
+    out["d"] |= dict(random_kappa=pc(q[:, 0]), random_kappa_and_tau=pc(q.sum(1)), random_tau2_over_kappa2=pc(q[:, 1] / q[:, 0]))
     return out
 
 

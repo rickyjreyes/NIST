@@ -4,7 +4,7 @@ k        rules R1, R2, R3, R4 and their multiples against the observed curves
 match    correlation of the observed curve with the predicted one, for every version; gain in nats for the best k
 within   the same correlation when the energies are exchanged between the arrays of the same ion: what line counts and widths give alone
 whole    the density itself, so that phase counts: highest correlation over one shift per ion; amplitude; harmonics
-beyond   geometry added to Hartree-Fock in the prediction of the best k
+beyond   geometry added to Hartree-Fock in the prediction of the best k; beyond_lines: the same on top of all calculated lines instead of the arrays
 """
 import os
 
@@ -327,7 +327,7 @@ def test_whole(L, versions, size=4096, draws=100):
             d = np.exp(1j * (f - s))
             q["phase"] = dict(mean_cosine=float(d.real.mean()), p=float((np.sum([np.cos(g.permutation(f) - s).mean() >= d.real.mean() for _ in range(4000)]) + 1) / 4001), resultant=float(np.abs(d.mean())), charge_6_and_more=float(d.real[L.charge >= 6].mean()))
         q["harmonics"] = harmonics(L, v)
-        if v in (PRIMARY, "size of the orbit", "HF total energy", "measured"):
+        if v in (PRIMARY, "density ground rest", "size of the orbit", "HF total energy", "measured"):
             z, perm = np.zeros((draws, len(L))), partners(L, v, draws)
             for i, (a, e) in enumerate(F2):
                 z[:, i] = top(fH[i][None], unit_norm(np.array([(a * e[p]).sum(0) for p in perm[i]])))
@@ -359,7 +359,7 @@ def harmonics(L, version):
 
 def part_whole(tag):
     L, text = Lists.read(tag), [f"== {tag}"]
-    q = test_whole(L, [PRIMARY, PRIMARY + " all", "loop ground rest", "ring ground rest", "orbit wave electron", "size of the orbit", *ATOMIC, "measured"])
+    q = test_whole(L, [PRIMARY, PRIMARY + " all", "loop ground rest", "ring ground rest", "density ground rest", "orbit wave electron", "size of the orbit", *ATOMIC, "measured"])
     W = pd.DataFrame({v: q[v].pop("each") for v in q}, index=L.names)
     for v, x in sorted(q.items(), key=lambda t: -t[1]["mean"]):
         text.append(f"  {v:28s} {x['mean']:.3f} others {x['shuffled']:.3f} p {x['p']:.4f} own best {x['own_is_best']:.3f} amplitude rho {x['amplitude']['rho']:.2f} ratio {x['amplitude']['median_ratio']:.2f} phase {[round(y, 3) for y in x.get('phase', {}).values()]} harmonics {[(round(h['rho'], 2), round(h['p'], 3)) for h in x['harmonics'].values()]} exchanged {[round(y, 4) for y in x.get('energies_exchanged', {}).values()]}")
@@ -373,31 +373,34 @@ B2 = np.r_[0, np.geomspace(.5, 16, 11)]
 def two(D, S, T):
     """Log gain for weights (b1, b2) of two curves: [b1 b2, lists]."""
     i = np.arange(D.n)
-    a, b = S[:, COARSE], T[:, COARSE]
-    out = []
-    for x in B2:
-        w = D.P0 * np.exp(x * a)
-        Z = np.log(np.stack([(w * np.exp(y * b)).sum(1) for y in B2]))
-        out.append(x * S[i, D.j][None] + B2[:, None] * T[i, D.j][None] - Z)
-    return np.concatenate(out)
+    W, V = [D.P0 * np.exp(x * S[:, COARSE]) for x in B2], [np.exp(y * T[:, COARSE]) for y in B2]
+    Z = np.log(np.array([[np.einsum("nk,nk->n", w, v) for v in V] for w in W]))
+    return (B2[:, None, None] * S[i, D.j] + B2[None, :, None] * T[i, D.j] - Z).reshape(-1, D.n)
 
 
-def part_beyond(tag, draws=200):
-    L, g, text = Lists.read(tag), np.random.default_rng(SEED), [f"== {tag}"]
-    D, S = Data(L.frame, L.k, L.Z), L.curve("HF total energy")
+def part_beyond(tag, base="HF total energy", draws=400):
+    """Held-out log gain for k when a version joins the curve of Hartree-Fock. Null: the curves of the version exchanged between ions."""
+    L, g, text = Lists.read(tag), np.random.default_rng(SEED), [f"== {tag}, base {base}"]
+    D, S = Data(L.frame, L.k, L.Z), L.curve(base)
     only = [i * len(B2) for i in range(len(B2))]  # rows with b2 = 0
-    R = dict(HF=float(held_out(Curves(S).gains(D), L.Z).sum()))
-    for v in [PRIMARY, "orbit wave rest all", "loop ground rest", "ring ground rest", "size of the orbit", "HF lines"]:
+    R = dict(base=float(held_out(Curves(S).gains(D), L.Z).sum()))
+    for v in [PRIMARY, "density ground rest", "size of the orbit", "energy of the orbit", "orbit wave rest all", "loop ground rest", "ring ground rest", "HF lines"]:
+        if v == base:
+            continue
         T = L.curve(v)
         G = two(D, S, T)
         r0, r1 = held_out(G[only], L.Z).sum(), held_out(G, L.Z).sum()
-        z = np.array([held_out(two(D, S, T[g.permutation(len(T))]), L.Z).sum() - r0 for _ in range(draws if v.startswith("orbit") else draws // 4)])
-        R[v] = dict(alone=float(held_out(Curves(T).gains(D), L.Z).sum()), HF_on_this_grid=float(r0), both=float(r1), change=float(r1 - r0), exchanged=float(z.mean()), p=float((np.sum(z >= r1 - r0) + 1) / (len(z) + 1)))
-        text.append(f"  {v:28s} {({k: round(x, 3) for k, x in R[v].items()})}")
+        z = np.array([held_out(two(D, S, T[g.permutation(len(T))]), L.Z).sum() - r0 for _ in range(draws)])
+        R[v] = dict(alone=float(held_out(Curves(T).gains(D), L.Z).sum()), base_on_this_grid=float(r0), both=float(r1), change=float(r1 - r0), exchanged=float(z.mean()), p=float((np.sum(z >= r1 - r0) + 1) / (len(z) + 1)))
+        text.append(f"  {v:28s} {({k: round(x, 4) for k, x in R[v].items()})}")
     return R, None, text
 
 
-PARTS = dict(match=part_match, within=part_within, k=part_k, whole=part_whole, beyond=part_beyond)
+def part_beyond_lines(tag):
+    return part_beyond(tag, "HF lines")
+
+
+PARTS = dict(match=part_match, within=part_within, k=part_k, whole=part_whole, beyond=part_beyond, beyond_lines=part_beyond_lines)
 TAGS = ("survey", "later")
 
 

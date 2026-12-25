@@ -30,9 +30,12 @@ from geometry import CT, SL
 FS, UN = SL.parent / "full_survey", CT / "unused"
 RAW, LISTS, RULE, PRED, MANIFEST = UN / "raw", UN / "lists.csv", UN / "rule.json", UN / "predictions.csv.gz", UN / "manifest.json"
 SIZE, HF = "size of the orbit", "HF total energy"
-BEST = {"order": "ring ground electron", "curve": "orbit wave rest all"}  # best versions on the lists analysed before (energies.json, compare_match.json)
-MODELS = {"HF": [HF], "HF + geometry": [HF, PRIMARY], "HF + size": [HF, SIZE], "HF + size + geometry": [HF, SIZE, PRIMARY], "size": [SIZE], "size + geometry": [SIZE, PRIMARY], "geometry": [PRIMARY]}
+# best versions on the lists analysed before, one for every question (energies.json, compare_within.json); "lead": best version of the first freeze
+BEST = {"order": "density ground electron", "curve": "density ground rest", "beside HF": "density ground rest all", "beside HF and size": "orbit ground rest all", "lead": "orbit wave rest all"}
+MODELS = {"HF": [HF], "HF + geometry": [HF, PRIMARY], "HF + size": [HF, SIZE], "HF + size + geometry": [HF, SIZE, PRIMARY], "size": [SIZE], "size + geometry": [SIZE, PRIMARY], "geometry": [PRIMARY],
+          "HF + best": [HF, BEST["beside HF"]], "HF + size + best": [HF, SIZE, BEST["beside HF and size"]], "conventional": E.CONVENTIONAL, "conventional + best": E.CONVENTIONAL + [BEST["beside HF and size"]]}
 CODE = ["geometry.py", "gaps.py", "arrays.py", "energies.py", "observed.py", "compare.py", "unused.py", "PROTOCOL.md"]
+SEEN = {"Re_II"}  # nine of its wavelengths were seen while the download was repaired (PROTOCOL.md, B5)
 LEAST, SCAN = 1, 20  # lines per array; lines in a list whose curve is scanned
 RULES = {"R1 two modes of the outermost orbit": "k_two_modes", "R2 two orbitals of the ion": "k_two_orbitals"}  # columns of ions.csv: nothing from any list
 
@@ -50,6 +53,8 @@ def names():
     n["no frozen prediction waiting"] = len(H)
     H = H[~H.element.isin(HELD_ELEMENTS) & ~H.name.isin(HELD_BEFORE)]
     n["no line held in this repository"] = len(H)
+    H = H[~H.name.isin(SEEN)]
+    n["not seen by accident"] = len(H)
     UN.mkdir(exist_ok=True)
     pd.DataFrame(dict(spectrum=H.name, Z=H.Z, charge=[I[x]["charge"] for x in H.name], catalogued=H.lines)).to_csv(LISTS, index=False)
     print(n, "lines:", int(H.lines.sum()))
@@ -63,6 +68,20 @@ def design(q, columns):
     return X - w @ X, q.y - w @ q.y, w
 
 
+def k_gains(L):
+    """Log gain for the observed best k when the curves of Hartree-Fock and of the best version enter with weights (b1, b2): [b1 b2, lists]."""
+    from compare import Data, two
+    return two(Data(L.frame, L.k, L.Z), L.curve(HF), L.curve(BEST["curve"]))
+
+
+def k_weights():
+    """Rows of k_gains with the highest sum over the lists analysed before: Hartree-Fock alone, and with the best version."""
+    from compare import B2, Lists
+    G = sum(k_gains(Lists.read(t)).sum(1) for t in ("survey", "later"))
+    alone = int(np.arange(0, len(G), len(B2))[G[::len(B2)].argmax()])
+    return {"HF": alone, "HF + best": int(G.argmax()), "weights": {k: [float(B2[i // len(B2)]), float(B2[i % len(B2)])] for k, i in (("HF", alone), ("HF + best", int(G.argmax())))}}
+
+
 def freeze():
     from prospective import sha
     T = E.read()
@@ -74,11 +93,11 @@ def freeze():
             X, y, w = design(q, c)
             A, b = A + (X * w[:, None]).T @ X, b + (X * w[:, None]).T @ y
         beta[k] = dict(zip(c, np.linalg.solve(A, b).tolist()))
-    before = {v: float(np.mean([E.order(q, q.P[:, E.EVERY.index(v)]) for q in Q])) for v in (PRIMARY, BEST["order"], SIZE, HF)}
-    rule = dict(frozen=datetime.now(timezone.utc).isoformat(timespec="seconds"), primary=PRIMARY, best_before=BEST, fitted_on=dict(lists=len(Q), arrays=int(sum(len(q.y) for q in Q)), least_lines_per_array=LEAST), coefficients=beta, order_before=before,
+    before = {v: float(np.mean([E.order(q, q.P[:, E.EVERY.index(v)]) for q in Q])) for v in (PRIMARY, *dict.fromkeys(BEST.values()), SIZE, HF)}
+    rule = dict(frozen=datetime.now(timezone.utc).isoformat(timespec="seconds"), primary=PRIMARY, best_before=BEST, fitted_on=dict(lists=len(Q), arrays=int(sum(len(q.y) for q in Q)), least_lines_per_array=LEAST), coefficients=beta, k_rows=k_weights(), order_before=before,
                 code_sha256={f: sha(CT / f) for f in CODE}, theory_sha256={f: sha(SL / f) for f in ("atom.py", "terms.py", "terms.cpp", "model.py", "candidates.py", "agreement.py")}, arrays_sha256=sha(CT / "arrays.csv.gz"), ions_sha256=sha(CT / "ions.csv"), lists_sha256=sha(LISTS))
     RULE.write_text(json.dumps(rule, indent=1) + "\n")
-    print(json.dumps({k: rule[k] for k in ("fitted_on", "coefficients", "order_before")}, indent=1))
+    print(json.dumps({k: rule[k] for k in ("fitted_on", "coefficients", "k_rows", "order_before")}, indent=1))
 
 
 def fetch():
@@ -94,7 +113,7 @@ def fetch():
         u = URL.format(s=n.replace("_", "+"), lo="")
         for t in range(5):
             r = subprocess.run(["curl", "-s", "-m", "100", u], capture_output=True)
-            if r.returncode == 0 and b"conf_i" in r.stdout[:600]:
+            if r.returncode == 0 and b"wn(cm-1)" in r.stdout[:600]:
                 break
             time.sleep(4 * (t + 1))
         else:
@@ -102,7 +121,7 @@ def fetch():
             continue
         with open(RAW / f"{n}.csv.gz", "wb") as g, gzip.GzipFile(fileobj=g, mode="wb", mtime=0, filename="") as z:
             z.write(r.stdout)
-        M[n] = dict(catalogued=int(c), bytes=len(r.stdout), sha256=hashlib.sha256(r.stdout).hexdigest(), retrieved=datetime.now(timezone.utc).isoformat(timespec="seconds"))
+        M[n] = dict(catalogued=int(c), named=b"conf_i" in r.stdout[:600], bytes=len(r.stdout), sha256=hashlib.sha256(r.stdout).hexdigest(), retrieved=datetime.now(timezone.utc).isoformat(timespec="seconds"))
         MANIFEST.write_text(json.dumps(M, indent=1) + "\n")
         time.sleep(.5)
     print("have", len(M), "of", len(L))
@@ -118,6 +137,8 @@ def here():
 def one(n):
     """Rows of a list from the names of its configurations and the number of lines per array."""
     from model import ion, labels, predict, select
+    if not json.loads(MANIFEST.read_text())[n]["named"]:
+        return n, "list without configurations"
     try:
         L = here().names_only(n)
         if L is None or not len(L):
@@ -200,39 +221,53 @@ def judge(T, obs, rule):
     out["frozen_regressions"] = {k: dict(R2=float(1 - v.sum() / var.sum())) for k, v in err.items()}
     gain = lambda a, b: E.flips((err[b] - err[a]) / var.mean(), seq, 3, 20000)
     L = Lists(T, obs)
-    C = {v: null_within(L, v, 2000) for v in (PRIMARY, BEST["curve"], arrays.MOMENTUM + " all", SIZE, HF, "measured")}
+    C = {v: null_within(L, v, 2000) for v in (PRIMARY, BEST["curve"], BEST["lead"], arrays.MOMENTUM + " all", SIZE, HF, "measured")}
     f = lambda q: dict(own=float(q[0]), exchanged=float(q[1:].mean()), sd=float(q[1:].std()), p=float((np.sum(q[1:] >= q[0] - 1e-12) + 1) / len(q)))
     out["curves"] = {v: {"match": f(M.mean(1)), "k within 3%": f(np.nanmean(np.abs(H) < .03, 1)), "k within 10%": f(np.nanmean(np.abs(H) < .1, 1))} for v, (M, H) in C.items()}
-    D = {
-        "E1 geometry orders the arrays better than chance": dict(value=S[PRIMARY]["order"], reference=S[PRIMARY]["order_chance"], p=S[PRIMARY]["order_p"]),
-        "E2 geometry orders the arrays better than the size of the same orbit": dict(value=S[PRIMARY]["order"], reference=S[SIZE]["order"], p=S[PRIMARY]["order_minus_size"]["p_better"]),
-        "E3 geometry improves Hartree-Fock": dict(value=out["frozen_regressions"]["HF + geometry"]["R2"], reference=out["frozen_regressions"]["HF"]["R2"], p=gain("HF + geometry", "HF")["p_better"]),
-        "E4 geometry improves Hartree-Fock with the size of the orbit": dict(value=out["frozen_regressions"]["HF + size + geometry"]["R2"], reference=out["frozen_regressions"]["HF + size"]["R2"], p=gain("HF + size + geometry", "HF + size")["p_better"]),
-        "E5 best earlier version orders the arrays better than the size": dict(value=S[BEST["order"]]["order"], reference=S[SIZE]["order"], p=S[BEST["order"]]["order_minus_size"]["p_better"]),
-        "E6 curve of the geometry beats exchanged energies": dict(value=out["curves"][PRIMARY]["match"]["own"], reference=out["curves"][PRIMARY]["match"]["exchanged"], p=out["curves"][PRIMARY]["match"]["p"]),
-        "E7 curve of the best earlier version beats exchanged energies": dict(value=out["curves"][BEST["curve"]]["match"]["own"], reference=out["curves"][BEST["curve"]]["match"]["exchanged"], p=out["curves"][BEST["curve"]]["match"]["p"]),
-        "E8 k of the geometry within 10% more often than with exchanged energies": dict(value=out["curves"][PRIMARY]["k within 10%"]["own"], reference=out["curves"][PRIMARY]["k within 10%"]["exchanged"], p=out["curves"][PRIMARY]["k within 10%"]["p"]),
-    }
+    R2, curve = out["frozen_regressions"], lambda v, t="match": {k: out["curves"][v][t][q] for k, q in (("value", "own"), ("reference", "exchanged"), ("p", "p"))}
+    G = k_gains(L)
+    G = {k: G[rule["k_rows"][k]] for k in ("HF", "HF + best")}
+    order = lambda v, w: dict(value=S[v]["order"], reference=S[w]["order"], p=S[v]["order_minus_size"]["p_better"])
+    more = lambda a, b: dict(value=R2[a]["R2"], reference=R2[b]["R2"], p=gain(a, b)["p_better"])
+    strict = more("HF + size + best", "HF + size")
+    strict |= dict(value_all=R2["conventional + best"]["R2"], reference_all=R2["conventional"]["R2"], p=max(strict["p"], gain("conventional + best", "conventional")["p_better"]))  # both have to hold
+    D = [
+        ("geometry orders the arrays better than chance", dict(value=S[PRIMARY]["order"], reference=S[PRIMARY]["order_chance"], p=S[PRIMARY]["order_p"])),
+        ("geometry orders the arrays better than the size of the same orbit", order(PRIMARY, SIZE)),
+        ("geometry improves Hartree-Fock", more("HF + geometry", "HF")),
+        ("geometry improves Hartree-Fock with the size of the orbit", more("HF + size + geometry", "HF + size")),
+        ("curve of the geometry beats exchanged energies", curve(PRIMARY)),
+        ("k of the geometry within 10% more often than with exchanged energies", curve(PRIMARY, "k within 10%")),
+        ("best earlier version orders the arrays better than the size", order(BEST["order"], SIZE)),
+        ("best earlier version improves Hartree-Fock", more("HF + best", "HF")),
+        ("best earlier version improves Hartree-Fock with the size of the orbit, and all conventional estimates together", strict),
+        ("best earlier version improves the prediction of k by Hartree-Fock (log gain per list)", dict(value=float(G["HF + best"].mean()), reference=float(G["HF"].mean()), p=E.flips(G["HF + best"] - G["HF"], L.electrons, 6, 20000)["p_better"])),
+        ("curve of the best earlier version beats exchanged energies", curve(BEST["curve"])),
+        ("k of the best earlier version within 10% more often than with exchanged energies", curve(BEST["curve"], "k within 10%")),
+        ("curve of the best earlier version beats the curve of the size", dict(value=float(C[BEST["curve"]][0][0].mean()), reference=float(C[SIZE][0][0].mean()), p=E.flips(C[BEST["curve"]][0][0] - C[SIZE][0][0], L.electrons, 5, 20000)["p_better"])),
+        ("curve of the best version of the first freeze beats exchanged energies", curve(BEST["lead"])),
+    ]
     I, g = pd.read_csv(CT / "ions.csv").set_index("ion"), np.random.default_rng(4)
-    for i, (name, c) in enumerate(RULES.items()):
+    for name, c in RULES.items():
         kp = I[c].reindex(L.names).to_numpy(float)
         near = lambda p: np.mean(np.abs(np.log(p / L.k)) < .1, -1)
         z = near(kp[g.permuted(np.tile(np.arange(len(kp)), (20000, 1)), axis=1)])
-        D[f"E{9 + i} {name}: k within 10% more often than for exchanged ions"] = dict(value=float(near(kp)), reference=float(z.mean()), p=float((np.sum(z >= near(kp) - 1e-12) + 1) / 20001))
-    lead = next(k for k in D if k.startswith("E7"))  # the one positive lead of the earlier lists stands alone; Holm correction over all others
-    rest = [k for k in D if k != lead]
-    for k, p in zip([lead] + rest, [D[lead]["p"], *E.holm([D[k]["p"] for k in rest])]):
-        D[k]["p_corrected"], D[k]["passed"] = float(p), bool(p < .05)
-    out["endpoints"] = D
-    out["controls"] = {
-        "C1 Hartree-Fock orders the arrays better than the size": dict(value=S[HF]["order"], reference=S[SIZE]["order"], p=S[HF]["order_minus_size"]["p_better"]),
-        "C2 curve of Hartree-Fock beats exchanged energies": dict(value=out["curves"][HF]["match"]["own"], reference=out["curves"][HF]["match"]["exchanged"], p=out["curves"][HF]["match"]["p"]),
-        "C3 size improves Hartree-Fock": dict(value=out["frozen_regressions"]["HF + size"]["R2"], reference=out["frozen_regressions"]["HF"]["R2"], p=gain("HF + size", "HF")["p_better"]),
-        "C4 energies of the lists alone (measured means): curve beats exchanged energies": dict(value=out["curves"]["measured"]["match"]["own"], reference=out["curves"]["measured"]["match"]["exchanged"], p=out["curves"]["measured"]["match"]["p"]),
-        "C5 geometry improves the size": dict(value=out["frozen_regressions"]["size + geometry"]["R2"], reference=out["frozen_regressions"]["size"]["R2"], p=gain("size + geometry", "size")["p_better"]),
-    }
+        D.append((f"{name}: k within 10% more often than for exchanged ions", dict(value=float(near(kp)), reference=float(z.mean()), p=float((np.sum(z >= near(kp) - 1e-12) + 1) / 20001))))
+    for (_, d), p in zip(D, E.holm([d["p"] for _, d in D])):
+        d["p_corrected"], d["passed"] = float(p), bool(p < .05)
+    out["endpoints"] = {f"E{i + 1} {name}": d for i, (name, d) in enumerate(D)}
+    out["controls"] = {f"C{i + 1} {name}": d for i, (name, d) in enumerate([
+        ("Hartree-Fock orders the arrays better than the size", order(HF, SIZE)),
+        ("curve of Hartree-Fock beats exchanged energies", curve(HF)),
+        ("k of Hartree-Fock within 10% more often than with exchanged energies", curve(HF, "k within 10%")),
+        ("curve of the measured mean energies beats exchanged energies", curve("measured")),
+        ("curve of the size beats exchanged energies", curve(SIZE)),
+        ("size improves Hartree-Fock", more("HF + size", "HF")),
+        ("geometry improves the size", more("size + geometry", "size")),
+        ("Hartree-Fock predicts k better than the k of other lists do (log gain per list)", dict(value=float(G["HF"].mean()), reference=0.0, p=E.flips(G["HF"], L.electrons, 7, 20000)["p_better"])),
+    ])}
     O = E.ions(T, "ln_observed", "observed", least=LEAST)  # description: observed wavelengths only, without those calculated from levels
-    out["observed_wavelengths_only"] = dict(lists=len(O), order={v: float(np.mean([E.order(q, q.P[:, E.EVERY.index(v)]) for q in O])) for v in (PRIMARY, BEST["order"], SIZE, HF)})
+    out["observed_wavelengths_only"] = dict(lists=len(O), order={v: float(np.mean([E.order(q, q.P[:, E.EVERY.index(v)]) for q in O])) for v in (PRIMARY, BEST["order"], BEST["curve"], SIZE, HF)})
     return out
 
 

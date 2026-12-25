@@ -14,7 +14,7 @@ from geometry import CT, SL
 from candidates import Data, Points, held_out, power, table  # noqa: E402
 from property_tests import circular, spearman  # noqa: E402
 
-GEO = {"kappa_rms": "curvature, rms", "kappa_mean": "curvature, mean", "gap": "sqrt(lambda_0)", "mode_ratio": "lambda_1/lambda_0", "shape": "sqrt(lambda_0) a (shape alone)", "size": "size of the orbit a", "loop_kappa": "curvature of the current loops",
+GEO = {"kappa_rms": "curvature, rms", "kappa_mean": "curvature, mean", "gap": "sqrt(lambda_0)", "mode_ratio": "lambda_1/lambda_0", "shape": "sqrt(lambda_0) a (shape alone)", "size": "size of the orbit a", "loop_kappa": "curvature of the current loops", "density_kappa": "curvature weighted with the density, <1/r>",
        "tau": "torsion, rms", "density": "confinement density 3/(4 pi <r>^3)", "waves": "de Broglie waves per radial period", "precession": "turns per radial period"}
 KNOWN = {"Z": "nuclear charge", "charge": "charge of the ion", "electrons": "number of electrons", "Zeff_Slater": "effective charge (Slater)", "ionization_energy_eV": "ionization energy", "spin_orbit_cm": "spin-orbit constant", "L": "orbital angular momentum L", "J": "J", "arrays_effective": "effective number of arrays", "two_array_ratio": "energy ratio of the two main arrays"}
 
@@ -25,6 +25,7 @@ def frame():
     D = pd.read_csv(SL / "atomic_scaling_database.csv").set_index("spectrum").reindex(T.index)
     T["kappa_rms"], T["kappa_mean"], T["gap"], T["mode_ratio"] = np.sqrt(I.k2), I.k1, np.sqrt(I.lam3), I.second / I.lam3
     T["shape"], T["size"], T["loop_kappa"], T["tau"] = np.sqrt(I.lam3) * I.a, I.a, np.sqrt(I.loop), np.sqrt(I.tau2)
+    T["density_kappa"] = I.rinv
     T["density"], T["waves"], T["precession"], T["l_outer"] = 3 / 4 / np.pi / I.r ** 3, I.turns, I.angle, I.outer.str[1].map(dict(s=0, p=1, d=2, f=3))
     for c in KNOWN:
         T[c] = D[c]

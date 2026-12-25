@@ -1,0 +1,171 @@
+{
+ "lists": 193,
+ "assumptions": {
+  "weight of kappa^2 0.25": {
+   "two_orbitals": {
+    "median_change": 0.20995858845733958,
+    "within_3pct": 0.13989637305699482,
+    "changed_by_factor_2": 0.12953367875647667
+   },
+   "two_arrays": {
+    "median_change": 0.8090512350954331,
+    "within_3pct": 0.015544041450777202,
+    "changed_by_factor_2": 0.5544041450777202
+   }
+  },
+  "weight of kappa^2 0.33": {
+   "two_orbitals": {
+    "median_change": 0.1606907235353958,
+    "within_3pct": 0.19170984455958548,
+    "changed_by_factor_2": 0.11398963730569948
+   },
+   "two_arrays": {
+    "median_change": 0.614545414427048,
+    "within_3pct": 0.025906735751295335,
+    "changed_by_factor_2": 0.45595854922279794
+   }
+  },
+  "weight of kappa^2 0.50": {
+   "two_orbitals": {
+    "median_change": 0.07200880087489747,
+    "within_3pct": 0.3316062176165803,
+    "changed_by_factor_2": 0.010362694300518135
+   },
+   "two_arrays": {
+    "median_change": 0.3541732136752326,
+    "within_3pct": 0.05181347150259067,
+    "changed_by_factor_2": 0.22279792746113988
+   }
+  },
+  "weight of kappa^2 1.00": {
+   "two_orbitals": {
+    "median_change": 0.12488557383099927,
+    "within_3pct": 0.27979274611398963,
+    "changed_by_factor_2": 0.02072538860103627
+   },
+   "two_arrays": {
+    "median_change": 0.5004928838652457,
+    "within_3pct": 0.05181347150259067,
+    "changed_by_factor_2": 0.41450777202072536
+   }
+  },
+  "spin 1/2: weight 1/4, sign change after one period": {
+   "two_orbitals": {
+    "median_change": 0.13469776156710395,
+    "within_3pct": 0.16062176165803108,
+    "changed_by_factor_2": 0.06735751295336788
+   },
+   "two_arrays": {
+    "median_change": 0.5540116741575851,
+    "within_3pct": 0.06217616580310881,
+    "changed_by_factor_2": 0.46113989637305697
+   }
+  },
+  "exchange averaged over 35% in r": {
+   "two_orbitals": {
+    "median_change": 0.013032875927416497,
+    "within_3pct": 0.7202072538860104,
+    "changed_by_factor_2": 0.010362694300518135
+   },
+   "two_arrays": {
+    "median_change": 0.06559542205586173,
+    "within_3pct": 0.34196891191709844,
+    "changed_by_factor_2": 0.14507772020725387
+   }
+  },
+  "exchange averaged over 10% in r": {
+   "two_orbitals": {
+    "median_change": 0.007103062826574424,
+    "within_3pct": 0.772020725388601,
+    "changed_by_factor_2": 0.0
+   },
+   "two_arrays": {
+    "median_change": 0.043952982325926725,
+    "within_3pct": 0.42487046632124353,
+    "changed_by_factor_2": 0.08808290155440414
+   }
+  },
+  "energy from Hartree-Fock, not quantized": {
+   "two_orbitals": {
+    "median_change": 0.022832921464292787,
+    "within_3pct": 0.533678756476684,
+    "changed_by_factor_2": 0.025906735751295335
+   },
+   "two_arrays": {
+    "median_change": 0.11482879457093904,
+    "within_3pct": 0.25906735751295334,
+    "changed_by_factor_2": 0.15544041450777202
+   }
+  },
+  "relativistic orbit": {
+   "two_orbitals": {
+    "median_change": 0.006307568240673212,
+    "within_3pct": 0.7202072538860104,
+    "changed_by_factor_2": 0.015544041450777202
+   },
+   "two_arrays": {
+    "median_change": 0.049607095795632467,
+    "within_3pct": 0.41450777202072536,
+    "changed_by_factor_2": 0.15025906735751296
+   }
+  },
+  "old quantum theory: L = l + 1, radial action n - l - 1": {
+   "two_orbitals": {
+    "median_change": 0.21209742866492154,
+    "within_3pct": 0.10880829015544041,
+    "changed_by_factor_2": 0.19170984455958548
+   },
+   "two_arrays": {
+    "median_change": 0.6185701035146542,
+    "within_3pct": 0.04145077720207254,
+    "changed_by_factor_2": 0.44559585492227977
+   }
+  },
+  "torsion from spin-orbit coupling": {
+   "two_orbitals": {
+    "median_change": 3.3857747663095698e-06,
+    "within_3pct": 1.0,
+    "changed_by_factor_2": 0.0
+   },
+   "two_arrays": {
+    "median_change": 2.4028226931072774e-05,
+    "within_3pct": 0.9896373056994818,
+    "changed_by_factor_2": 0.0
+   }
+  }
+ },
+ "freedom": {
+  "R2": {
+   "versions": 16,
+   "median_highest_over_lowest": 18.59355922231707,
+   "one_fixed_version_within_3pct": 0.0077771493212669685,
+   "best_of_all_within_3pct": 0.11538461538461539,
+   "best_of_all_exchanged": 0.10148868778280543,
+   "observed_between_lowest_and_highest": 0.581447963800905,
+   "between_exchanged": 0.5678190045248869
+  },
+  "R3": {
+   "versions": 32,
+   "median_highest_over_lowest": 64.30823807646827,
+   "one_fixed_version_within_3pct": 0.0077771493212669685,
+   "best_of_all_within_3pct": 0.19683257918552036,
+   "best_of_all_exchanged": 0.16938461538461538,
+   "observed_between_lowest_and_highest": 0.7941176470588235,
+   "between_exchanged": 0.7341312217194569
+  },
+  "R4": {
+   "versions": 32,
+   "median_highest_over_lowest": 2.9476394267456625,
+   "one_fixed_version_within_3pct": 0.049561651583710405,
+   "best_of_all_within_3pct": 0.5226244343891403,
+   "best_of_all_exchanged": 0.40385067873303165,
+   "observed_between_lowest_and_highest": 0.6312217194570136,
+   "between_exchanged": 0.5229366515837104
+  },
+  "all rules, versions and n = 1 to 5": {
+   "choices": 400,
+   "best_within_3pct": 0.9864253393665159,
+   "exchanged": 0.9727149321266967
+  }
+ }
+}

@@ -87,45 +87,64 @@ Fe II beyond 50,000 per cm. The 108 frozen predictions in `../scaling_law/predic
 
 # Part B: the test on lists that nobody has opened
 
-Added after the analysis of the existing data and committed before any of these lists was requested from NIST.
+Added after the analysis of the existing data and committed before any of these lists was read. The rule was frozen twice; B5 says why.
 
 ## B1. Data
 
-All NIST lists with 1 to 59 lines, except separate isotopes, ions without a known ground state, the ions of the 108 frozen predictions in `../scaling_law/predictions/open.csv`, and elements or lists of which this repository already holds lines (Ti, Cr, Mn, Fe, Co, Ni; Nb II, Nd I, Pd I, Pd II, Sm I, Ta II). That leaves 421 lists with 9,112 lines: `unused/lists.csv`.
+All NIST lists with 1 to 59 lines, except separate isotopes, ions without a known ground state, the ions of the 108 frozen predictions in `../scaling_law/predictions/open.csv`, and elements or lists of which this repository already holds lines (Ti, Cr, Mn, Fe, Co, Ni; Nb II, Nd I, Pd I, Pd II, Sm I, Ta II). Re II is left out as well (B5). That leaves 420 lists with 9,056 lines: `unused/lists.csv`.
 
 ## B2. What is fixed
 
-`unused/rule.json` holds the constants and the SHA-256 of all code. They come from the 439 lists analysed before. Constants enter only in the regressions (E3, E4), where conventional theory has them too. The geometric energies have none.
+`unused/rule.json` holds the constants and the SHA-256 of all code. They come from the 439 lists analysed before. Constants enter only where two predictions are combined (E3, E4, E8, E9, E10), and conventional theory has them there too. The geometric energies have none.
 
 * Primary version: **orbit, ground, rest, active, weight 2/3**, as in Part A.
-* Best earlier versions: "ring ground electron" ordered the arrays best among the 24 versions, "orbit wave rest all" matched the curves best. They get their second chance here (A7).
+* Best earlier versions, one for every question, among all 32: "density ground electron" for the order of the arrays, "density ground rest" for curves and k, "density ground rest all" beside Hartree-Fock, "orbit ground rest all" beside Hartree-Fock and the size of the orbit. "orbit wave rest all" was the best version for curves at the first freeze. They get their second chance here (A7).
 
 Order of steps: commit the rule; download; read **only the names** of the configurations and the number of lines per array; commit the predictions; read the positions; evaluate once.
 
 ## B3. Endpoints
 
-Arrays with at least one line, lists with at least two arrays. Curves and k: lists with at least 20 lines that span 0.3 in ln x. Null for arrays: energies exchanged between the arrays of an ion, the same exchange for the same arrays throughout an isoelectronic sequence. Differences between two predictions: signs flipped for whole sequences. p < 0.05, Holm correction over all endpoints except E7. E7 is the only positive lead that the earlier lists left, chosen on the survey, so it is one single test.
+Arrays with at least one line, lists with at least two arrays. Curves and k: lists with at least 20 lines that span 0.3 in ln x. Null for arrays: energies exchanged between the arrays of an ion, the same exchange for the same arrays throughout an isoelectronic sequence. Differences between two predictions: signs flipped for whole sequences. p < 0.05 with Holm correction over all 16 endpoints.
 
 | | Claim | On the earlier lists |
 |---|---|---|
-| E1 | geometry orders the arrays better than chance | yes: 0.73 against 0.50 |
-| E2 | ... better than the size of the same orbit | no: 0.73 against 0.90 |
-| E3 | geometry improves Hartree-Fock | no: R2 changes by 0.00001 |
-| E4 | geometry improves Hartree-Fock together with the size | open: 0.0005, p = 0.06 after correction |
-| E5 | best earlier version orders the arrays better than the size | no: 0.84 against 0.90 |
-| E6 | curve of the geometry matches better than with exchanged energies | no |
-| E7 | curve of the best earlier version ("orbit wave rest all") matches better than with exchanged energies | open: 0.176 against 0.156 on the survey (best of 24, p = 0.02 after correction), 0.161 against 0.142 on the later lists (p = 0.004). Hartree-Fock: 0.31 against 0.23, 0.51 against 0.35 |
-| E8 | k of the geometry (rule R4) within 10% more often than with exchanged energies | no |
-| E9 | k from the two lowest modes of the outermost orbit (R1) within 10% more often than for exchanged ions | no |
-| E10 | k from two orbitals of the ion (R2) within 10% more often than for exchanged ions | no |
+| E1 | geometry (primary version) orders the arrays better than chance | yes: 0.728 against 0.500 |
+| E2 | ... better than the size of the same orbit | no: 0.728 against 0.896 |
+| E3 | geometry improves Hartree-Fock | no: explained variance +0.00001 |
+| E4 | geometry improves Hartree-Fock together with the size | open: +0.0005, p = 0.08 after correction |
+| E5 | curve of the geometry matches better than with exchanged energies | no: 0.147 against 0.144 (survey), 0.121 against 0.132 (later lists) |
+| E6 | k of the geometry (rule R4) within 10% more often than with exchanged energies | no: 11% against 14%, 7% against 10% |
+| E7 | best version orders the arrays better than the size | no: 0.887 against 0.896 |
+| E8 | best version (density, <1/r>, all electrons) improves Hartree-Fock | yes: +0.0040, p = 0.03 after correction for 32 versions. The size of the orbit improves it more: +0.0047 |
+| E9 | best version (primary curve, mode and map, all electrons) improves Hartree-Fock together with the size, **and** improves all five conventional estimates together (total energy and eigenvalue of Hartree-Fock, energy of the orbit, size of the orbit for the jumping electron and for all electrons). The larger of the two p-values counts | yes, by very little: +0.0013 (first part) and +0.0011 (second part), each p = 0.03 after correction for 32 versions. The 95% intervals touch zero |
+| E10 | best version (density) improves the prediction of k by Hartree-Fock; weights of the two curves fixed on the earlier lists; log gain per list | yes, a little: +2.3 nats for all lists of the survey together, +4.1 for all later lists, p = 0.0025 each. The energy of the orbit, a conventional quantity, does it too: +1.1 and +3.3 |
+| E11 | curve of the best version (density, <1/r>) matches better than with exchanged energies | yes: 0.183 against 0.167 (p = 0.005), 0.310 against 0.255 (p = 0.001) |
+| E12 | k of the best version within 10% more often than with exchanged energies | no on the survey (14% against 15%), yes on the later lists (24% against 20%, p = 0.03) |
+| E13 | curve of the best version matches better than the curve of the size | no: 0.179 against 0.200, 0.310 against 0.306 |
+| E14 | curve of "orbit wave rest all" matches better than with exchanged energies | yes: 0.176 against 0.156 (p = 0.001), 0.161 against 0.142 (p = 0.004) |
+| E15 | k from the two lowest modes of the outermost orbit (R1) within 10% more often than for exchanged ions | no |
+| E16 | k from two orbitals of the ion (R2) within 10% more often than for exchanged ions | no |
 
-Controls that should succeed, to show that the test can: Hartree-Fock orders better than the size; its curve beats exchanged energies; so does the curve from the measured means. If one of these three fails, the lists are too short for the endpoint beside it, and that endpoint says nothing.
+For comparison, Hartree-Fock on the same lists: curves 0.309 against 0.228 and 0.507 against 0.353, k within 10% in 24% against 18% and 37% against 25%.
 
-Reported without a verdict: the version of E7 without its curvature term ("momentum of the orbit all"); all other versions; the arrays with an observed wavelength only.
+Controls, to show what the test can see: C1 Hartree-Fock orders better than the size; C2, C3 its curve and its k beat exchanged energies; C4 so does the curve from the measured means; C5 and the curve of the size; C6 the size improves Hartree-Fock; C7 geometry improves the size; C8 Hartree-Fock predicts k better than the frequencies of the other lists do. If a control fails, the lists are too short for the endpoint of the same kind, and that endpoint says nothing.
+
+Reported without a verdict: all other versions; "momentum of the orbit all"; the arrays with an observed wavelength only.
 
 ## B4. Reading of the result
 
-* The formulation explains spectral structure beyond atomic physics only if E3 or E4 passes.
-* Curvature, rather than size, is supported only if E2 or E5 passes.
-* E1 alone means: the geometric gap follows the binding energy roughly, because every length of an orbit does.
-* k is predicted only if one of E8 to E10 passes. E6 or E7 alone means: a weak trace of the energies in the shape of the curve, to be compared with the trace that Hartree-Fock leaves.
+* The formulation has information that conventional theory does not have only if E9 passes. E4 alone would be a hint, because its base is weaker. E3, E8 or E10 alone means that the average of two estimates is better than one. Conventional quantities do the same: the size of the orbit (C6) and its energy.
+* Curvature, rather than size, is supported only if E2, E7 or E13 passes.
+* E1, E11 or E12 alone means: the geometric gap follows the binding energy, as every length of an orbit does. For <1/r> this is the virial theorem.
+* k is predicted only if one of E6, E12, E15, E16 passes. E12 has to be read next to C3.
+* E5 or E14 alone means a weak trace of the energies in the shape of the curve.
+
+## B5. Corrections between the two freezes
+
+The rule was first frozen on 25 December 2026 at 10:01 UTC (commit `5600510`), and the download began. A check of hydrogen then showed an error in the "loop" version. The Hartree-Fock program stores relativistic orbitals that are normalized without the small component, and the formula of the current was applied to them directly. For s electrons the gap came out too large, by 1% in hydrogen and by a factor of about 3 in 6s of platinum. The download was stopped after five lists. They were deleted unopened and requested again after the second freeze. Five changes were made, and all tables were calculated again:
+
+1. The current uses the large and the small component. It now agrees with the exact Dirac result for 1s. This changes the eight loop versions and nothing else. No endpoint uses them.
+2. A fourth curve, **density**: one circle with the density-weighted mean curvature <1/r> of the orbital, times the same weights, modes and maps as the others. Part A had left this reading out by mistake, although the task names it. It adds eight versions, so every correction for the number of versions now counts 32 instead of 24. The primary version stays.
+3. Re II is left out. NIST sends this list without names of configurations, and the program took that for a failed download. While I looked for the failure I saw the first nine wavelengths of the list. A list without names cannot enter any endpoint, so no result depends on it.
+4. Lists without names are now kept and counted instead of being requested again and again.
+5. The endpoints were adapted to the new tables. The density version is the best of the 32 for curves and k, so it takes the place of "orbit wave rest all", which stays as E14. E8, E9, E10, E12 and E13 are new. The Holm correction now covers all endpoints; before, the test of the best curve stood outside it. In the comparison of the 32 versions every version now gets the same number of random draws (1,000); before, half of them had 300 and could not pass the correction. A control was added: the size of the orbit summed over all electrons.

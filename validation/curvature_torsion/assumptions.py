@@ -91,17 +91,20 @@ TABLE = None
 
 
 def spread():
-    """Freedom of choice: lowest and highest k over the versions; best of all versions against the best for exchanged predictions."""
+    """Freedom of choice: lowest and highest k over the versions, and how often the observed k lies between them; best of all versions against
+    the best for exchanged predictions."""
     from arrays import GEOMETRY
     K = pd.read_csv(OUT / "k_each.csv.gz")
     g, out = np.random.default_rng(20261225), {}
     for rule in ("R2", "R3", "R4"):
         c = [f"{rule} {v}" for v in GEOMETRY] + ([f"{rule} {v} all" for v in GEOMETRY] if rule != "R2" else [])
         P, k = K[c].to_numpy(float), K.observed.to_numpy(float)
-        r = np.nanmax(P, 1) / np.nanmin(P, 1)
+        lo, hi = np.nanmin(P, 1), np.nanmax(P, 1)
+        r, inside = hi / lo, lambda i: float(np.mean((lo[i] <= k) & (k <= hi[i])))
         e = np.abs(np.log(P / k[:, None]))
         z = np.array([np.nanmin(np.abs(np.log(P[g.permutation(len(P))] / k[:, None])), 1) < .03 for _ in range(500)])
-        out[rule] = dict(versions=len(c), median_highest_over_lowest=float(np.median(r)), one_fixed_version_within_3pct=float(np.nanmean(e < .03)), best_of_all_within_3pct=float(np.mean(np.nanmin(e, 1) < .03)), best_of_all_exchanged=float(z.mean()))
+        out[rule] = dict(versions=len(c), median_highest_over_lowest=float(np.nanmedian(r)), one_fixed_version_within_3pct=float(np.nanmean(e < .03)), best_of_all_within_3pct=float(np.mean(np.nanmin(e, 1) < .03)), best_of_all_exchanged=float(z.mean()),
+                         observed_between_lowest_and_highest=inside(np.arange(len(k))), between_exchanged=float(np.mean([inside(g.permutation(len(k))) for _ in range(500)])))
     c = [x for x in K if x[:3] in ("R1 ", "R2 ", "R3 ", "R4 ") and any(x.endswith(v) or x.endswith(v + " all") for v in GEOMETRY)]
     P, k = K[c].to_numpy(float), K.observed.to_numpy(float)
     n = np.arange(1, 6)[None, None]

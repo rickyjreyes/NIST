@@ -10,7 +10,7 @@ import pandas as pd
 from arrays import PRIMARY, read
 from energies import OUT
 
-COLS = {"measured": "ln_measured", "Hartree-Fock": "HF total energy", "geometry": PRIMARY, "size": "size of the orbit"}
+COLS = {"measured": "ln_measured", "Hartree-Fock": "HF total energy", "geometry": PRIMARY, "size": "size of the orbit", "density": "density ground rest"}
 
 
 def principal(a):

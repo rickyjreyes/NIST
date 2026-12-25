@@ -26,7 +26,8 @@ OUT = CT / "results"
 CLASSES = [-1, 0, 1, 2, 3, 5, 8, 99], ["0", "1", "2", "3", "4-5", "6-8", "9+"]
 ATOMIC = ["HF total energy", "HF lines", "HF eigenvalue", "energy of the orbit", "Slater's rules", "hydrogen formula"]
 VERSIONS = GEOMETRY + [g + " all" for g in GEOMETRY]
-PLAIN = ["size of the orbit", MOMENTUM, MOMENTUM + " all"]  # the same orbit without curvature
+PLAIN = ["size of the orbit", "size of the orbit all", MOMENTUM, MOMENTUM + " all"]  # the same orbit without curvature
+CONVENTIONAL = ["HF total energy", "HF eigenvalue", "energy of the orbit", "size of the orbit", "size of the orbit all"]
 EVERY = VERSIONS + list(SENS) + PLAIN + ATOMIC
 FAR = 2.5  # ln E of an array is cut at this distance from the median of the ion
 
@@ -221,11 +222,13 @@ def group(tag):
 
 
 def added(v):
-    """What version v adds to Hartree-Fock, to the size of the orbit and to both."""
-    Q, d = ions(read()), 1000 if v in GEOMETRY else 300
+    """What version v adds to Hartree-Fock, to the size of the orbit, to both and to all conventional estimates."""
+    Q, d = ions(read()), 1000
     out = {"Hartree-Fock": beyond(Q, ["HF total energy"], v, d)}
     if v != "size of the orbit":
         out |= {"Hartree-Fock and orbit size": beyond(Q, ["HF total energy", "size of the orbit"], v, d), "orbit size": beyond(Q, ["size of the orbit"], v, d)}
+    if v in VERSIONS:
+        out |= {"all conventional estimates": beyond(Q, CONVENTIONAL, v, d)}
     return v, out
 
 
@@ -233,10 +236,10 @@ def main(workers):
     R = {}
     with ProcessPoolExecutor(workers) as ex:
         a = ex.map(group, ["survey", "later", "together", "observed wavelengths only"])
-        b = ex.map(added, [PRIMARY] + [g for g in VERSIONS if g != PRIMARY] + ["size of the orbit", "mean curvature", "energy of the orbit"])
+        b = ex.map(added, [PRIMARY] + [g for g in VERSIONS if g != PRIMARY] + ["size of the orbit", "size of the orbit all", "mean curvature", "energy of the orbit"])
         R |= dict(a)
         R["beyond"] = dict(b)
-    for k in ("Hartree-Fock", "Hartree-Fock and orbit size", "orbit size"):
+    for k in ("Hartree-Fock", "Hartree-Fock and orbit size", "orbit size", "all conventional estimates"):
         for v, p in zip(VERSIONS, holm([R["beyond"][v][k]["p"] for v in VERSIONS])):
             R["beyond"][v][k]["p_holm"] = float(p)
     OUT.mkdir(exist_ok=True)
