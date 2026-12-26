@@ -16,7 +16,7 @@ save = f.save
 J = lambda n: json.loads((RES / f"{n}.json").read_text())
 name = lambda s: s.replace("_", " ")
 unit = lambda y: y / np.nanmax(y)
-mol = lambda a, b: f"{a}{b}" if a != b else f"{a}₂"
+mol = lambda a, b: f"{a}₂" if a == b else f"{b}{a}" if b in "HD" and a in ("F", "Cl", "Br", "I") else f"{a}{b}"
 
 
 def table():
@@ -118,13 +118,13 @@ def examples():
     C, key = z["curves"].astype(float), list(z["molecule"])
     fig, axs = plt.subplots(1, 2, figsize=(12.6, 4.2), gridspec_kw=dict(wspace=.2))
     ax = axs[0]
-    g = I.sort_values("match_same").iloc[len(I) // 4]
-    h, d = g.hydride, "-".join("D" if q == "H" else q for q in g.hydride.split("-"))
+    g = I.sort_values("match_same").iloc[len(I) // 2]
+    h, d = g.hydride, "D-H" if g.hydride == "H-H" else g.hydride[:-1] + "D"
     i, j = key.index(h), key.index(d)
     c = M.scan(M.levels(*M.isotope(D.loc[i, M.C5].to_numpy(float), tuple(h.split("-")), tuple(d.split("-")))))[1]
-    ax.plot(KG, unit(C[i]), color=ORANGE, lw=1.6, label=f"{h.replace('-', '')}, measured")
-    ax.plot(KG, unit(C[j]), color=INK, lw=2.4, label=f"{d.replace('-', '')}, measured")
-    ax.plot(KG, unit(c.astype(float)), color=BLUE, lw=1.6, ls=(0, (3, 2)), label=f"{d.replace('-', '')}, from {h.replace('-', '')} and the masses")
+    ax.plot(KG, unit(C[i]), color=ORANGE, lw=1.6, label=f"{mol(*h.split('-'))}, measured")
+    ax.plot(KG, unit(C[j]), color=INK, lw=2.4, label=f"{mol(*d.split('-'))}, measured")
+    ax.plot(KG, unit(c.astype(float)), color=BLUE, lw=1.6, ls=(0, (3, 2)), label=f"{mol(*d.split('-'))}, from {mol(*h.split('-'))} and the masses")
     ax.set_title("Same bond, other mass: ω/B changes, k changes", loc="left", fontsize=10.5)
     ax = axs[1]
     fam = ["-".join("H" if q == "D" else q for q in s) for s in zip(D.a, D.b)]
@@ -137,12 +137,12 @@ def examples():
     ax.set_title(f"Energies differ by a factor {np.exp(abs(w[a] - w[b])):.1f}, ratio equal", loc="left", fontsize=10.5)
     for ax in axs:
         ax.set_xlim(3, 60)
-        ax.set_ylim(-.35, 1.45)
+        ax.set_ylim(-.05, 1.45)
         ax.set_xlabel("k")
         ax.set_ylabel("strength of the recurrence")
         ax.legend(frameon=False, fontsize=9.5, loc="upper right")
         grid(ax)
-    title(fig, "What moves a recurrence and what does not", "Left: the quarter of the hydride pairs with the larger changes, its middle member. Right: the pair with the largest difference in energy among those with ω/B equal to 2%.", 1.05)
+    title(fig, "What moves a recurrence and what does not", "Left: the pair in the middle of the ten when ordered by the size of the change. Right: the pair with the largest difference in energy among those with ω/B equal to 2%.", 1.05)
     save(fig, "fig4_examples")
 
 

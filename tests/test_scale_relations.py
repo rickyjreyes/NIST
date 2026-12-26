@@ -13,7 +13,6 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 SR = ROOT / "validation" / "scale_relations"
 sys.path.insert(0, str(SR)) if str(SR) not in sys.path else None
-opened = pytest.mark.skipif(not (SR / "constants.csv").exists(), reason="the measured constants have not been opened yet")
 J = lambda n: json.loads((SR / "results" / f"{n}.json").read_text())
 
 
@@ -32,8 +31,13 @@ def test_common_factor_changes_nothing():
     assert M.scan(M.levels(*(c * [2, 2, 1, 1, 1])))[0] != k
 
 
-def test_isotope_rule_is_the_mass_scaling_of_the_levels():
+MASS = {"H": 1.00782503207, "D": 2.01410177812, "Cl": 35.}.__getitem__  # the study takes them from pyscf, which these tests do not need
+
+
+def test_isotope_rule_is_the_mass_scaling_of_the_levels(monkeypatch):
     import sr_molecules as M
+    import sr_potential
+    monkeypatch.setattr(sr_potential, "mass", MASS)
     from sr_potential import reduced
     c, r = np.array([3000., 50., 10., .3, 5e-4]), np.sqrt(reduced("Cl", "H") / reduced("Cl", "D"))
     d = M.isotope(c, ("Cl", "H"), ("Cl", "D"))
@@ -52,7 +56,9 @@ def test_first_order_shift_of_a_peak():
     assert linear(l, q, d, k) == pytest.approx(K[P(l + d[q], K).argmax()] - k, abs=2e-3)
 
 
-def test_radial_equation_on_a_morse_potential():
+def test_radial_equation_on_a_morse_potential(monkeypatch):
+    import sr_potential
+    monkeypatch.setattr(sr_potential, "mass", MASS)
     from sr_potential import FINE, constants, reduced, solve, CM, BOHR, ME
     De, a, R0, mu = .17, 1.0, 2.4, reduced("Cl", "H")
     R = R0 * FINE
@@ -68,7 +74,6 @@ def test_frozen_files_are_unchanged():
         assert hashlib.sha256((SR / f).read_bytes()).hexdigest() == h, f
 
 
-@opened
 def test_predictions_were_committed_before_the_constants():
     if subprocess.run(["git", "rev-parse", "--is-shallow-repository"], cwd=ROOT, capture_output=True, text=True).stdout.strip() != "false":
         pytest.skip("needs the full history")
@@ -77,13 +82,11 @@ def test_predictions_were_committed_before_the_constants():
     assert json.loads((SR / "rule.json").read_text())["frozen"] < json.loads((SR / "manifest.json").read_text())["finished"]
 
 
-@opened
 def test_development_molecules_are_not_evaluated():
     D = pd.read_csv(SR / "molecules.csv", keep_default_na=False)
     assert not {("C", "O"), ("Cl", "H"), ("Cl", "D")} & set(zip(D.a, D.b))
 
 
-@opened
 def test_stored_results_follow_from_the_tables():
     D, o = pd.read_csv(SR / "molecules.csv", keep_default_na=False), J("molecules")
     e = o["endpoints"]
@@ -98,7 +101,28 @@ def test_stored_results_follow_from_the_tables():
     assert (P.match_transport - P.match_copy).mean() == pytest.approx(a["endpoints"]["A3 transported curve against unchanged curve"]["value"], abs=1e-3)
 
 
-@opened
+def test_constants_are_sane_and_flagged():
+    C = pd.read_csv(SR / "constants.csv", keep_default_na=False)
+    k = 4 * C.B ** 3 / C.omega ** 2
+    assert ((C.D / k).between(.5, 2)).all() and len(C) == J("molecules")["molecules"]
+
+
+def test_reader_keeps_small_digits_and_powers_of_ten():
+    from sr_read import number
+    assert number(" 15.<sub>3</sub>E-5")[0] == pytest.approx(15.3e-5)
+    assert number(' (0.223E-<sub>6</sub>) <a href="#Dia5">5</a>') == (pytest.approx(.223e-6), True)
+    assert np.isnan(number("&nbsp;")[0])
+
+
+def test_equal_ratio_means_equal_curve():
+    D, z = pd.read_csv(SR / "molecules.csv", keep_default_na=False), np.load(SR / "molecules.npz")
+    key, c = list(z["molecule"]), z["curves"].astype(float)
+    a, b = key.index("C-C"), key.index("Na-Na")
+    w, r = D.omega.astype(float), D.ratio.astype(float)
+    ok = np.isfinite(c[a]) & np.isfinite(c[b])
+    assert w[a] / w[b] > 11 and abs(np.log(r[a] / r[b])) < .02 and np.corrcoef(c[a][ok], c[b][ok])[0, 1] > .95
+
+
 def test_curves_repeat_from_the_constants():
     import sr_molecules as M
     D, z = pd.read_csv(SR / "molecules.csv", keep_default_na=False), np.load(SR / "molecules.npz")

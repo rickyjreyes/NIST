@@ -23,6 +23,6 @@ if __name__ == "__main__":
     k = 4 * C.B ** 3 / C.omega ** 2
     bad = C.D > 100 * k
     C.loc[bad, "D"] = k[bad]
-    C["D_not_given"] = np.isclose(C.D, k, rtol=1e-9)
+    C["D_not_given"] = np.isclose(C.D, k, rtol=1e-9, atol=0)
     C.to_csv(SR / "constants.csv", index=False)
     print("D without its power of ten:", (C.a + C.b)[bad].tolist())

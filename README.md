@@ -191,6 +191,19 @@ Paper-style account: [`MANUSCRIPT.md`](validation/collective_closure/MANUSCRIPT.
 ([historical PDF; pre-clarification wording](validation/collective_closure/MANUSCRIPT.pdf)). The tested models and endpoints that did not pass:
 [`NEGATIVE_RESULTS.md`](validation/collective_closure/NEGATIVE_RESULTS.md).
 
+## How different scales are related
+
+[`validation/scale_relations/REPORT.md`](validation/scale_relations/REPORT.md) asks the question of
+[`RESEARCH_SCOPE.md`](RESEARCH_SCOPE.md): not whether k is equal, but whether one relation explains why it differs.
+
+- **Molecules, frozen in advance:** one number, the ratio of vibration to rotation (ω/B), orders the recurrence curves of
+  102 molecules; the size of the energies does not. C₂ and Na₂ differ by a factor 11.7 in energy, have equal ω/B and the
+  same curve. Seven of eight endpoints passed.
+- **Atoms, examined data:** the relation predicts how a recurrence moves from ion to ion, peak by peak. One stretch factor
+  for a whole curve fails.
+- **The inputs are conventional quantum mechanics.** Nothing here is specific to WCT, and no new law is shown.
+- **Between atoms, black holes, CMS and LHCb** no transformation has been derived. That is unresolved, not disproved.
+
 ## Repository layout
 
 ```
@@ -222,6 +235,7 @@ validation/                                   # start with the REPORT.md of each
   curvature_torsion/                          # curvature-torsion operator on electron orbits
   physical_closure/                           # scale-winding relation and transition groups, all NIST lists, blind test
   collective_closure/                         # atoms, black holes, particle spectra: collective law, reserved data, GWTC-7
+  scale_relations/                            # why scales differ: molecules (frozen test), ions, what is missing between domains
   expanded_spectra/  atomic_signatures/  configuration_selection/   # earlier studies
 ```
 

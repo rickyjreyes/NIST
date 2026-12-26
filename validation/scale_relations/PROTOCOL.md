@@ -115,3 +115,11 @@ M1 to M7 passed would mean: one relation explains the different k of these molec
 Success is therefore evidence for the relation between scales as a description, with inputs from ordinary physics. It cannot be evidence for a new law. The nulls exchange molecules, so every molecule keeps the integer structure that all rotators share; only what is specific to a molecule counts.
 
 **Power** (`sr_power.py`, simulated constants, before the data): in `results/power.json`.
+
+---
+
+## Notes after Part B
+
+* Freeze pushed in `41e3e6b`, constants read in `3d60b3f`, evaluated once.
+* The frozen reader dropped digits in small print and with them some powers of ten. `sr_read.py` replaces it, written before any k was calculated from the constants. The evaluation code is unchanged.
+* Checks made after the result are in `sr_after.py` and marked as such in the report.
