@@ -65,8 +65,14 @@ def curve(a, b):
             for i, c in enumerate(COARSE):
                 e[i], d = energy(a, b, R0 * c, spin, d)
             i = int(np.nanargmin(e))
+            if i == 0:  # very short bond (N2)
+                c = np.array([.58, .66])
+                e = np.r_[[energy(a, b, R0 * q, spin)[0] for q in c], e]
+                x, i = np.r_[c, COARSE], int(np.nanargmin(e))
+            else:
+                x = COARSE
             if 0 < i < len(e) - 1 and np.isfinite(e[i - 1:i + 2]).all():
-                p = np.polyfit(np.log(COARSE[i - 1:i + 2]), e[i - 1:i + 2], 2)
+                p = np.polyfit(np.log(x[i - 1:i + 2]), e[i - 1:i + 2], 2)
                 m = (float(np.polyval(p, -p[1] / 2 / p[0])), spin, float(R0 * np.exp(-p[1] / 2 / p[0])))
                 best = min(best, m) if best else m
         except Exception as x:
