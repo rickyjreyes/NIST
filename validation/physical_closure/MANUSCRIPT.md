@@ -1,8 +1,6 @@
 # Can atomic transition groups realize the scale–winding relation? Physical inputs, limits and a blind test across the NIST database
 
-> **Reading note, 25 December 2026.** The single pair for a whole spectrum is an auxiliary hypothesis. See [`HYPOTHESES.md`](../HYPOTHESES.md).
-
-*Draft. Authors, affiliations and acknowledgements to be added. Not submitted or deposited anywhere.*
+*Draft. Authors, affiliations and acknowledgements to be added. Not submitted or deposited anywhere. Interpretation clarified 25 December 2026; see [RESEARCH_SCOPE.md](../../RESEARCH_SCOPE.md). The rendered PDF is historical. Frozen results are unchanged.*
 
 ## Abstract
 
@@ -194,7 +192,7 @@ For neutral atoms this closed form gives no more than chance with calculated ene
 | (n<sub>i</sub>/n<sub>j</sub>) ln q<sub>j</sub>/ln q<sub>i</sub> | 0.22 | 0.002 | 2.8% | 2.3% |
 | all groups | 0.29 | 0.00005 | 7.8% | 2.3% |
 
-Only the last line survives the correction for all tests. The simple formula for fundamentals has no connection with the measured ratios. The integer brings a weak one, all groups a clearer one. The full table is in `results/ratios.json`.
+Only the last line survives the correction for all tests. The simple fundamental predictor using selected group ratios has no demonstrated connection with the measured ratios. The algebraic identity holds when the recurrence ratios are defined from the observed frequencies themselves. The integer brings a weak one, all groups a clearer one. The full table is in `results/ratios.json`.
 
 ### 4.6 No progression
 
@@ -202,7 +200,7 @@ A recurrence in the strict sense needs three or more groups at equal steps in ln
 
 ### 4.7 Dilation, harmonics and families
 
-**Dilation.** In ions with one electron all energies grow as Z². Ten ions from Z = 18 to 36 with the same 45 groups have curves that correlate by 0.95, ten others from 16 to 39 with 43 groups by 0.94, seven from 6 to 15 with 53 groups by 0.99, although their energies differ by factors of 4 to 6. This is λ(aγ) = a⁻²λ(γ) seen in nature. Even here the highest peak jumps between k = 32, 48 and 65, since the peaks are nearly equal.
+**Dilation.** In ions with one electron all energies grow as Z². Ten ions from Z = 18 to 36 with the same 45 groups have curves that correlate by 0.95, ten others from 16 to 39 with 43 groups by 0.94, seven from 6 to 15 with 53 groups by 0.99, although their energies differ by factors of 4 to 6. This is a conventional approximate Coulomb energy scaling example of the mathematical invariance under common multiplicative scaling; it is not an empirical identification of the curvature–torsion operator with the atomic Hamiltonian. Even here the highest peak jumps between k = 32, 48 and 65, since the peaks are nearly equal.
 
 ![Isoelectronic sequences](figures/fig4_sequences.png)
 
@@ -303,7 +301,7 @@ Two questions were asked after the result was known.
 | without spin–orbit coupling | 10.8% | 0.29 |
 | every group collapsed to its mean energies | 6.8% | 0.18 |
 
-Ratios of mean energies carry only a part of the information. The splitting inside the groups, much of it from spin–orbit coupling, is needed for the frequency. The scale–winding relation has no place for it.
+Ratios of mean energies carry only a part of the information. The splitting inside the groups, much of it from spin–orbit coupling, is needed for the frequency. The tested single-pair predictor omits it.
 
 **How strong is the failure of one ratio?** With 74 ions the test would have found a rate of 10% in about three of four cases, but a rate of 5.8%, as on the examined ions, only in about one of four. A weak effect of that size is not excluded. It would be right for one ion in seventeen.
 
@@ -311,7 +309,7 @@ Ratios of mean energies carry only a part of the information. The splitting insi
 
 **Do transition groups realize the scale–winding relation?** Every term of the relation has an independent counterpart. The ratio is the ratio of the mean energies of two groups, the integer counts turns of phase and follows from the widths, the scale is any common factor of the energies, and the exponent is a convention. In an ion with two narrow groups all of this can be seen directly. That is a physical realization, and it is ordinary interference of two groups of lines.
 
-**Does it predict the characteristic frequency?** In the form of one ratio and one integer it does not, even with measured energies. An atom has many ratios. Their common effect, equation (6), predicts the frequency of new ions five times as often as chance and fails for three ions out of four. The reasons can be named: structure inside the groups, on which more than half of the hits depend; errors of the energies, δk/k = ε/ln q, which matter most in neutral atoms and at large k; competition of nearly equal peaks; and the choice of lines in the catalogue.
+**Does the tested physical assignment predict the characteristic frequency?** The specified one-ratio, one-integer rule does not predict it reliably, even with measured energies. An atom has many ratios. Their common effect, equation (6), predicts the frequency of new ions five times as often as chance and fails for three ions out of four. The reasons can be named: structure inside the groups, on which more than half of the hits depend; errors of the energies, δk/k = ε/ln q, which matter most in neutral atoms and at large k; competition of nearly equal peaks; and the choice of lines in the catalogue.
 
 **What selects?** The manuscript shows that one regular loop cannot give an infinite progression and asks for a selection rule. In atoms electron configurations and the rule Δl = ±1 select. They do not select a progression, though. The groups lie as irregularly in ln E as random ones.
 

@@ -107,10 +107,10 @@ def test_curves_repeat_from_the_constants():
         assert k == pytest.approx(float(D.k[i]), rel=1e-3) and np.allclose(c, z["curves"][i], atol=5e-3, equal_nan=True)
 
 
-def test_texts_keep_claims_and_auxiliary_hypotheses_apart():
-    t = (SR.parent / "HYPOTHESES.md").read_text()
-    a, b = t.split("## Auxiliary hypotheses")
-    assert "30.99" not in a.split("## The author's claims")[1].split("\n\n")[1] and "30.99248" in b
-    for f in [SR.parent / "HYPOTHESES.md", *sorted(SR.glob("*.md"))]:
-        for q in re.findall(r"\]\(([^)#]+)\)", f.read_text()):
+def test_texts_follow_the_research_scope():
+    for f in sorted(SR.glob("*.md")):
+        t = f.read_text()
+        for q in re.findall(r"\]\(([^)#]+)\)", t):
             assert q.startswith("http") or (f.parent / q).exists(), (f.name, q)
+        if f.name != "DERIVATION.md":
+            assert "RESEARCH_SCOPE.md" in t, f.name

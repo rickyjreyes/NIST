@@ -1,6 +1,6 @@
 # Recurrence frequencies of atomic line lists are interference frequencies of transition arrays: derivation and a prospective test
 
-> **Reading note, 25 December 2026.** The WCT statements compared here are auxiliary choices of this study. See [`HYPOTHESES.md`](../HYPOTHESES.md).
+> **Reading note, 25 December 2026.** The WCT statements compared here are auxiliary choices of this study. See [`RESEARCH_SCOPE.md`](../../RESEARCH_SCOPE.md).
 
 *Draft. Authors, affiliations and acknowledgements to be added. Not submitted or deposited anywhere.*
 

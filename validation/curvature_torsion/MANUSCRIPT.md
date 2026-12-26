@@ -1,6 +1,6 @@
 # Does the geometry of electron orbits set the recurrence frequency of atomic spectra? Derivation and prospective test of a curvature–torsion operator
 
-> **Reading note, 25 December 2026.** Electron orbits as the curves of the operator are an assumption of this study. See [`HYPOTHESES.md`](../HYPOTHESES.md).
+> **Reading note, 25 December 2026.** Electron orbits as the curves of the operator are an assumption of this study. See [`RESEARCH_SCOPE.md`](../../RESEARCH_SCOPE.md).
 
 *Draft. Authors, affiliations and acknowledgements to be added. Not submitted or deposited anywhere.*
 

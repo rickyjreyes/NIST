@@ -1,6 +1,6 @@
 # Does electronic configuration select the frequency?
 
-> **Reading note, 25 December 2026.** A shared or a constant frequency is an auxiliary hypothesis, not a claim of the author of WCT. See [`HYPOTHESES.md`](../HYPOTHESES.md). Numbers are unchanged.
+> **Reading note, 25 December 2026.** A shared or a constant frequency is an auxiliary hypothesis, not a claim of the author of WCT. See [`RESEARCH_SCOPE.md`](../../RESEARCH_SCOPE.md). Numbers are unchanged.
 
 **Outcome: `NO_CONFIGURATION_DEPENDENCE`** (first rule of `PROTOCOL.md` section 8 that applies).
 

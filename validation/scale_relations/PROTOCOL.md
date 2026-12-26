@@ -1,5 +1,7 @@
 # How the scale of one system follows from the scale of another: protocol
 
+Scope: [`RESEARCH_SCOPE.md`](../../RESEARCH_SCOPE.md) (author's clarification of 25 December 2026).
+
 Committed before any comparison of this study was calculated.
 
 **Question.** Different systems have different k. Does k<sub>i,n</sub> = 2πn/|β<sub>i</sub> ln(λ<sub>i,2</sub>/λ<sub>i,1</sub>)| predict *how they differ*, and what stays the same? No target frequency is used, no common frequency is assumed.
@@ -97,3 +99,19 @@ when the pairs that carry the peak are in phase, kΔ_ab = 2πn_ab. This is the s
 M1 to M7 passed would mean: one relation explains the different k of these molecules, with ω/B as the governing number and invariance under a common factor. This is conventional molecular physics written as a scale relation. It would not show that a curvature–torsion operator is at work, and no such claim will be made.
 
 **Not used.** The calculated line lists of ExoMol were considered. Only their index was opened. They are calculated from common potentials, so agreement between isotopologues would be partly built in.
+
+**Class and source of every map** (added when `RESEARCH_SCOPE.md` arrived; still before any constant was read).
+
+| Map | Class | Source | Valid for |
+|---|---|---|---|
+| Common factor: k stays | mathematical identity; WCT Theorem 2 is the case of a loop | author's manuscript, 24 December 2026 | any list |
+| One-pair rule k<sub>j</sub>/k<sub>i</sub> = ln q<sub>i</sub>/ln q<sub>j</sub>, stretched over a whole curve (A1, A2) | exploratory restriction, introduced here, failed | this study | – |
+| Shift of one peak | mathematical, first order | [`DERIVATION.md`](DERIVATION.md) | shifts below the distance of peaks |
+| *isotope* | conventional mechanism: nuclei move in one potential that does not depend on their mass | J. L. Dunham, Phys. Rev. 41, 721 (1932); G. Herzberg, Spectra of Diatomic Molecules (1950) | small v and N |
+| *direct*, *neighbour* | conventional mechanism, calculated | density functional theory | ground states with one minimum |
+| *one number* ω/B | conventional mechanism, leading order | harmonic oscillator and rigid rotor | small v and N |
+| WCT-specific deduction | **none available for molecules or atoms** | – | – |
+
+Success is therefore evidence for the relation between scales as a description, with inputs from ordinary physics. It cannot be evidence for a new law. The nulls exchange molecules, so every molecule keeps the integer structure that all rotators share; only what is specific to a molecule counts.
+
+**Power** (`sr_power.py`, simulated constants, before the data): in `results/power.json`.

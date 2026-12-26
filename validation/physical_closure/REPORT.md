@@ -1,14 +1,14 @@
 # Do transition groups realize the scale–winding relation? Result
 
-> **Reading note, 25 December 2026.** That one ratio and one integer give the k of a whole spectrum is an auxiliary hypothesis; the author's relation speaks about one periodic component. How the k of two ions are related is tested in [`scale_relations`](../scale_relations/REPORT.md). See [`HYPOTHESES.md`](../HYPOTHESES.md). Numbers are unchanged.
-
 The relation from the manuscript *Scale-Invariant Spectral Geometry of Curvature–Torsion Confinement* (24 December 2026) is
 
     k = 2π n / |β ln(λ₂/λ₁)|
 
-**Partly. The relation has a real counterpart in atoms, but one ratio and one integer do not predict the frequency of a spectrum.**
+**Partly. Pairwise phase closure has a mathematical counterpart in atoms, but the specific one-ratio, one-integer selection rule did not predict the dominant frequency reliably.**
 
-* **The counterpart.** An atom's lines fall into groups, one for each pair of electron configurations. Two groups with mean energies E₁ and E₂ interfere, and the peaks of the scan lie at k = 2πn / ln(E₂/E₁). That is the relation, with β ln(λ₂/λ₁) = ln(E₂/E₁).
+Scope: see [RESEARCH_SCOPE.md](../../RESEARCH_SCOPE.md). The frozen single-pair model is an auxiliary physical hypothesis, not a necessary consequence of the author's variable-scale framework.
+
+* **The counterpart.** An atom's lines fall into groups, one for each pair of electron configurations. For two narrow symmetric groups with mean energies E₁ and E₂, pairwise phase closure occurs at k = 2πn / |ln(E₂/E₁)|. Actual spectral maxima also depend on the group shapes, background, weights and other groups. The relation gives the phase condition, with β ln(λ₂/λ₁) = ln(E₂/E₁) for that observable assignment.
 * **One ratio, one integer: failed.** On 74 ions whose frequency nobody had calculated, 4.1% were right within 3%. Chance gives 3.1%.
 * **All ratios of an ion together: passed.** 23.0% right, chance 4.6%. The predicted curves correlate with the measured ones by 0.49, chance 0.02.
 * **Not across the periodic table.** The rule fixed in advance asked for half of the ions. Three out of four are missed.
@@ -22,13 +22,13 @@ Everything that works here follows from ordinary atomic structure.
 | Which integer n? | Whole turns of phase between the two groups. Their widths select it. It is not a winding number of an orbit | 2 |
 | Which selection rule? | Electron configurations and Δl = ±1 | 2 |
 | Is there a progression E, qE, q²E …? | No. The groups lie as irregularly as random ones (514 spectra, p = 0.78) | 3 |
-| Does α = ln q<sub>j</sub>/ln q<sub>i</sub> hold between ions? | No (correlation 0.04, p = 0.30). With all groups weakly (0.29, p = 0.00005) | 3 |
+| Do the selected group ratios predict α = k<sub>i</sub>/k<sub>j</sub>? | No (correlation 0.04, p = 0.30). With all groups weakly (0.29, p = 0.00005). The ratio identity itself holds for q defined from observed k. | 3 |
 | Do spectra fall into families of one form? | No. The largest families are as large as in catalogues without a wave. Only ions with equal electron numbers are alike | 4 |
 | Is k a property of the atom? | Only in part. Only a quarter of the steady lists keep k when all allowed lines are used | 5 |
 
 *Chance* means that whole isoelectronic sequences exchange their predictions.
 
-The derivation is in [`MANUSCRIPT.md`](MANUSCRIPT.md) ([PDF](MANUSCRIPT.pdf)), the rules in [`PROTOCOL.md`](PROTOCOL.md). Sections 2 to 5 use lists examined before: they describe, after the fact. Section 1 is the blind test.
+The derivation is in [`MANUSCRIPT.md`](MANUSCRIPT.md) ([historical PDF; pre-clarification wording](MANUSCRIPT.pdf)), the rules in [`PROTOCOL.md`](PROTOCOL.md). Sections 2 to 5 use lists examined before: they describe, after the fact. Section 1 is the blind test.
 
 ## 1. The blind test
 
@@ -53,7 +53,7 @@ The derivation is in [`MANUSCRIPT.md`](MANUSCRIPT.md) ([PDF](MANUSCRIPT.pdf)), t
 
 **Asked after the result was known** (`pc_after.py`):
 
-* Without spin–orbit coupling the hit rate falls from 23.0% to 10.8%, and with every group collapsed to its mean energy to 6.8%. The structure inside the groups matters as much as the ratios between them, and the relation has no place for it.
+* Without spin–orbit coupling the hit rate falls from 23.0% to 10.8%, and with every group collapsed to its mean energy to 6.8%. The structure inside the groups matters as much as the ratios between them, and the simple selected-pair predictor omits it.
 * One ratio with one integer does not even give one of the four highest peaks more often than chance (10.8% against 8.9%, p = 0.34). On the examined lists it had seemed so (18.7% against 9.0%).
 
 `pc_check.py` repeats the test with other code: same lines in all 71 ions it can read, 23.9% against 4.1% for all lines, 4.2% against 2.2% for one ratio. With its slightly different background 37% of the ions get another highest peak. Many spectra have several peaks of nearly the same height.
@@ -105,7 +105,7 @@ All 325,221 pairs were compared, and the whole chain from the scan to the famili
 
 (Families: average likeness above 0.5. The range is one standard deviation between catalogues.)
 
-* **No common form.** The largest families are as large as without a wave, and the harmonics look the same. Their phase ψ₂ gathers around zero, but it does so without a wave too.
+* **No general common form established by these tests.** The largest families are as large as without a wave, and the harmonics look the same. Their phase ψ₂ gathers around zero, but it does so without a wave too.
 * **Ions with equal electron numbers are alike.** This goes clearly beyond the null. It is what an equal shell structure gives.
 * **The largest density families are mostly lithium-like ions.** Of the 58 lists in the four largest, 47 have three electrons, and 40 contain exactly the same 26 transitions.
 * **Templates:** the mean of the other ions with equal electron number predicts a withheld ion better than a foreign mean (0.26 against 0.12 for the curve). The likeness is real but small.
