@@ -50,6 +50,7 @@ The first two are mathematics and hold for any list of positive numbers. The thi
 * **Within one class** (hydrides, oxides, fluorides, equal atoms) the exchange is stricter. Chance rises to 0.83 for curves and 48% for k. The predictions stay above it (0.93 and 75%, p = 0.00005). For ω/B alone it is close: 60% against 50%, p = 0.004.
 * **ω/B is the best single number:** the nearest molecule in ω/B matches with 0.92, in reduced mass 0.88, in B 0.86, in ω 0.72.
 * **Equal ratio, different energy** (50 pairs, factor 1.9 in the median): match 0.92, same k in 66%. **Equal energy, different ratio** (73 pairs, factor 2.9): 0.62 and 15%.
+* **Second calculation with separate code** ([`sr_check.py`](sr_check.py), plain Fourier power): curves 0.95 against 0.61 exchanged, k within 3% in 91% against 40%. From ω/B alone 0.89 against 0.59, and 72% against 40%.
 * **Misses** are mostly jumps between two peaks of nearly equal height, such as 27.9 and 45.2. H₂ and HD are real failures (match 0.53 and 0.28).
 
 ## 3. Atoms: from one ion to the next
@@ -128,7 +129,7 @@ One could always choose ln q<sub>i</sub>/ln q<sub>j</sub> = k<sub>j</sub>/k<sub>
 python sr_atoms.py pairs; python sr_atoms.py; python sr_peak.py; python sr_fair.py; python sr_between.py
 python sr_potential.py                      # about an hour and a half
 python sr_molecules.py freeze|fetch         # done once
-python sr_read.py; python sr_molecules.py evaluate; python sr_after.py; python sr_figures.py
+python sr_read.py; python sr_molecules.py evaluate; python sr_after.py; python sr_check.py; python sr_figures.py
 python -m pytest tests/test_scale_relations.py
 ```
 
