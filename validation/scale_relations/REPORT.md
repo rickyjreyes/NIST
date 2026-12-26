@@ -118,7 +118,7 @@ One could always choose ln q<sub>i</sub>/ln q<sub>j</sub> = k<sub>j</sub>/k<sub>
 
 * **The molecular lists are built** from measured constants (v up to 3, N up to 10). They are not lists of observed lines. Splitting by electron spin is left out.
 * **Some deuteride constants may have been derived from the hydride** by the authors of the tables. M1 and M2 would then be partly built in. The pages do not say so for each number.
-* **A reading error was found before any k was calculated:** the frozen reader lost powers of ten in D for six molecules. `sr_read.py` corrects it. For CaH, CsH and GeF the page itself lacks the power of ten, and the frozen rule for a missing D was used.
+* **A reading error was found before any k was calculated:** the frozen reader dropped digits in small print, and with them the power of ten in D for KH, RbF and PbO. `sr_read.py` corrects it. For CaH, CsH and GeF the page itself lacks the power of ten, and the frozen rule for a missing D was used.
 * **The calculation was repaired once before freezing:** N₂, CaO, SrO, CsO and BaO needed a scan from shorter bonds. The planned list was shortened for computing time.
 * **Power** ([`results/power.json`](results/power.json)): M3 to M6 would pass even if all constants were off by 30%, so passing does not show precision. With exchanged molecules one of 30 simulated tests exceeded 2.6σ.
 * The first download started by mistake before the freeze was public. It was stopped, the pages were deleted unread, and the download was repeated after the push.
