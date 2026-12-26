@@ -1,0 +1,263 @@
+{
+ "exchange within a class": {
+  "direct curve": {
+   "value": 0.9254277500730284,
+   "chance": 0.8330037832276889,
+   "p": 4.999750012499375e-05
+  },
+  "direct k within 3%": {
+   "value": 0.7549019607843137,
+   "chance": 0.4750514705882353,
+   "p": 4.999750012499375e-05
+  },
+  "one number, curve": {
+   "value": 0.8335069245462181,
+   "chance": 0.7903518082373188,
+   "p": 4.999750012499375e-05
+  },
+  "one number, k within 3%": {
+   "value": 0.5980392156862745,
+   "chance": 0.5016073529411764,
+   "p": 0.003649817509124544
+  }
+ },
+ "by class": {
+  "equal atoms": {
+   "molecules": 12,
+   "direct": 0.8956566569379917,
+   "direct_k": 0.6666666666666666,
+   "one": 0.8781646111115963,
+   "one_k": 0.5833333333333334,
+   "ratio_low": 522.46373,
+   "ratio_high": 2571.5368
+  },
+  "fluoride": {
+   "molecules": 27,
+   "direct": 0.9653446246651696,
+   "direct_k": 0.8148148148148148,
+   "one": 0.8979336670871859,
+   "one_k": 0.7037037037037037,
+   "ratio_low": 676.70311,
+   "ratio_high": 2259.3257
+  },
+  "hydride": {
+   "molecules": 40,
+   "direct": 0.9239453430470487,
+   "direct_k": 0.7,
+   "one": 0.7554149216117029,
+   "one_k": 0.45,
+   "ratio_low": 72.325325,
+   "ratio_high": 503.96848
+  },
+  "oxide": {
+   "molecules": 23,
+   "direct": 0.8966796537544114,
+   "direct_k": 0.8260869565217391,
+   "one": 0.870388047589259,
+   "one_k": 0.7391304347826086,
+   "ratio_low": 708.40266,
+   "ratio_high": 2346.1987
+  }
+ },
+ "match with the molecule nearest in": {
+  "omega / B": 0.9202319752120961,
+  "omega": 0.7206377856112687,
+  "B": 0.8582475786504254,
+  "reduced mass": 0.8843248323673963
+ },
+ "omega / B against": {
+  "B": {
+   "n": 102,
+   "value": 0.06198439656167049,
+   "low": 0.04334235511689634,
+   "high": 0.08108607768139849,
+   "p": 4.999750012499375e-05
+  },
+  "reduced mass": {
+   "n": 102,
+   "value": 0.035907142844700105,
+   "low": 0.021352349748851588,
+   "high": 0.04981735149690852,
+   "p": 4.999750012499375e-05
+  }
+ },
+ "equal ratio, energies differ by more than 1.5": {
+  "pairs": 50,
+  "median_energy_factor": 1.907907057946391,
+  "match": 0.9246056074718463,
+  "same_k": 0.66
+ },
+ "equal energy, ratios differ by more than 1.5": {
+  "pairs": 73,
+  "median_ratio_factor": 2.8551696124965393,
+  "match": 0.6206099918470476,
+  "same_k": 0.1506849315068493
+ },
+ "k at a whole number of turns per factor 2": {
+  "share": 0.7352941176470589,
+  "which": {
+   "2": 3,
+   "3": 28,
+   "5": 44
+  },
+  "by_class": {
+   "equal atoms": 0.9166666666666666,
+   "fluoride": 0.9629629629629629,
+   "hydride": 0.375,
+   "oxide": 1.0
+  },
+  "share_expected_for_even_spread": 0.217577496510156
+ },
+ "direct misses": [
+  {
+   "molecule": "Li-D",
+   "k": 27.318127,
+   "predicted": 16.851741,
+   "match": 0.9924743421547358
+  },
+  {
+   "molecule": "C-D",
+   "k": 16.72449,
+   "predicted": 26.904562,
+   "match": 0.8832879413957114
+  },
+  {
+   "molecule": "F-H",
+   "k": 17.77431,
+   "predicted": 10.457383,
+   "match": 0.7838909568462974
+  },
+  {
+   "molecule": "Na-D",
+   "k": 26.872749,
+   "predicted": 17.233493,
+   "match": 0.8738378578587912
+  },
+  {
+   "molecule": "S-H",
+   "k": 16.406363,
+   "predicted": 28.018007,
+   "match": 0.9675353313779044
+  },
+  {
+   "molecule": "Zn-H",
+   "k": 17.265306,
+   "predicted": 71.251501,
+   "match": 0.7558155279250227
+  },
+  {
+   "molecule": "Ge-H",
+   "k": 16.72449,
+   "predicted": 17.742497,
+   "match": 0.9250727884677071
+  },
+  {
+   "molecule": "Rb-H",
+   "k": 17.456182,
+   "predicted": 27.34994,
+   "match": 0.9178915395648174
+  },
+  {
+   "molecule": "Sr-H",
+   "k": 17.265306,
+   "predicted": 27.254502,
+   "match": 0.8719656238617625
+  },
+  {
+   "molecule": "Pb-H",
+   "k": 27.445378,
+   "predicted": 17.297119,
+   "match": 0.8936499379153845
+  },
+  {
+   "molecule": "N-O",
+   "k": 45.833133,
+   "predicted": 27.69988,
+   "match": 0.8760995198635463
+  },
+  {
+   "molecule": "Mg-O",
+   "k": 27.954382,
+   "predicted": 45.896759,
+   "match": 0.8849306500630397
+  },
+  {
+   "molecule": "Cl-O",
+   "k": 27.954382,
+   "predicted": 46.151261,
+   "match": 0.9097146698851196
+  },
+  {
+   "molecule": "Cu-O",
+   "k": 45.960384,
+   "predicted": 27.858944,
+   "match": 0.856190076111237
+  },
+  {
+   "molecule": "Be-F",
+   "k": 45.833133,
+   "predicted": 28.177071,
+   "match": 0.9998813970964129
+  },
+  {
+   "molecule": "Mg-F",
+   "k": 27.954382,
+   "predicted": 45.228691,
+   "match": 0.9974993115271938
+  },
+  {
+   "molecule": "Al-F",
+   "k": 27.668067,
+   "predicted": 45.960384,
+   "match": 0.9060363568351375
+  },
+  {
+   "molecule": "Cu-F",
+   "k": 27.159064,
+   "predicted": 46.151261,
+   "match": 0.8588260278695415
+  },
+  {
+   "molecule": "I-F",
+   "k": 27.890756,
+   "predicted": 45.705882,
+   "match": 0.963104665661142
+  },
+  {
+   "molecule": "H-H",
+   "k": 76.882353,
+   "predicted": 29.704082,
+   "match": 0.5349050642161721
+  },
+  {
+   "molecule": "D-H",
+   "k": 18.346939,
+   "predicted": 30.785714,
+   "match": 0.2803643810316135
+  },
+  {
+   "molecule": "Li-Li",
+   "k": 28.336134,
+   "predicted": 27.127251,
+   "match": 0.9399836740624976
+  },
+  {
+   "molecule": "O-O",
+   "k": 27.922569,
+   "predicted": 45.642257,
+   "match": 0.8416790894416329
+  },
+  {
+   "molecule": "Al-Al",
+   "k": 45.705882,
+   "predicted": 27.159064,
+   "match": 0.8660908233306471
+  },
+  {
+   "molecule": "Si-Si",
+   "k": 45.992197,
+   "predicted": 27.286315,
+   "match": 0.5112179155435428
+  }
+ ]
+}

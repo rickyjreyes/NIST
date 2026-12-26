@@ -1,0 +1,10 @@
+{
+ "lists": 807,
+ "same_k": 807,
+ "with_divergence": 21,
+ "diverged_points": 932,
+ "points": 1844082,
+ "diverged_and_other_k": [],
+ "other_k": [],
+ "median_largest_difference": 4.460511750224032e-05
+}

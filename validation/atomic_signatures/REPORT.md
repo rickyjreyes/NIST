@@ -1,5 +1,7 @@
 # Do atomic spectra carry their own log-periodic signatures, and are they harmonically related?
 
+> **Reading note, 25 December 2026.** "One frequency 30.99 in every atom" and "one stable frequency per atom" are auxiliary hypotheses, not claims of the author of WCT. See [`RESEARCH_SCOPE.md`](../../RESEARCH_SCOPE.md). Numbers are unchanged.
+
 79 NIST spectra, H to U. Rules: [PROTOCOL.md](PROTOCOL.md) and [PROTOCOL_HARMONICS.md](PROTOCOL_HARMONICS.md), both committed before the
 statistics they govern. Corrections: [CORRECTIONS.md](CORRECTIONS.md). All numbers per spectrum: [inventory.csv](inventory.csv).
 

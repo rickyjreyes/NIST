@@ -1,0 +1,1006 @@
+{
+ "frozen": "2026-12-25T19:06:33+00:00",
+ "ions": [
+  {
+   "ion": "Th_LXXXIX",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "W_VI",
+   "levels": 15,
+   "list": "too small"
+  },
+  {
+   "ion": "W_XXXIII",
+   "levels": 38,
+   "list": "too small"
+  },
+  {
+   "ion": "W_XXXV",
+   "levels": 35,
+   "list": "too small"
+  },
+  {
+   "ion": "W_XXXVI",
+   "levels": 20,
+   "list": "too small"
+  },
+  {
+   "ion": "W_XL",
+   "levels": 16,
+   "list": "too small"
+  },
+  {
+   "ion": "W_XLI",
+   "levels": 22,
+   "list": "too small"
+  },
+  {
+   "ion": "W_XLII",
+   "levels": 18,
+   "list": "too small"
+  },
+  {
+   "ion": "W_XLIV",
+   "levels": 27,
+   "list": "too small"
+  },
+  {
+   "ion": "W_LI",
+   "levels": 16,
+   "list": "too small"
+  },
+  {
+   "ion": "W_LII",
+   "levels": 16,
+   "list": "too small"
+  },
+  {
+   "ion": "W_LIII",
+   "levels": 20,
+   "list": "too small"
+  },
+  {
+   "ion": "W_LIV",
+   "levels": 17,
+   "list": "too small"
+  },
+  {
+   "ion": "W_LVIII",
+   "levels": 22,
+   "list": "too small"
+  },
+  {
+   "ion": "W_LIX",
+   "levels": 45,
+   "list": "too small"
+  },
+  {
+   "ion": "W_LX",
+   "levels": 26,
+   "list": "too small"
+  },
+  {
+   "ion": "W_LXI",
+   "levels": 18,
+   "list": "too small"
+  },
+  {
+   "ion": "W_LXIV",
+   "levels": 18,
+   "list": "too small"
+  },
+  {
+   "ion": "W_LXXIII",
+   "levels": 39,
+   "list": "too small"
+  },
+  {
+   "ion": "Hf_LXXI",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Cu_XII",
+   "levels": 28,
+   "list": "too small"
+  },
+  {
+   "ion": "Cu_XIV",
+   "levels": 18,
+   "list": "too small"
+  },
+  {
+   "ion": "Cu_XV",
+   "levels": 21,
+   "list": "too small"
+  },
+  {
+   "ion": "Cu_XXVI",
+   "levels": 17,
+   "list": "too small"
+  },
+  {
+   "ion": "Pt_LXXVII",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Cs_XXVIII",
+   "levels": 18,
+   "list": "too small"
+  },
+  {
+   "ion": "Cs_XXX",
+   "levels": 22,
+   "list": "none"
+  },
+  {
+   "ion": "Cs_XLV",
+   "levels": 30,
+   "list": "too small"
+  },
+  {
+   "ion": "Cs_LIV",
+   "levels": 39,
+   "list": "too small"
+  },
+  {
+   "ion": "Xe_XXV",
+   "levels": 18,
+   "list": "too small"
+  },
+  {
+   "ion": "Xe_XXVI",
+   "levels": 20,
+   "list": "too small"
+  },
+  {
+   "ion": "Xe_XXIX",
+   "levels": 18,
+   "list": "too small"
+  },
+  {
+   "ion": "Xe_XLIII",
+   "levels": 35,
+   "list": "too small"
+  },
+  {
+   "ion": "Xe_XLIV",
+   "levels": 29,
+   "list": "too small"
+  },
+  {
+   "ion": "Xe_LI",
+   "levels": 16,
+   "list": "too small"
+  },
+  {
+   "ion": "Xe_LIII",
+   "levels": 40,
+   "list": "too small"
+  },
+  {
+   "ion": "I_V",
+   "levels": 54,
+   "list": "too small"
+  },
+  {
+   "ion": "I_VI",
+   "levels": 40,
+   "list": "none"
+  },
+  {
+   "ion": "I_VII",
+   "levels": 25,
+   "list": "none"
+  },
+  {
+   "ion": "I_VIII",
+   "levels": 36,
+   "list": "none"
+  },
+  {
+   "ion": "I_LII",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Re_LXXIV",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Ir_LXXVI",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Sr_XIV",
+   "levels": 40,
+   "list": "too small"
+  },
+  {
+   "ion": "Kr_X",
+   "levels": 36,
+   "list": "too small"
+  },
+  {
+   "ion": "Os_LXXV",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Mo_XVIII",
+   "levels": 44,
+   "list": "too small"
+  },
+  {
+   "ion": "Mo_XXX",
+   "levels": 16,
+   "list": "too small"
+  },
+  {
+   "ion": "Mo_XXXIII",
+   "levels": 18,
+   "list": "too small"
+  },
+  {
+   "ion": "In_XLVIII",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Nb_V",
+   "levels": 31,
+   "list": "too small"
+  },
+  {
+   "ion": "Nb_VI",
+   "levels": 105,
+   "list": "none"
+  },
+  {
+   "ion": "Nb_VII",
+   "levels": 32,
+   "list": "none"
+  },
+  {
+   "ion": "Nb_XV",
+   "levels": 50,
+   "list": "none"
+  },
+  {
+   "ion": "Nb_XL",
+   "levels": 80,
+   "list": "none"
+  },
+  {
+   "ion": "Hg_LXXIX",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Rb_XI",
+   "levels": 50,
+   "list": "too small"
+  },
+  {
+   "ion": "Rb_XIII",
+   "levels": 46,
+   "list": "too small"
+  },
+  {
+   "ion": "Rb_XXVII",
+   "levels": 22,
+   "list": "too small"
+  },
+  {
+   "ion": "Rb_XXIX",
+   "levels": 15,
+   "list": "too small"
+  },
+  {
+   "ion": "Rb_XXXVI",
+   "levels": 80,
+   "list": "too small"
+  },
+  {
+   "ion": "Ca_VI",
+   "levels": 32,
+   "list": "too small"
+  },
+  {
+   "ion": "Ca_VII",
+   "levels": 27,
+   "list": "too small"
+  },
+  {
+   "ion": "Ca_VIII",
+   "levels": 38,
+   "list": "too small"
+  },
+  {
+   "ion": "Ca_XII",
+   "levels": 30,
+   "list": "too small"
+  },
+  {
+   "ion": "Ca_XIII",
+   "levels": 33,
+   "list": "too small"
+  },
+  {
+   "ion": "Ca_XIV",
+   "levels": 26,
+   "list": "too small"
+  },
+  {
+   "ion": "Ca_XV",
+   "levels": 31,
+   "list": "too small"
+  },
+  {
+   "ion": "Ca_XVI",
+   "levels": 30,
+   "list": "too small"
+  },
+  {
+   "ion": "Ca_XVII",
+   "levels": 19,
+   "list": "none"
+  },
+  {
+   "ion": "Ca_XIX",
+   "levels": 92,
+   "list": "none"
+  },
+  {
+   "ion": "Sm_III",
+   "levels": 58,
+   "list": "none"
+  },
+  {
+   "ion": "Sm_IV",
+   "levels": 24,
+   "list": "none"
+  },
+  {
+   "ion": "Sm_LXI",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "K_XVI",
+   "levels": 19,
+   "list": "too small"
+  },
+  {
+   "ion": "K_XVIII",
+   "levels": 92,
+   "list": "too small"
+  },
+  {
+   "ion": "Y_XII",
+   "levels": 48,
+   "list": "none"
+  },
+  {
+   "ion": "Y_XIII",
+   "levels": 50,
+   "list": "none"
+  },
+  {
+   "ion": "Y_XXXVIII",
+   "levels": 80,
+   "list": "none"
+  },
+  {
+   "ion": "Nd_III",
+   "levels": 31,
+   "list": "none"
+  },
+  {
+   "ion": "Nd_IV",
+   "levels": 19,
+   "list": "none"
+  },
+  {
+   "ion": "Nd_LIX",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Tc_XLII",
+   "levels": 60,
+   "list": "none"
+  },
+  {
+   "ion": "Ga_XVI",
+   "levels": 16,
+   "list": "too small"
+  },
+  {
+   "ion": "Ga_XVII",
+   "levels": 17,
+   "list": "too small"
+  },
+  {
+   "ion": "Ga_XXII",
+   "levels": 20,
+   "list": "too small"
+  },
+  {
+   "ion": "Ga_XXV",
+   "levels": 15,
+   "list": "too small"
+  },
+  {
+   "ion": "Zn_XI",
+   "levels": 17,
+   "list": "none"
+  },
+  {
+   "ion": "Zn_XVII",
+   "levels": 20,
+   "list": "none"
+  },
+  {
+   "ion": "Zn_XIX",
+   "levels": 52,
+   "list": "none"
+  },
+  {
+   "ion": "Zn_XX",
+   "levels": 27,
+   "list": "none"
+  },
+  {
+   "ion": "Zn_XXI",
+   "levels": 29,
+   "list": "none"
+  },
+  {
+   "ion": "Zn_XXII",
+   "levels": 47,
+   "list": "none"
+  },
+  {
+   "ion": "Zn_XXIV",
+   "levels": 16,
+   "list": "none"
+  },
+  {
+   "ion": "Zn_XXVII",
+   "levels": 18,
+   "list": "none"
+  },
+  {
+   "ion": "Zn_XXIX",
+   "levels": 92,
+   "list": "none"
+  },
+  {
+   "ion": "Ce_LVII",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Pr_LVIII",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Ru_XLIII",
+   "levels": 60,
+   "list": "none"
+  },
+  {
+   "ion": "Tm_LXVIII",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Ba_XXVI",
+   "levels": 20,
+   "list": "too small"
+  },
+  {
+   "ion": "Ba_XLVII",
+   "levels": 74,
+   "list": "too small"
+  },
+  {
+   "ion": "Ba_XLVIII",
+   "levels": 20,
+   "list": "too small"
+  },
+  {
+   "ion": "Ba_LV",
+   "levels": 39,
+   "list": "too small"
+  },
+  {
+   "ion": "Ta_LXXII",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Zr_XIV",
+   "levels": 50,
+   "list": "none"
+  },
+  {
+   "ion": "Zr_XXXIX",
+   "levels": 80,
+   "list": "none"
+  },
+  {
+   "ion": "Rh_XLIV",
+   "levels": 60,
+   "list": "none"
+  },
+  {
+   "ion": "Gd_LXIII",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Ag_XLVI",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Tb_III",
+   "levels": 125,
+   "list": "none"
+  },
+  {
+   "ion": "Tb_LXIV",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Dy_LXV",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "La_LVI",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Eu_LXII",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Te_III",
+   "levels": 55,
+   "list": "none"
+  },
+  {
+   "ion": "Te_IV",
+   "levels": 16,
+   "list": "none"
+  },
+  {
+   "ion": "Te_V",
+   "levels": 45,
+   "list": "none"
+  },
+  {
+   "ion": "Te_VII",
+   "levels": 60,
+   "list": "none"
+  },
+  {
+   "ion": "Te_LI",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Ac_LXXXVIII",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Yb_LXIX",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Cl_VI",
+   "levels": 67,
+   "list": "too small"
+  },
+  {
+   "ion": "Cl_VIII",
+   "levels": 29,
+   "list": "too small"
+  },
+  {
+   "ion": "Cl_IX",
+   "levels": 57,
+   "list": "too small"
+  },
+  {
+   "ion": "Cl_X",
+   "levels": 15,
+   "list": "too small"
+  },
+  {
+   "ion": "Cl_XI",
+   "levels": 29,
+   "list": "none"
+  },
+  {
+   "ion": "Cl_XII",
+   "levels": 37,
+   "list": "none"
+  },
+  {
+   "ion": "Cl_XIII",
+   "levels": 34,
+   "list": "none"
+  },
+  {
+   "ion": "Cl_XIV",
+   "levels": 22,
+   "list": "none"
+  },
+  {
+   "ion": "Cl_XVI",
+   "levels": 92,
+   "list": "none"
+  },
+  {
+   "ion": "Er_LXVII",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Ho_III",
+   "levels": 126,
+   "list": "none"
+  },
+  {
+   "ion": "Ho_IV",
+   "levels": 21,
+   "list": "none"
+  },
+  {
+   "ion": "Ho_LXVI",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Sn_IV",
+   "levels": 24,
+   "list": "too small"
+  },
+  {
+   "ion": "Sn_V",
+   "levels": 26,
+   "list": "too small"
+  },
+  {
+   "ion": "Sn_XLIX",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "P_VI",
+   "levels": 60,
+   "list": "too small"
+  },
+  {
+   "ion": "P_VII",
+   "levels": 62,
+   "list": "too small"
+  },
+  {
+   "ion": "P_VIII",
+   "levels": 65,
+   "list": "too small"
+  },
+  {
+   "ion": "P_XI",
+   "levels": 49,
+   "list": "too small"
+  },
+  {
+   "ion": "P_XII",
+   "levels": 61,
+   "list": "too small"
+  },
+  {
+   "ion": "P_XIV",
+   "levels": 111,
+   "list": "none"
+  },
+  {
+   "ion": "U_XCI",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Pm_LX",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Ge_XVII",
+   "levels": 16,
+   "list": "none"
+  },
+  {
+   "ion": "Ge_XIX",
+   "levels": 20,
+   "list": "none"
+  },
+  {
+   "ion": "Ge_XX",
+   "levels": 26,
+   "list": "none"
+  },
+  {
+   "ion": "Ge_XXI",
+   "levels": 34,
+   "list": "none"
+  },
+  {
+   "ion": "Ge_XXII",
+   "levels": 25,
+   "list": "none"
+  },
+  {
+   "ion": "Ge_XXIII",
+   "levels": 23,
+   "list": "none"
+  },
+  {
+   "ion": "Ge_XXIV",
+   "levels": 37,
+   "list": "none"
+  },
+  {
+   "ion": "Ge_XXVI",
+   "levels": 16,
+   "list": "none"
+  },
+  {
+   "ion": "Ge_XXXI",
+   "levels": 92,
+   "list": "none"
+  },
+  {
+   "ion": "Bi_V",
+   "levels": 15,
+   "list": "too small"
+  },
+  {
+   "ion": "Bi_VI",
+   "levels": 115,
+   "list": "none"
+  },
+  {
+   "ion": "Bi_LXXXII",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Au_LXXVIII",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Cd_XLVII",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Br_XXV",
+   "levels": 23,
+   "list": "none"
+  },
+  {
+   "ion": "Br_XXVI",
+   "levels": 19,
+   "list": "none"
+  },
+  {
+   "ion": "Br_XXVII",
+   "levels": 45,
+   "list": "none"
+  },
+  {
+   "ion": "Br_XXVIII",
+   "levels": 38,
+   "list": "none"
+  },
+  {
+   "ion": "Br_XXXIV",
+   "levels": 92,
+   "list": "none"
+  },
+  {
+   "ion": "Fr_LXXXVI",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Ra_LXXXVII",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Se_V",
+   "levels": 15,
+   "list": "too small"
+  },
+  {
+   "ion": "Se_VII",
+   "levels": 45,
+   "list": "none"
+  },
+  {
+   "ion": "Se_XXIII",
+   "levels": 18,
+   "list": "none"
+  },
+  {
+   "ion": "Se_XXIV",
+   "levels": 23,
+   "list": "none"
+  },
+  {
+   "ion": "Se_XXV",
+   "levels": 20,
+   "list": "none"
+  },
+  {
+   "ion": "Se_XXVI",
+   "levels": 46,
+   "list": "none"
+  },
+  {
+   "ion": "Se_XXVII",
+   "levels": 55,
+   "list": "none"
+  },
+  {
+   "ion": "Se_XXXI",
+   "levels": 25,
+   "list": "none"
+  },
+  {
+   "ion": "Se_XXXIII",
+   "levels": 92,
+   "list": "none"
+  },
+  {
+   "ion": "Sb_IV",
+   "levels": 29,
+   "list": "too small"
+  },
+  {
+   "ion": "Sb_VI",
+   "levels": 60,
+   "list": "none"
+  },
+  {
+   "ion": "Sb_L",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Pb_LXXXI",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Lu_LXX",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "As_III",
+   "levels": 22,
+   "list": "too small"
+  },
+  {
+   "ion": "As_IV",
+   "levels": 34,
+   "list": "too small"
+  },
+  {
+   "ion": "As_VI",
+   "levels": 44,
+   "list": "none"
+  },
+  {
+   "ion": "As_XXII",
+   "levels": 26,
+   "list": "none"
+  },
+  {
+   "ion": "As_XXIII",
+   "levels": 32,
+   "list": "none"
+  },
+  {
+   "ion": "As_XXIV",
+   "levels": 22,
+   "list": "none"
+  },
+  {
+   "ion": "As_XXV",
+   "levels": 48,
+   "list": "none"
+  },
+  {
+   "ion": "As_XXVI",
+   "levels": 43,
+   "list": "none"
+  },
+  {
+   "ion": "As_XXXII",
+   "levels": 92,
+   "list": "none"
+  },
+  {
+   "ion": "Tl_LXXX",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Pd_XLV",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Rn_LXXXV",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Pa_XC",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "Po_LXXXIII",
+   "levels": 39,
+   "list": "none"
+  },
+  {
+   "ion": "At_LXXXIV",
+   "levels": 39,
+   "list": "none"
+  }
+ ],
+ "code_sha256": {
+  "pc_lists.py": "8f1208958d742291f86802f5f82c5e3dca8f646e4eaee56fb226ee9a8ff79eeb",
+  "pc_measure.py": "0bc4cca7f24ad2105c0759951f82384b2afd1d18a137375b66104ea361bdaeb9",
+  "pc_groups.py": "9b38e19b5930399526ad06cbc300db9933982e38001127f5ed48d0b7a4b13a3b",
+  "pc_closure.py": "5c3467de6dca5efe7d699942f643be1a1ec1c086f5d2238e050fcb0316ec0a1d",
+  "pc_levels.py": "0b4162dc7c3e02d2436e08c577ba0ce0d30d4dacedf24009c7316e217883e13a",
+  "pc_blind.py": "3b5aac92632e685b24f8ff803339106edf735b9c5588d916894f3fe35027d0e0"
+ },
+ "theory_sha256": {
+  "atom.py": "0d3161645ccd6e68e94d73ef62b0b29565048b2f5a0f6c95ec748636c8200eff",
+  "terms.py": "8c97df6ce1cce9fe18e1c8d211d97e42fb297d7335c8bb44db714624b4988dda",
+  "terms.cpp": "a55ad6f178bce4b26a257bc200924f1156c93e69b1e18dcacc1fc7fb03d5cf86",
+  "model.py": "e72cf3acbe5a5d0b5eb3188380b7761574a81e2bf2f670fdd1c77b3779802d7c",
+  "candidates.py": "fcabccef7cdd701ba0d95de4b331e2f5cc36cb93e18f6a0f01dd75c80a95a9bb",
+  "agreement.py": "4ba853b32ae16f41c1212f5c9e523328ecb02b4a7d3c1247c444ae89333f055a"
+ },
+ "known_sha256": {
+  "curvature_torsion/arrays.csv.gz": "6a2c5897608785466d42c66dc7ef76957488702ff66694e18c5c096699147462",
+  "curvature_torsion/results/unused.csv": "34b6901a630901820cce5bb1abf24b1797cbc11c57a4afffbd566fd65a399ecf",
+  "physical_closure/rest/groups.csv": "5de7414690292f343bfc86c032f2c78b8d7ce20fa52c507b230e52d35d87ab54"
+ }
+}

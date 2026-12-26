@@ -1,0 +1,108 @@
+{
+ "k_Cu": 29.735894357743096,
+ "k_Ag": 29.640456182472988,
+ "difference": 0.09543817527010745,
+ "trials": 200000,
+ "p_near": 0.007064964675176624,
+ "p_near_and_as_high": 1.9999900000499998e-05,
+ "all_pairs": {
+  "pairs": 4371,
+  "close": 13,
+  "expected": 16.8425,
+  "p": 0.8115942028985508,
+  "which": [
+   "Fe_II Hf_II",
+   "V_I Ne_I",
+   "W_I Er_II",
+   "Th_I W_III",
+   "Th_II S_I",
+   "Al_II Dy_I",
+   "C_II Cs_III",
+   "C_II Nb_I",
+   "Cs_III Nb_I",
+   "Cu_II Ag_II",
+   "Hf_II Re_I",
+   "Nd_II Zn_I",
+   "S_II Xe_I"
+  ]
+ },
+ "same_configuration": {
+  "pairs": 92,
+  "close": 1,
+  "expected": 0.3345,
+  "p": 0.28385807096451776,
+  "which": [
+   "Cu_II Ag_II"
+  ]
+ },
+ "notes": {
+  "Cu_II": {
+   "phase_deg_at_20000": 60.796029262554974,
+   "amplitude": 0.25280153848456954,
+   "top_arrays": {
+    "3d9.4d -> 3d9.5f": {
+     "lines": 125,
+     "share_of_wave": 0.1751497208024945
+    },
+    "3d9.4f -> 3d9.5g": {
+     "lines": 50,
+     "share_of_wave": 0.16274300332049002
+    },
+    "3d9.4f -> 3d9.6g": {
+     "lines": 41,
+     "share_of_wave": 0.1508231559590817
+    },
+    "3d9.4d -> 3d9.6f": {
+     "lines": 54,
+     "share_of_wave": 0.12984883001095573
+    },
+    "3d9.4f -> 3d9.6d": {
+     "lines": 29,
+     "share_of_wave": 0.09435598838364763
+    },
+    "3d9.5p -> 3d9.5d": {
+     "lines": 88,
+     "share_of_wave": 0.07953385221713682
+    }
+   }
+  },
+  "Ag_II": {
+   "phase_deg_at_20000": 142.03284126032415,
+   "amplitude": 0.34878079322618327,
+   "top_arrays": {
+    "4d9.5d -> 4d9.4f": {
+     "lines": 22,
+     "share_of_wave": 0.29899541961823933
+    },
+    "4d9.6p -> 4d9.8s": {
+     "lines": 12,
+     "share_of_wave": 0.1743390139645454
+    },
+    "4d9.6s -> 4d9.6p": {
+     "lines": 19,
+     "share_of_wave": 0.11815912972788735
+    },
+    "4d8.5s2 -> 4d8.5s.5p": {
+     "lines": 16,
+     "share_of_wave": 0.1106510692240165
+    },
+    "4d8.5s2 -> 4d9.6p": {
+     "lines": 23,
+     "share_of_wave": 0.09462810983626307
+    },
+    "4d9.6p -> 4d9.7s": {
+     "lines": 9,
+     "share_of_wave": 0.09162195571175238
+    }
+   }
+  }
+ },
+ "uniform_scaling": {
+  "correlation": 0.3048022634827677,
+  "shift_ln": -0.3773809471474223,
+  "energy_ratio": 0.6856548258882994,
+  "null_median": 0.22778950800123926,
+  "p": 0.04714764261786911,
+  "trials": 20000
+ }
+}

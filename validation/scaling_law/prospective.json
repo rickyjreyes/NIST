@@ -1,0 +1,419 @@
+{
+ "code_changed_after_freeze": [],
+ "lists": {
+  "downloaded": 335,
+  "scanned": 331,
+  "too_short": 4,
+  "never_held": 239,
+  "never_held_scanned": 236
+ },
+ "tier_a": {
+  "predicted": 118,
+  "tested": 102,
+  "match": {
+   "spectra": 102,
+   "mean": 0.2014283540444757,
+   "shuffled": 0.05791627377895859,
+   "sd": 0.018773890939463213,
+   "z": 7.644237453401359,
+   "p": 4.999750012499375e-05,
+   "own_is_best": 0.0784313725490196,
+   "median_rank": 27.0
+  },
+  "match_beyond_envelope": {
+   "mean": 0.1812743650207801,
+   "p": 4.999750012499375e-05,
+   "envelope": 0.020153989023695574
+  },
+  "best_k": {
+   "gain": -1595.8232606411584,
+   "per_spectrum": -15.64532608471724,
+   "p": 0.9324135172965407,
+   "within_3pct": {
+    "share": 0.12745098039215685,
+    "shuffled": 0.0350656862745098,
+    "p": 9.99950002499875e-05
+   },
+   "within_10pct": {
+    "share": 0.22549019607843138,
+    "shuffled": 0.11670343137254902,
+    "p": 0.0012499375031248437
+   }
+  },
+  "intervals": {
+   "k68": {
+    "share": 0.7254901960784313,
+    "inside": 74,
+    "of": 102
+   },
+   "k90": {
+    "share": 0.9019607843137255,
+    "inside": 92,
+    "of": 102
+   }
+  },
+  "match_rises_with_charge": {
+   "rho": 0.26381903873949797,
+   "p": 0.0057988402319536095
+  },
+  "rule": {
+   "spectra": 20,
+   "mean": 0.35999995160230236,
+   "shuffled": 0.17132396810988498,
+   "sd": 0.05640331762061883,
+   "z": 3.3451220859293014,
+   "p": 0.000199990000499975,
+   "own_is_best": 0.25,
+   "median_rank": 6.5
+  },
+  "neighbour": {
+   "spectra": 82,
+   "mean": 0.16275235464012702,
+   "shuffled": 0.053324503168208595,
+   "sd": 0.0183486596494238,
+   "z": 5.963806270468087,
+   "p": 4.999750012499375e-05,
+   "own_is_best": 0.04878048780487805,
+   "median_rank": 22.5
+  }
+ },
+ "tier_a, partly held before": {
+  "tested": 15,
+  "match": {
+   "spectra": 15,
+   "mean": 0.29570054928540607,
+   "shuffled": 0.1162021601365002,
+   "sd": 0.05157091390371904,
+   "z": 3.48061291843737,
+   "p": 0.00039998000099995,
+   "own_is_best": 0.26666666666666666,
+   "median_rank": 3.0
+  },
+  "match_beyond_envelope": {
+   "mean": 0.2690969563341568,
+   "p": 0.0010999450027498626,
+   "envelope": 0.026603592951249276
+  },
+  "best_k": {
+   "gain": 6.52269769456333,
+   "per_spectrum": 0.43484651297088867,
+   "p": 0.0001999600079984003,
+   "within_3pct": {
+    "share": 0.13333333333333333,
+    "shuffled": 0.030916666666666665,
+    "p": 0.06514674266286685
+   },
+   "within_10pct": {
+    "share": 0.26666666666666666,
+    "shuffled": 0.11466,
+    "p": 0.07814609269536524
+   }
+  },
+  "intervals": {
+   "k68": {
+    "share": 0.8,
+    "inside": 12,
+    "of": 15
+   },
+   "k90": {
+    "share": 1.0,
+    "inside": 15,
+    "of": 15
+   }
+  },
+  "match_rises_with_charge": {
+   "rho": 0.41330556874330115,
+   "p": 0.0635872825434913
+  }
+ },
+ "tier_b": {
+  "predicted": 245,
+  "tested": 164,
+  "match": {
+   "spectra": 164,
+   "mean": 0.5751947807714096,
+   "shuffled": 0.08077716186843653,
+   "sd": 0.015915078378625106,
+   "z": 31.065987055835382,
+   "p": 4.999750012499375e-05,
+   "own_is_best": 0.4817073170731707,
+   "median_rank": 2.0
+  },
+  "match_beyond_envelope": {
+   "mean": 0.5007027666422628,
+   "p": 4.999750012499375e-05,
+   "envelope": 0.0744920141291469
+  },
+  "best_k": {
+   "gain": 129.39376561176198,
+   "per_spectrum": 0.7889863756814754,
+   "p": 0.0001999600079984003,
+   "within_3pct": {
+    "share": 0.3170731707317073,
+    "shuffled": 0.04221829268292683,
+    "p": 4.999750012499375e-05
+   },
+   "within_10pct": {
+    "share": 0.47560975609756095,
+    "shuffled": 0.1240329268292683,
+    "p": 4.999750012499375e-05
+   }
+  },
+  "intervals": {
+   "k68": {
+    "share": 0.8475609756097561,
+    "inside": 139,
+    "of": 164
+   },
+   "k90": {
+    "share": 0.9451219512195121,
+    "inside": 155,
+    "of": 164
+   }
+  },
+  "match_rises_with_charge": {
+   "rho": 0.4908028019311584,
+   "p": 0.0001999600079984003
+  }
+ },
+ "tier_b, partly held before": {
+  "tested": 79,
+  "match": {
+   "spectra": 79,
+   "mean": 0.6204851614430535,
+   "shuffled": 0.10836612649380109,
+   "sd": 0.02169996982097804,
+   "z": 23.599988349023924,
+   "p": 4.999750012499375e-05,
+   "own_is_best": 0.620253164556962,
+   "median_rank": 1.0
+  },
+  "match_beyond_envelope": {
+   "mean": 0.5445696614233566,
+   "p": 4.999750012499375e-05,
+   "envelope": 0.07591550001969703
+  },
+  "best_k": {
+   "gain": 76.96945856698915,
+   "per_spectrum": 0.9742969438859386,
+   "p": 0.0001999600079984003,
+   "within_3pct": {
+    "share": 0.34177215189873417,
+    "shuffled": 0.04653860759493671,
+    "p": 4.999750012499375e-05
+   },
+   "within_10pct": {
+    "share": 0.4810126582278481,
+    "shuffled": 0.1306348101265823,
+    "p": 4.999750012499375e-05
+   }
+  },
+  "intervals": {
+   "k68": {
+    "share": 0.8860759493670886,
+    "inside": 70,
+    "of": 79
+   },
+   "k90": {
+    "share": 0.9746835443037974,
+    "inside": 77,
+    "of": 79
+   }
+  },
+  "match_rises_with_charge": {
+   "rho": 0.6344796905926883,
+   "p": 0.0001999600079984003
+  }
+ },
+ "laws": {
+  "WCT: 4 pi / ln(3/2) for all": {
+   "kind": "WCT",
+   "applies": 230,
+   "frozen_b": 0.5,
+   "gain": -0.6050933810096315,
+   "p": 0.3709258148370326,
+   "best_in_hindsight": -1.1879386363489164e-14,
+   "p_hindsight": 1.0
+  },
+  "WCT: whole turns in the range of the list": {
+   "kind": "WCT",
+   "applies": 230,
+   "frozen_b": 0.0,
+   "gain": 1.8873791418627686e-14,
+   "p": 1.0,
+   "best_in_hindsight": 1.8873791418627686e-14,
+   "p_hindsight": 1.0
+  },
+  "confinement between shell radii": {
+   "kind": "WCT",
+   "applies": 191,
+   "frozen_b": 0.0,
+   "gain": 1.8873791418627686e-14,
+   "p": 1.0,
+   "best_in_hindsight": 1.8873791418627686e-14,
+   "p_hindsight": 1.0
+  },
+  "confinement between nucleus and atom": {
+   "kind": "WCT",
+   "applies": 230,
+   "frozen_b": 0.0,
+   "gain": 1.8873791418627686e-14,
+   "p": 1.0,
+   "best_in_hindsight": 1.8873791418627686e-14,
+   "p_hindsight": 1.0
+  },
+  "scale invariance: one free k for all": {
+   "kind": "scale invariance",
+   "applies": 230,
+   "frozen_b": 0.5,
+   "gain": 0.9855890931747853,
+   "p": 0.041591681663667265,
+   "best_in_hindsight": 1.3784678389050093,
+   "p_hindsight": 0.07738452309538092
+  },
+  "harmonics of one free base frequency": {
+   "kind": "WCT",
+   "applies": 230,
+   "frozen_b": 0.0,
+   "gain": -1.1879386363489164e-14,
+   "p": 1.0,
+   "best_in_hindsight": 3.99664702125282,
+   "p_hindsight": 0.23535292941411717
+  },
+  "coverage: k = c / range": {
+   "kind": "coverage",
+   "applies": 230,
+   "frozen_b": 1.5,
+   "gain": 4.472957181229207,
+   "p": 0.0011997600479904018,
+   "best_in_hindsight": 5.967718677421415,
+   "p_hindsight": 0.0005998800239952009
+  },
+  "power law in Z": {
+   "kind": "empirical",
+   "applies": 230,
+   "frozen_b": 0.5,
+   "gain": 0.29566893681242723,
+   "p": 0.08818236352729454,
+   "best_in_hindsight": 0.29566893681242723,
+   "p_hindsight": 0.2455508898220356
+  },
+  "power law in charge + 1": {
+   "kind": "empirical",
+   "applies": 230,
+   "frozen_b": 0.5,
+   "gain": -0.2139753367465363,
+   "p": 0.27274545090981805,
+   "best_in_hindsight": 1.7964432087572573,
+   "p_hindsight": 0.05418916216756649
+  },
+  "power law in electron number": {
+   "kind": "empirical",
+   "applies": 230,
+   "frozen_b": 0.5,
+   "gain": 0.5602150486965498,
+   "p": 0.08078384323135374,
+   "best_in_hindsight": 0.5602150486965498,
+   "p_hindsight": 0.1983603279344131
+  },
+  "power law in ionization energy": {
+   "kind": "empirical",
+   "applies": 230,
+   "frozen_b": 1.0,
+   "gain": -1.7005205820047724,
+   "p": 0.5222955408918216,
+   "best_in_hindsight": -1.1879386363489164e-14,
+   "p_hindsight": 1.0
+  },
+  "power law in effective charge": {
+   "kind": "empirical",
+   "applies": 230,
+   "frozen_b": 1.0,
+   "gain": -0.6568894583131313,
+   "p": 0.26654669066186765,
+   "best_in_hindsight": 1.900555186118225,
+   "p_hindsight": 0.046390721855628876
+  },
+  "power law in radius": {
+   "kind": "empirical",
+   "applies": 230,
+   "frozen_b": 0.5,
+   "gain": 0.1035964651867686,
+   "p": 0.21635672865426914,
+   "best_in_hindsight": 2.7115518026026724,
+   "p_hindsight": 0.017996400719856028
+  },
+  "power law in Z, charge, effective charge, radius": {
+   "kind": "empirical",
+   "applies": 230,
+   "frozen_b": 0.5,
+   "gain": -2.393376614266262,
+   "p": 0.32633473305338934,
+   "best_in_hindsight": -1.1879386363489164e-14,
+   "p_hindsight": 1.0
+  },
+  "same k as the isoelectronic neighbour": {
+   "kind": "empirical",
+   "applies": 93,
+   "frozen_b": 0.0,
+   "gain": -4.4408920985006214e-15,
+   "p": 1.0,
+   "best_in_hindsight": 0.3732884781692555,
+   "p_hindsight": 0.28174365126974604
+  },
+  "same k as the neighbouring ion": {
+   "kind": "empirical",
+   "applies": 86,
+   "frozen_b": 0.5,
+   "gain": 0.4343989815415372,
+   "p": 0.13877224555088982,
+   "best_in_hindsight": 0.4343989815415372,
+   "p_hindsight": 0.2559488102379524
+  },
+  "arrays, hydrogen formula": {
+   "kind": "atomic structure",
+   "applies": 155,
+   "frozen_b": 0.5821397754783887,
+   "gain": 4.711709333397524,
+   "p": 0.0001999600079984003,
+   "best_in_hindsight": 10.259575557299396,
+   "p_hindsight": 0.0001999600079984003
+  },
+  "arrays, Slater screening": {
+   "kind": "atomic structure",
+   "applies": 163,
+   "frozen_b": 0.0,
+   "gain": 1.8873791418627686e-14,
+   "p": 1.0,
+   "best_in_hindsight": 1.8873791418627686e-14,
+   "p_hindsight": 1.0
+  },
+  "arrays, Hartree-Fock energies": {
+   "kind": "atomic structure",
+   "applies": 164,
+   "frozen_b": 1.1447142425533319,
+   "gain": 23.740884500862023,
+   "p": 0.0001999600079984003,
+   "best_in_hindsight": 54.967684820002816,
+   "p_hindsight": 0.0001999600079984003
+  },
+  "arrays, Hartree-Fock means and widths (closed form)": {
+   "kind": "atomic structure",
+   "applies": 164,
+   "frozen_b": 1.6052105023123242,
+   "gain": 74.28505869697008,
+   "p": 0.0001999600079984003,
+   "best_in_hindsight": 132.41813727586862,
+   "p_hindsight": 0.0001999600079984003
+  },
+  "lines, Hartree-Fock, counts per array": {
+   "kind": "atomic structure",
+   "applies": 164,
+   "frozen_b": 1.90085699615594,
+   "gain": 100.88134201100243,
+   "p": 0.0001999600079984003,
+   "best_in_hindsight": 167.13718938188532,
+   "p_hindsight": 0.0001999600079984003
+  }
+ }
+}

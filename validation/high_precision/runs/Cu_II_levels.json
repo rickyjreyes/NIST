@@ -1,0 +1,32 @@
+{
+ "species": "Cu_II",
+ "null": "levels",
+ "k_reference": 29.735894357743096,
+ "k_best": 29.735894357743096,
+ "observed_scan": 59.42738598803622,
+ "observed_fixed": 59.42738598803622,
+ "lines": 1871,
+ "cox": [
+  0.5000000000000001,
+  0.03
+ ],
+ "level_shift_sd": 2000.0,
+ "labelled_share": 1.0,
+ "terms": 182,
+ "trials": 20000000,
+ "invalid": 0,
+ "exceed_scan": 148,
+ "exceed_fixed": 3,
+ "rescanned": 102,
+ "audited_trials": 200000,
+ "audit_mismatches": 0,
+ "largest_null": 84.19502131464395,
+ "entropy": 20261223,
+ "key": [
+  2,
+  1
+ ],
+ "batch": 5000,
+ "checksum": "b7a0c4cf8402ddfa55ec56f40336c2d700b42a2fb341a77ce88070c08b064edf",
+ "seconds": 702.7803206443787
+}

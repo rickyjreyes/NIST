@@ -1,0 +1,32 @@
+{
+ "species": "Ag_II",
+ "null": "levels",
+ "k_reference": 29.640456182472988,
+ "k_best": 29.640456182472988,
+ "observed_scan": 17.58786085262564,
+ "observed_fixed": 17.58786085262564,
+ "lines": 304,
+ "cox": [
+  0.15,
+  0.005
+ ],
+ "level_shift_sd": 2000.0,
+ "labelled_share": 1.0,
+ "terms": 44,
+ "trials": 20000000,
+ "invalid": 0,
+ "exceed_scan": 355223,
+ "exceed_fixed": 2928,
+ "rescanned": 96982,
+ "audited_trials": 200000,
+ "audit_mismatches": 0,
+ "largest_null": 53.07931447543802,
+ "entropy": 20261223,
+ "key": [
+  3,
+  1
+ ],
+ "batch": 5000,
+ "checksum": "1ea9543ffd208dada5346f63291298484ffacbd2b14ff9a55fbda3b83f6be681",
+ "seconds": 752.40647315979
+}

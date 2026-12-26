@@ -1,0 +1,32 @@
+{
+ "species": "Co_II",
+ "null": "cox",
+ "k_reference": 30.24489795918367,
+ "k_best": 30.24489795918367,
+ "observed_scan": 327.15317281327935,
+ "observed_fixed": 327.15317281327935,
+ "lines": 2450,
+ "cox": [
+  0.8000000000000003,
+  0.02
+ ],
+ "level_shift_sd": 2000.0,
+ "labelled_share": 0.9955102040816326,
+ "terms": 199,
+ "trials": 20000000,
+ "invalid": 0,
+ "exceed_scan": 4717255,
+ "exceed_fixed": 1399467,
+ "rescanned": 408669,
+ "audited_trials": 200000,
+ "audit_mismatches": 0,
+ "largest_null": 10729.049504810888,
+ "entropy": 20261223,
+ "key": [
+  4,
+  0
+ ],
+ "batch": 5000,
+ "checksum": "8af236bb743df9867e5642dac2fa958bdd7a57fad093a7071c164639f12b8d4f",
+ "seconds": 2299.474862575531
+}

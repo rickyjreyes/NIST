@@ -1,0 +1,150 @@
+{
+ "one ratio, one integer; measured energies": {
+  "ions": 547,
+  "pairs": 149331,
+  "correlation_ln_k": 0.2188556271452766,
+  "chance": -0.002815185932540435,
+  "p": 0.002199890005499725,
+  "ratios_within_3": 0.02843781423474799,
+  "ratios_within_3_chance": 0.02340864636279736,
+  "ratios_p": 0.0021498925053747312
+ },
+ "fundamental only, n = 1; measured energies": {
+  "ions": 547,
+  "pairs": 149331,
+  "correlation_ln_k": 0.04408661574213187,
+  "chance": -0.0005396158051474342,
+  "p": 0.29783510824458775,
+  "ratios_within_3": 0.017610920561455707,
+  "ratios_within_3_chance": 0.01704121830103172,
+  "ratios_p": 0.3221338933053347
+ },
+ "all groups; measured energies": {
+  "ions": 556,
+  "pairs": 154290,
+  "correlation_ln_k": 0.2894713571791667,
+  "chance": -0.0002318080529483109,
+  "p": 4.999750012499375e-05,
+  "ratios_within_3": 0.07799012125130816,
+  "ratios_within_3_chance": 0.022798988794752666,
+  "ratios_p": 4.999750012499375e-05
+ },
+ "one ratio, one integer; Hartree-Fock": {
+  "ions": 547,
+  "pairs": 149331,
+  "correlation_ln_k": 0.22729198745672688,
+  "chance": -0.0036303251764265554,
+  "p": 0.0013499325033748313,
+  "ratios_within_3": 0.0290945158490722,
+  "ratios_within_3_chance": 0.02445029480238597,
+  "ratios_p": 0.0032998350082495873
+ },
+ "fundamental only, n = 1; Hartree-Fock": {
+  "ions": 547,
+  "pairs": 149331,
+  "correlation_ln_k": 0.04563848101359569,
+  "chance": -0.003381313922193195,
+  "p": 0.2761361931903405,
+  "ratios_within_3": 0.017040679974101473,
+  "ratios_within_3_chance": 0.018145922015125843,
+  "ratios_p": 0.7811109444527774
+ },
+ "all groups; Hartree-Fock": {
+  "ions": 556,
+  "pairs": 154290,
+  "correlation_ln_k": 0.22963288469951346,
+  "chance": 0.0025453193715339146,
+  "p": 0.0022998850057497125,
+  "ratios_within_3": 0.06531172718122372,
+  "ratios_within_3_chance": 0.023704630746772072,
+  "ratios_p": 4.999750012499375e-05
+ },
+ "one ratio, one integer; Hartree-Fock with neighbour": {
+  "ions": 550,
+  "pairs": 150975,
+  "correlation_ln_k": 0.20844835095112033,
+  "chance": -0.005781323791501378,
+  "p": 0.002449877506124694,
+  "ratios_within_3": 0.028795847185132704,
+  "ratios_within_3_chance": 0.024744339609788,
+  "ratios_p": 0.007049647517624119
+ },
+ "fundamental only, n = 1; Hartree-Fock with neighbour": {
+  "ions": 550,
+  "pairs": 150975,
+  "correlation_ln_k": 0.03786299976118769,
+  "chance": -0.005304835590593463,
+  "p": 0.295785210739463,
+  "ratios_within_3": 0.016894653659599978,
+  "ratios_within_3_chance": 0.01801249250640362,
+  "ratios_p": 0.7855107244637768
+ },
+ "all groups; Hartree-Fock with neighbour": {
+  "ions": 556,
+  "pairs": 154290,
+  "correlation_ln_k": 0.2154343972253884,
+  "chance": 0.001732773115805698,
+  "p": 0.004149792510374482,
+  "ratios_within_3": 0.059952406028569716,
+  "ratios_within_3_chance": 0.02449125510768636,
+  "ratios_p": 4.999750012499375e-05
+ },
+ "one ratio, one integer; size of the orbit": {
+  "ions": 545,
+  "pairs": 148240,
+  "correlation_ln_k": 0.15241345489839245,
+  "chance": -0.0015671261741236507,
+  "p": 0.030848457577121145,
+  "ratios_within_3": 0.0259407781539657,
+  "ratios_within_3_chance": 0.02460677519842371,
+  "ratios_p": 0.20378981050947453
+ },
+ "fundamental only, n = 1; size of the orbit": {
+  "ions": 545,
+  "pairs": 148240,
+  "correlation_ln_k": -0.009970468253127763,
+  "chance": -0.002914904599817237,
+  "p": 0.5325733713314335,
+  "ratios_within_3": 0.016137536770827552,
+  "ratios_within_3_chance": 0.016881794624521284,
+  "ratios_p": 0.6916154192290386
+ },
+ "all groups; size of the orbit": {
+  "ions": 556,
+  "pairs": 154290,
+  "correlation_ln_k": 0.18146613019546254,
+  "chance": -0.0029431597404955424,
+  "p": 0.012899355032248387,
+  "ratios_within_3": 0.030176177684160005,
+  "ratios_within_3_chance": 0.024581979282624202,
+  "ratios_p": 0.0002999850007499625
+ },
+ "free choice of pair and integer": {
+  "lists": 556,
+  "own": 0.8830935251798561,
+  "exchanged": 0.820908273381295,
+  "median_choices": 917.5
+ },
+ "one of the four highest peaks": {
+  "one ratio, one integer; measured energies": {
+   "value": 0.18705035971223022,
+   "chance": 0.0900571942446043,
+   "p": 4.999750012499375e-05
+  },
+  "all groups; measured energies": {
+   "value": 0.5017985611510791,
+   "chance": 0.09346402877697842,
+   "p": 4.999750012499375e-05
+  },
+  "one ratio, one integer; Hartree-Fock": {
+   "value": 0.2068345323741007,
+   "chance": 0.089305845323741,
+   "p": 4.999750012499375e-05
+  },
+  "all groups; Hartree-Fock": {
+   "value": 0.44964028776978415,
+   "chance": 0.09758974820143886,
+   "p": 4.999750012499375e-05
+  }
+ }
+}

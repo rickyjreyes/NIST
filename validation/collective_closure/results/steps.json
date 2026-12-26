@@ -1,0 +1,41 @@
+{
+ "lists": 546,
+ "steps": {
+  "centres": {
+   "same_k_as_all_lines": 0.21978021978021978,
+   "k_of_the_measured_list": 0.14285714285714285,
+   "curve_as_all_lines": 0.4249584486094135,
+   "curve_of_the_measured_list": 0.321742315706547
+  },
+  "centres and widths": {
+   "same_k_as_all_lines": 0.4157509157509158,
+   "k_of_the_measured_list": 0.23626373626373626,
+   "curve_as_all_lines": 0.6125472889148124,
+   "curve_of_the_measured_list": 0.42895146516195093
+  },
+  "2 parts": {
+   "same_k_as_all_lines": 0.5018315018315018,
+   "k_of_the_measured_list": 0.22893772893772893,
+   "curve_as_all_lines": 0.6779354094234747,
+   "curve_of_the_measured_list": 0.44575707149060173
+  },
+  "4 parts": {
+   "same_k_as_all_lines": 0.6227106227106227,
+   "k_of_the_measured_list": 0.24175824175824176,
+   "curve_as_all_lines": 0.8126781106741828,
+   "curve_of_the_measured_list": 0.47251021773324375
+  },
+  "8 parts": {
+   "same_k_as_all_lines": 0.7619047619047619,
+   "k_of_the_measured_list": 0.23443223443223443,
+   "curve_as_all_lines": 0.9183055764367578,
+   "curve_of_the_measured_list": 0.5012399972701699
+  },
+  "all lines": {
+   "same_k_as_all_lines": 1.0,
+   "k_of_the_measured_list": 0.24725274725274726,
+   "curve_as_all_lines": 1.0,
+   "curve_of_the_measured_list": 0.5088822175852266
+  }
+ }
+}

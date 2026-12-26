@@ -1,0 +1,32 @@
+{
+ "species": "Ti_I",
+ "null": "poisson",
+ "k_reference": 39.05702280912365,
+ "k_best": 39.05702280912365,
+ "observed_scan": 104.74181553792342,
+ "observed_fixed": 104.74181553792342,
+ "lines": 3551,
+ "cox": [
+  0.6000000000000002,
+  0.003
+ ],
+ "level_shift_sd": 2000.0,
+ "labelled_share": 1.0,
+ "terms": 201,
+ "trials": 20000000,
+ "invalid": 0,
+ "exceed_scan": 0,
+ "exceed_fixed": 0,
+ "rescanned": 0,
+ "audited_trials": 200000,
+ "audit_mismatches": 0,
+ "largest_null": 46.08766409270947,
+ "entropy": 20261223,
+ "key": [
+  5,
+  2
+ ],
+ "batch": 5000,
+ "checksum": "7cda9ba96fa5659491cc0fe1b086cccb025af55d9055dc034daebebb54ff35e6",
+ "seconds": 401.3777701854706
+}

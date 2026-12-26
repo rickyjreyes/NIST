@@ -1,0 +1,32 @@
+{
+ "species": "Ti_I",
+ "null": "cox",
+ "k_reference": 39.05702280912365,
+ "k_best": 39.05702280912365,
+ "observed_scan": 104.74181553792342,
+ "observed_fixed": 104.74181553792342,
+ "lines": 3551,
+ "cox": [
+  0.6000000000000002,
+  0.003
+ ],
+ "level_shift_sd": 2000.0,
+ "labelled_share": 1.0,
+ "terms": 201,
+ "trials": 20000000,
+ "invalid": 0,
+ "exceed_scan": 54270,
+ "exceed_fixed": 1208,
+ "rescanned": 23389,
+ "audited_trials": 200000,
+ "audit_mismatches": 0,
+ "largest_null": 239.49703554022065,
+ "entropy": 20261223,
+ "key": [
+  5,
+  0
+ ],
+ "batch": 5000,
+ "checksum": "d06fc6cf26a5141516a7b53a263b19f4a199708720d34776f35ba4f8fe0e0649",
+ "seconds": 976.3572540283203
+}

@@ -1,0 +1,1102 @@
+{
+ "frozen": "2026-12-25T19:20:10+00:00",
+ "manifest_sha256": "eeb345891e7fbc4cb99c3cd29744c8f0a761b178c05f79269c11c39072bd7413",
+ "rule_sha256": "d539e6c49bb4db0ab61209b2a038c003a2ac9a6562a286ee7d923436a818a3d0",
+ "predictions_sha256": "613ad39557f7eeae935494bba94b0c4f962648a4cddc00d07a599c0e576bd3e7",
+ "ions": {
+  "Th_LXXXIX": "1 usable levels",
+  "W_VI": "14 usable levels",
+  "W_XXXIII": "3 usable levels",
+  "W_XXXV": "4 usable levels",
+  "W_XXXVI": "4 usable levels",
+  "W_XL": "12 usable levels",
+  "W_XLI": "14 usable levels",
+  "W_XLII": "8 usable levels",
+  "W_XLIV": "11 usable levels",
+  "W_LI": "0 usable levels",
+  "W_LII": "0 usable levels",
+  "W_LIII": "1 usable levels",
+  "W_LIV": "1 usable levels",
+  "W_LVIII": "5 usable levels",
+  "W_LIX": "6 usable levels",
+  "W_LX": "6 usable levels",
+  "W_LXI": "3 usable levels",
+  "W_LXIV": "3 usable levels",
+  "W_LXXIII": "1 usable levels",
+  "Hf_LXXI": "1 usable levels",
+  "Cu_XII": {
+   "k": 19.619447779111646,
+   "covered": 1.0
+  },
+  "Cu_XIV": {
+   "k": 19.842136854741895,
+   "covered": 1.0
+  },
+  "Cu_XV": {
+   "k": 62.2484993997599,
+   "covered": 1.0
+  },
+  "Cu_XXVI": {
+   "k": 29.195078031212486,
+   "covered": 1.0
+  },
+  "Pt_LXXVII": "1 usable levels",
+  "Cs_XXVIII": "1 usable levels",
+  "Cs_XXX": "0 usable levels",
+  "Cs_XLV": "2 usable levels",
+  "Cs_LIV": "1 usable levels",
+  "Xe_XXV": {
+   "k": 27.69987995198079,
+   "covered": 1.0
+  },
+  "Xe_XXVI": {
+   "k": 25.377551020408163,
+   "covered": 1.0
+  },
+  "Xe_XXIX": "9 usable levels",
+  "Xe_XLIII": {
+   "k": 43.447178871548616,
+   "covered": 1.0
+  },
+  "Xe_XLIV": {
+   "k": 73.89195678271308,
+   "covered": 1.0
+  },
+  "Xe_LI": "11 usable levels",
+  "Xe_LIII": "1 usable levels",
+  "I_V": {
+   "k": 75.57803121248499,
+   "covered": 1.0
+  },
+  "I_VI": {
+   "k": 23.055222088835535,
+   "covered": 1.0
+  },
+  "I_VII": {
+   "k": 54.390756302521005,
+   "covered": 1.0
+  },
+  "I_VIII": {
+   "k": 16.53361344537815,
+   "covered": 1.0
+  },
+  "I_LII": "1 usable levels",
+  "Re_LXXIV": "1 usable levels",
+  "Ir_LXXVI": "1 usable levels",
+  "Sr_XIV": "theory covers less than half of the lines, one group, or a list too small",
+  "Kr_X": "theory covers less than half of the lines, one group, or a list too small",
+  "Os_LXXV": "1 usable levels",
+  "Mo_XVIII": "theory covers less than half of the lines, one group, or a list too small",
+  "Mo_XXX": "14 usable levels",
+  "Mo_XXXIII": "theory covers less than half of the lines, one group, or a list too small",
+  "In_XLVIII": "1 usable levels",
+  "Nb_V": {
+   "k": 35.27130852340936,
+   "covered": 1.0
+  },
+  "Nb_VI": {
+   "k": 14.211284513805522,
+   "covered": 1.0
+  },
+  "Nb_VII": {
+   "k": 71.44237695078031,
+   "covered": 1.0
+  },
+  "Nb_XV": {
+   "k": 43.98799519807923,
+   "covered": 1.0
+  },
+  "Nb_XL": "1 usable levels",
+  "Hg_LXXIX": "1 usable levels",
+  "Rb_XI": "theory covers less than half of the lines, one group, or a list too small",
+  "Rb_XIII": "theory covers less than half of the lines, one group, or a list too small",
+  "Rb_XXVII": "1 usable levels",
+  "Rb_XXIX": "14 usable levels",
+  "Rb_XXXVI": "1 usable levels",
+  "Ca_VI": "7 usable levels",
+  "Ca_VII": {
+   "k": 49.04621848739496,
+   "covered": 1.0
+  },
+  "Ca_VIII": {
+   "k": 38.452581032412965,
+   "covered": 1.0
+  },
+  "Ca_XII": {
+   "k": 47.71008403361344,
+   "covered": 1.0
+  },
+  "Ca_XIII": {
+   "k": 49.20528211284514,
+   "covered": 1.0
+  },
+  "Ca_XIV": {
+   "k": 43.41536614645858,
+   "covered": 1.0
+  },
+  "Ca_XV": {
+   "k": 57.73109243697479,
+   "covered": 1.0
+  },
+  "Ca_XVI": {
+   "k": 80.0,
+   "covered": 1.0
+  },
+  "Ca_XVII": {
+   "k": 28.74969987995198,
+   "covered": 1.0
+  },
+  "Ca_XIX": "1 usable levels",
+  "Sm_III": "theory covers less than half of the lines, one group, or a list too small",
+  "Sm_IV": "4 usable levels",
+  "Sm_LXI": "1 usable levels",
+  "K_XVI": {
+   "k": 32.05822328931573,
+   "covered": 1.0
+  },
+  "K_XVIII": "1 usable levels",
+  "Y_XII": {
+   "k": 16.85174069627851,
+   "covered": 1.0
+  },
+  "Y_XIII": {
+   "k": 54.58163265306122,
+   "covered": 1.0
+  },
+  "Y_XXXVIII": "1 usable levels",
+  "Nd_III": "theory covers less than half of the lines, one group, or a list too small",
+  "Nd_IV": "1 usable levels",
+  "Nd_LIX": "1 usable levels",
+  "Tc_XLII": "1 usable levels",
+  "Ga_XVI": "14 usable levels",
+  "Ga_XVII": {
+   "k": 13.066026410564225,
+   "covered": 1.0
+  },
+  "Ga_XXII": {
+   "k": 55.249699879951976,
+   "covered": 1.0
+  },
+  "Ga_XXV": "4 usable levels",
+  "Zn_XI": "11 usable levels",
+  "Zn_XVII": {
+   "k": 34.316926770708285,
+   "covered": 1.0
+  },
+  "Zn_XIX": {
+   "k": 25.918367346938776,
+   "covered": 0.947
+  },
+  "Zn_XX": {
+   "k": 62.78931572629052,
+   "covered": 1.0
+  },
+  "Zn_XXI": {
+   "k": 22.991596638655462,
+   "covered": 1.0
+  },
+  "Zn_XXII": {
+   "k": 77.32773109243698,
+   "covered": 1.0
+  },
+  "Zn_XXIV": "12 usable levels",
+  "Zn_XXVII": "12 usable levels",
+  "Zn_XXIX": "1 usable levels",
+  "Ce_LVII": "1 usable levels",
+  "Pr_LVIII": "1 usable levels",
+  "Ru_XLIII": "1 usable levels",
+  "Tm_LXVIII": "1 usable levels",
+  "Ba_XXVI": "7 usable levels",
+  "Ba_XLVII": "2 usable levels",
+  "Ba_XLVIII": "1 usable levels",
+  "Ba_LV": "1 usable levels",
+  "Ta_LXXII": "1 usable levels",
+  "Zr_XIV": {
+   "k": 51.97298919567827,
+   "covered": 1.0
+  },
+  "Zr_XXXIX": "1 usable levels",
+  "Rh_XLIV": "1 usable levels",
+  "Gd_LXIII": "1 usable levels",
+  "Ag_XLVI": "1 usable levels",
+  "Tb_III": "theory covers less than half of the lines, one group, or a list too small",
+  "Tb_LXIV": "1 usable levels",
+  "Dy_LXV": "1 usable levels",
+  "La_LVI": "1 usable levels",
+  "Eu_LXII": "1 usable levels",
+  "Te_III": {
+   "k": 22.76890756302521,
+   "covered": 1.0
+  },
+  "Te_IV": {
+   "k": 27.349939975990395,
+   "covered": 1.0
+  },
+  "Te_V": {
+   "k": 26.236494597839133,
+   "covered": 1.0
+  },
+  "Te_VII": {
+   "k": 18.410564225690276,
+   "covered": 1.0
+  },
+  "Te_LI": "1 usable levels",
+  "Ac_LXXXVIII": "1 usable levels",
+  "Yb_LXIX": "1 usable levels",
+  "Cl_VI": {
+   "k": 16.597238895558224,
+   "covered": 1.0
+  },
+  "Cl_VIII": "14 usable levels",
+  "Cl_IX": {
+   "k": 21.655462184873947,
+   "covered": 1.0
+  },
+  "Cl_X": "14 usable levels",
+  "Cl_XI": "8 usable levels",
+  "Cl_XII": {
+   "k": 45.22869147659063,
+   "covered": 1.0
+  },
+  "Cl_XIII": {
+   "k": 31.899159663865547,
+   "covered": 1.0
+  },
+  "Cl_XIV": {
+   "k": 45.324129651860744,
+   "covered": 1.0
+  },
+  "Cl_XVI": "1 usable levels",
+  "Er_LXVII": "1 usable levels",
+  "Ho_III": {
+   "k": 53.11824729891956,
+   "covered": 1.0
+  },
+  "Ho_IV": "1 usable levels",
+  "Ho_LXVI": "1 usable levels",
+  "Sn_IV": {
+   "k": 29.95858343337335,
+   "covered": 1.0
+  },
+  "Sn_V": {
+   "k": 15.070228091236494,
+   "covered": 1.0
+  },
+  "Sn_XLIX": "1 usable levels",
+  "P_VI": {
+   "k": 28.145258103241297,
+   "covered": 1.0
+  },
+  "P_VII": {
+   "k": 39.02521008403361,
+   "covered": 0.98
+  },
+  "P_VIII": {
+   "k": 39.78871548619448,
+   "covered": 1.0
+  },
+  "P_XI": {
+   "k": 22.19627851140456,
+   "covered": 1.0
+  },
+  "P_XII": {
+   "k": 18.12424969987995,
+   "covered": 1.0
+  },
+  "P_XIV": "1 usable levels",
+  "U_XCI": "1 usable levels",
+  "Pm_LX": "1 usable levels",
+  "Ge_XVII": "14 usable levels",
+  "Ge_XIX": {
+   "k": 76.21428571428571,
+   "covered": 1.0
+  },
+  "Ge_XX": {
+   "k": 37.434573829531814,
+   "covered": 1.0
+  },
+  "Ge_XXI": {
+   "k": 23.150660264105642,
+   "covered": 1.0
+  },
+  "Ge_XXII": {
+   "k": 62.82112845138055,
+   "covered": 0.92
+  },
+  "Ge_XXIII": {
+   "k": 41.570228091236494,
+   "covered": 1.0
+  },
+  "Ge_XXIV": {
+   "k": 78.1548619447779,
+   "covered": 1.0
+  },
+  "Ge_XXVI": {
+   "k": 37.593637454981994,
+   "covered": 1.0
+  },
+  "Ge_XXXI": "1 usable levels",
+  "Bi_V": "13 usable levels",
+  "Bi_VI": {
+   "k": 32.121848739495796,
+   "covered": 1.0
+  },
+  "Bi_LXXXII": "1 usable levels",
+  "Au_LXXVIII": "1 usable levels",
+  "Cd_XLVII": "1 usable levels",
+  "Br_XXV": "13 usable levels",
+  "Br_XXVI": "theory covers less than half of the lines, one group, or a list too small",
+  "Br_XXVII": {
+   "k": 78.25030012004801,
+   "covered": 1.0
+  },
+  "Br_XXVIII": {
+   "k": 43.47899159663866,
+   "covered": 1.0
+  },
+  "Br_XXXIV": "1 usable levels",
+  "Fr_LXXXVI": "1 usable levels",
+  "Ra_LXXXVII": "1 usable levels",
+  "Se_V": "14 usable levels",
+  "Se_VII": {
+   "k": 25.95018007202881,
+   "covered": 1.0
+  },
+  "Se_XXIII": {
+   "k": 46.437575030012006,
+   "covered": 1.0
+  },
+  "Se_XXIV": "14 usable levels",
+  "Se_XXV": "theory covers less than half of the lines, one group, or a list too small",
+  "Se_XXVI": {
+   "k": 77.48679471788715,
+   "covered": 1.0
+  },
+  "Se_XXVII": {
+   "k": 49.618847539015604,
+   "covered": 1.0
+  },
+  "Se_XXXI": {
+   "k": 78.98199279711885,
+   "covered": 1.0
+  },
+  "Se_XXXIII": "1 usable levels",
+  "Sb_IV": {
+   "k": 61.516806722689076,
+   "covered": 1.0
+  },
+  "Sb_VI": {
+   "k": 19.460384153661465,
+   "covered": 1.0
+  },
+  "Sb_L": "1 usable levels",
+  "Pb_LXXXI": "1 usable levels",
+  "Lu_LXX": "1 usable levels",
+  "As_III": {
+   "k": 19.269507803121247,
+   "covered": 1.0
+  },
+  "As_IV": {
+   "k": 35.36674669867947,
+   "covered": 1.0
+  },
+  "As_VI": {
+   "k": 21.814525810324128,
+   "covered": 1.0
+  },
+  "As_XXII": "5 usable levels",
+  "As_XXIII": {
+   "k": 55.85414165666266,
+   "covered": 1.0
+  },
+  "As_XXIV": {
+   "k": 52.3547418967587,
+   "covered": 1.0
+  },
+  "As_XXV": {
+   "k": 22.19627851140456,
+   "covered": 1.0
+  },
+  "As_XXVI": {
+   "k": 47.2328931572629,
+   "covered": 1.0
+  },
+  "As_XXXII": "1 usable levels",
+  "Tl_LXXX": "1 usable levels",
+  "Pd_XLV": "1 usable levels",
+  "Rn_LXXXV": "1 usable levels",
+  "Pa_XC": "1 usable levels",
+  "Po_LXXXIII": "1 usable levels",
+  "At_LXXXIV": "1 usable levels",
+  "Th_LXXXIX+calculated": {
+   "k": 32.121848739495796,
+   "covered": 1.0
+  },
+  "W_VI+calculated": "14 usable levels",
+  "W_XXXIII+calculated": "theory covers less than half of the lines, one group, or a list too small",
+  "W_XXXV+calculated": "theory covers less than half of the lines, one group, or a list too small",
+  "W_XXXVI+calculated": "theory covers less than half of the lines, one group, or a list too small",
+  "W_XL+calculated": "14 usable levels",
+  "W_XLI+calculated": {
+   "k": 23.627851140456183,
+   "covered": 1.0
+  },
+  "W_XLII+calculated": "10 usable levels",
+  "W_XLIV+calculated": {
+   "k": 44.465186074429774,
+   "covered": 1.0
+  },
+  "W_LI+calculated": "0 usable levels",
+  "W_LII+calculated": "0 usable levels",
+  "W_LIII+calculated": "1 usable levels",
+  "W_LIV+calculated": "1 usable levels",
+  "W_LVIII+calculated": {
+   "k": 80.0,
+   "covered": 1.0
+  },
+  "W_LIX+calculated": {
+   "k": 12.525210084033613,
+   "covered": 0.952
+  },
+  "W_LX+calculated": {
+   "k": 71.06062424969988,
+   "covered": 1.0
+  },
+  "W_LXI+calculated": {
+   "k": 24.04141656662665,
+   "covered": 1.0
+  },
+  "W_LXIV+calculated": {
+   "k": 27.795318127250898,
+   "covered": 1.0
+  },
+  "W_LXXIII+calculated": {
+   "k": 73.79651860744298,
+   "covered": 1.0
+  },
+  "Hf_LXXI+calculated": {
+   "k": 74.01920768307323,
+   "covered": 1.0
+  },
+  "Cu_XII+calculated": {
+   "k": 29.06782713085234,
+   "covered": 1.0
+  },
+  "Cu_XIV+calculated": {
+   "k": 20.319327731092436,
+   "covered": 1.0
+  },
+  "Cu_XV+calculated": {
+   "k": 62.121248499399755,
+   "covered": 1.0
+  },
+  "Cu_XXVI+calculated": {
+   "k": 29.195078031212486,
+   "covered": 1.0
+  },
+  "Pt_LXXVII+calculated": {
+   "k": 58.621848739495796,
+   "covered": 1.0
+  },
+  "Cs_XXVIII+calculated": {
+   "k": 25.345738295318128,
+   "covered": 1.0
+  },
+  "Cs_XXX+calculated": "12 usable levels",
+  "Cs_XLV+calculated": {
+   "k": 42.270108043217284,
+   "covered": 1.0
+  },
+  "Cs_LIV+calculated": {
+   "k": 33.33073229291717,
+   "covered": 1.0
+  },
+  "Xe_XXV+calculated": {
+   "k": 27.69987995198079,
+   "covered": 1.0
+  },
+  "Xe_XXVI+calculated": {
+   "k": 25.377551020408163,
+   "covered": 1.0
+  },
+  "Xe_XXIX+calculated": "10 usable levels",
+  "Xe_XLIII+calculated": {
+   "k": 43.447178871548616,
+   "covered": 1.0
+  },
+  "Xe_XLIV+calculated": {
+   "k": 73.89195678271308,
+   "covered": 1.0
+  },
+  "Xe_LI+calculated": "12 usable levels",
+  "Xe_LIII+calculated": {
+   "k": 32.98079231692677,
+   "covered": 1.0
+  },
+  "I_V+calculated": {
+   "k": 75.57803121248499,
+   "covered": 1.0
+  },
+  "I_VI+calculated": {
+   "k": 23.055222088835535,
+   "covered": 1.0
+  },
+  "I_VII+calculated": {
+   "k": 54.45438175270108,
+   "covered": 1.0
+  },
+  "I_VIII+calculated": {
+   "k": 16.565426170468186,
+   "covered": 1.0
+  },
+  "I_LII+calculated": {
+   "k": 32.98079231692677,
+   "covered": 1.0
+  },
+  "Re_LXXIV+calculated": {
+   "k": 58.55822328931573,
+   "covered": 1.0
+  },
+  "Ir_LXXVI+calculated": {
+   "k": 73.70108043217287,
+   "covered": 1.0
+  },
+  "Sr_XIV+calculated": "theory covers less than half of the lines, one group, or a list too small",
+  "Kr_X+calculated": "theory covers less than half of the lines, one group, or a list too small",
+  "Os_LXXV+calculated": {
+   "k": 58.65366146458583,
+   "covered": 1.0
+  },
+  "Mo_XVIII+calculated": "theory covers less than half of the lines, one group, or a list too small",
+  "Mo_XXX+calculated": {
+   "k": 53.213685474189674,
+   "covered": 0.88
+  },
+  "Mo_XXXIII+calculated": "theory covers less than half of the lines, one group, or a list too small",
+  "In_XLVIII+calculated": {
+   "k": 33.07623049219688,
+   "covered": 1.0
+  },
+  "Nb_V+calculated": {
+   "k": 35.27130852340936,
+   "covered": 1.0
+  },
+  "Nb_VI+calculated": {
+   "k": 12.716086434573828,
+   "covered": 1.0
+  },
+  "Nb_VII+calculated": {
+   "k": 71.44237695078031,
+   "covered": 1.0
+  },
+  "Nb_XV+calculated": {
+   "k": 43.224489795918366,
+   "covered": 1.0
+  },
+  "Nb_XL+calculated": {
+   "k": 40.58403361344538,
+   "covered": 1.0
+  },
+  "Hg_LXXIX+calculated": {
+   "k": 71.88775510204081,
+   "covered": 1.0
+  },
+  "Rb_XI+calculated": "theory covers less than half of the lines, one group, or a list too small",
+  "Rb_XIII+calculated": "theory covers less than half of the lines, one group, or a list too small",
+  "Rb_XXVII+calculated": {
+   "k": 72.1422569027611,
+   "covered": 1.0
+  },
+  "Rb_XXIX+calculated": "14 usable levels",
+  "Rb_XXXVI+calculated": {
+   "k": 40.48859543817527,
+   "covered": 1.0
+  },
+  "Ca_VI+calculated": {
+   "k": 75.41896758703481,
+   "covered": 0.955
+  },
+  "Ca_VII+calculated": {
+   "k": 49.04621848739496,
+   "covered": 1.0
+  },
+  "Ca_VIII+calculated": {
+   "k": 34.28511404561824,
+   "covered": 1.0
+  },
+  "Ca_XII+calculated": {
+   "k": 47.71008403361344,
+   "covered": 1.0
+  },
+  "Ca_XIII+calculated": {
+   "k": 49.20528211284514,
+   "covered": 1.0
+  },
+  "Ca_XIV+calculated": {
+   "k": 43.41536614645858,
+   "covered": 1.0
+  },
+  "Ca_XV+calculated": {
+   "k": 57.69927971188475,
+   "covered": 1.0
+  },
+  "Ca_XVI+calculated": {
+   "k": 21.814525810324128,
+   "covered": 1.0
+  },
+  "Ca_XVII+calculated": {
+   "k": 28.74969987995198,
+   "covered": 1.0
+  },
+  "Ca_XIX+calculated": {
+   "k": 33.10804321728691,
+   "covered": 1.0
+  },
+  "Sm_III+calculated": "theory covers less than half of the lines, one group, or a list too small",
+  "Sm_IV+calculated": "theory covers less than half of the lines, one group, or a list too small",
+  "Sm_LXI+calculated": {
+   "k": 33.20348139255702,
+   "covered": 1.0
+  },
+  "K_XVI+calculated": {
+   "k": 32.09003601440576,
+   "covered": 1.0
+  },
+  "K_XVIII+calculated": {
+   "k": 36.098439375750296,
+   "covered": 1.0
+  },
+  "Y_XII+calculated": {
+   "k": 16.883553421368546,
+   "covered": 1.0
+  },
+  "Y_XIII+calculated": {
+   "k": 46.7875150060024,
+   "covered": 1.0
+  },
+  "Y_XXXVIII+calculated": {
+   "k": 40.58403361344538,
+   "covered": 1.0
+  },
+  "Nd_III+calculated": "theory covers less than half of the lines, one group, or a list too small",
+  "Nd_IV+calculated": "theory covers less than half of the lines, one group, or a list too small",
+  "Nd_LIX+calculated": {
+   "k": 25.759303721488596,
+   "covered": 1.0
+  },
+  "Tc_XLII+calculated": {
+   "k": 33.93517406962785,
+   "covered": 1.0
+  },
+  "Ga_XVI+calculated": {
+   "k": 13.447779111644657,
+   "covered": 1.0
+  },
+  "Ga_XVII+calculated": {
+   "k": 13.066026410564225,
+   "covered": 1.0
+  },
+  "Ga_XXII+calculated": {
+   "k": 55.249699879951976,
+   "covered": 1.0
+  },
+  "Ga_XXV+calculated": "14 usable levels",
+  "Zn_XI+calculated": "theory covers less than half of the lines, one group, or a list too small",
+  "Zn_XVII+calculated": {
+   "k": 34.316926770708285,
+   "covered": 1.0
+  },
+  "Zn_XIX+calculated": {
+   "k": 25.918367346938776,
+   "covered": 0.947
+  },
+  "Zn_XX+calculated": {
+   "k": 62.78931572629052,
+   "covered": 1.0
+  },
+  "Zn_XXI+calculated": {
+   "k": 22.991596638655462,
+   "covered": 1.0
+  },
+  "Zn_XXII+calculated": {
+   "k": 77.32773109243698,
+   "covered": 1.0
+  },
+  "Zn_XXIV+calculated": {
+   "k": 40.10684273709484,
+   "covered": 1.0
+  },
+  "Zn_XXVII+calculated": {
+   "k": 26.490996398559425,
+   "covered": 1.0
+  },
+  "Zn_XXIX+calculated": {
+   "k": 40.61584633853541,
+   "covered": 1.0
+  },
+  "Ce_LVII+calculated": {
+   "k": 25.63205282112845,
+   "covered": 1.0
+  },
+  "Pr_LVIII+calculated": {
+   "k": 25.663865546218485,
+   "covered": 1.0
+  },
+  "Ru_XLIII+calculated": {
+   "k": 33.74429771908763,
+   "covered": 1.0
+  },
+  "Tm_LXVIII+calculated": {
+   "k": 74.0828331332533,
+   "covered": 1.0
+  },
+  "Ba_XXVI+calculated": "8 usable levels",
+  "Ba_XLVII+calculated": {
+   "k": 34.98499399759904,
+   "covered": 1.0
+  },
+  "Ba_XLVIII+calculated": "3 usable levels",
+  "Ba_LV+calculated": {
+   "k": 33.29891956782713,
+   "covered": 1.0
+  },
+  "Ta_LXXII+calculated": {
+   "k": 73.89195678271308,
+   "covered": 1.0
+  },
+  "Zr_XIV+calculated": {
+   "k": 40.93397358943577,
+   "covered": 1.0
+  },
+  "Zr_XXXIX+calculated": {
+   "k": 40.58403361344538,
+   "covered": 1.0
+  },
+  "Rh_XLIV+calculated": {
+   "k": 33.74429771908763,
+   "covered": 1.0
+  },
+  "Gd_LXIII+calculated": {
+   "k": 25.504801920768305,
+   "covered": 1.0
+  },
+  "Ag_XLVI+calculated": {
+   "k": 33.10804321728691,
+   "covered": 1.0
+  },
+  "Tb_III+calculated": "theory covers less than half of the lines, one group, or a list too small",
+  "Tb_LXIV+calculated": {
+   "k": 76.468787515006,
+   "covered": 1.0
+  },
+  "Dy_LXV+calculated": {
+   "k": 25.63205282112845,
+   "covered": 1.0
+  },
+  "La_LVI+calculated": {
+   "k": 33.26710684273709,
+   "covered": 1.0
+  },
+  "Eu_LXII+calculated": {
+   "k": 76.69147659063626,
+   "covered": 1.0
+  },
+  "Te_III+calculated": {
+   "k": 22.76890756302521,
+   "covered": 1.0
+  },
+  "Te_IV+calculated": {
+   "k": 27.349939975990395,
+   "covered": 1.0
+  },
+  "Te_V+calculated": {
+   "k": 26.236494597839133,
+   "covered": 1.0
+  },
+  "Te_VII+calculated": {
+   "k": 18.410564225690276,
+   "covered": 1.0
+  },
+  "Te_LI+calculated": {
+   "k": 25.727490996398558,
+   "covered": 1.0
+  },
+  "Ac_LXXXVIII+calculated": {
+   "k": 71.63325330132052,
+   "covered": 1.0
+  },
+  "Yb_LXIX+calculated": {
+   "k": 74.0828331332533,
+   "covered": 1.0
+  },
+  "Cl_VI+calculated": {
+   "k": 16.597238895558224,
+   "covered": 1.0
+  },
+  "Cl_VIII+calculated": "theory covers less than half of the lines, one group, or a list too small",
+  "Cl_IX+calculated": {
+   "k": 21.655462184873947,
+   "covered": 1.0
+  },
+  "Cl_X+calculated": "14 usable levels",
+  "Cl_XI+calculated": {
+   "k": 73.31932773109243,
+   "covered": 1.0
+  },
+  "Cl_XII+calculated": {
+   "k": 45.35594237695078,
+   "covered": 1.0
+  },
+  "Cl_XIII+calculated": {
+   "k": 80.0,
+   "covered": 1.0
+  },
+  "Cl_XIV+calculated": {
+   "k": 45.324129651860744,
+   "covered": 1.0
+  },
+  "Cl_XVI+calculated": {
+   "k": 33.01260504201681,
+   "covered": 1.0
+  },
+  "Er_LXVII+calculated": {
+   "k": 74.14645858343337,
+   "covered": 1.0
+  },
+  "Ho_III+calculated": {
+   "k": 53.11824729891956,
+   "covered": 1.0
+  },
+  "Ho_IV+calculated": "theory covers less than half of the lines, one group, or a list too small",
+  "Ho_LXVI+calculated": {
+   "k": 33.26710684273709,
+   "covered": 1.0
+  },
+  "Sn_IV+calculated": {
+   "k": 65.49339735894358,
+   "covered": 1.0
+  },
+  "Sn_V+calculated": {
+   "k": 14.94297719087635,
+   "covered": 1.0
+  },
+  "Sn_XLIX+calculated": {
+   "k": 33.07623049219688,
+   "covered": 1.0
+  },
+  "P_VI+calculated": {
+   "k": 28.145258103241297,
+   "covered": 1.0
+  },
+  "P_VII+calculated": {
+   "k": 38.993397358943575,
+   "covered": 0.981
+  },
+  "P_VIII+calculated": {
+   "k": 39.629651860744296,
+   "covered": 1.0
+  },
+  "P_XI+calculated": {
+   "k": 22.06902761104442,
+   "covered": 1.0
+  },
+  "P_XII+calculated": {
+   "k": 48.47358943577431,
+   "covered": 1.0
+  },
+  "P_XIV+calculated": {
+   "k": 56.77671068427371,
+   "covered": 1.0
+  },
+  "U_XCI+calculated": {
+   "k": 32.280912364945976,
+   "covered": 1.0
+  },
+  "Pm_LX+calculated": {
+   "k": 33.17166866746699,
+   "covered": 1.0
+  },
+  "Ge_XVII+calculated": {
+   "k": 80.0,
+   "covered": 1.0
+  },
+  "Ge_XIX+calculated": {
+   "k": 76.21428571428571,
+   "covered": 1.0
+  },
+  "Ge_XX+calculated": {
+   "k": 37.434573829531814,
+   "covered": 1.0
+  },
+  "Ge_XXI+calculated": {
+   "k": 23.150660264105642,
+   "covered": 1.0
+  },
+  "Ge_XXII+calculated": {
+   "k": 62.82112845138055,
+   "covered": 0.92
+  },
+  "Ge_XXIII+calculated": {
+   "k": 41.570228091236494,
+   "covered": 1.0
+  },
+  "Ge_XXIV+calculated": {
+   "k": 78.1548619447779,
+   "covered": 1.0
+  },
+  "Ge_XXVI+calculated": {
+   "k": 37.593637454981994,
+   "covered": 1.0
+  },
+  "Ge_XXXI+calculated": {
+   "k": 40.5204081632653,
+   "covered": 1.0
+  },
+  "Bi_V+calculated": "13 usable levels",
+  "Bi_VI+calculated": {
+   "k": 32.18547418967587,
+   "covered": 1.0
+  },
+  "Bi_LXXXII+calculated": {
+   "k": 71.82412965186074,
+   "covered": 1.0
+  },
+  "Au_LXXVIII+calculated": {
+   "k": 58.59003601440576,
+   "covered": 1.0
+  },
+  "Cd_XLVII+calculated": {
+   "k": 33.10804321728691,
+   "covered": 1.0
+  },
+  "Br_XXV+calculated": "13 usable levels",
+  "Br_XXVI+calculated": "theory covers less than half of the lines, one group, or a list too small",
+  "Br_XXVII+calculated": {
+   "k": 21.71908763505402,
+   "covered": 1.0
+  },
+  "Br_XXVIII+calculated": {
+   "k": 43.47899159663866,
+   "covered": 1.0
+  },
+  "Br_XXXIV+calculated": {
+   "k": 40.77490996398559,
+   "covered": 1.0
+  },
+  "Fr_LXXXVI+calculated": {
+   "k": 71.56962785114045,
+   "covered": 1.0
+  },
+  "Ra_LXXXVII+calculated": {
+   "k": 71.66506602641056,
+   "covered": 1.0
+  },
+  "Se_V+calculated": "14 usable levels",
+  "Se_VII+calculated": {
+   "k": 25.95018007202881,
+   "covered": 1.0
+  },
+  "Se_XXIII+calculated": {
+   "k": 46.37394957983193,
+   "covered": 1.0
+  },
+  "Se_XXIV+calculated": "14 usable levels",
+  "Se_XXV+calculated": "theory covers less than half of the lines, one group, or a list too small",
+  "Se_XXVI+calculated": {
+   "k": 21.71908763505402,
+   "covered": 1.0
+  },
+  "Se_XXVII+calculated": {
+   "k": 23.341536614645857,
+   "covered": 1.0
+  },
+  "Se_XXXI+calculated": {
+   "k": 24.67767106842737,
+   "covered": 1.0
+  },
+  "Se_XXXIII+calculated": {
+   "k": 40.48859543817527,
+   "covered": 1.0
+  },
+  "Sb_IV+calculated": {
+   "k": 61.516806722689076,
+   "covered": 1.0
+  },
+  "Sb_VI+calculated": {
+   "k": 19.460384153661465,
+   "covered": 1.0
+  },
+  "Sb_L+calculated": {
+   "k": 25.79111644657863,
+   "covered": 1.0
+  },
+  "Pb_LXXXI+calculated": {
+   "k": 71.95138055222088,
+   "covered": 1.0
+  },
+  "Lu_LXX+calculated": {
+   "k": 74.05102040816327,
+   "covered": 1.0
+  },
+  "As_III+calculated": {
+   "k": 19.269507803121247,
+   "covered": 1.0
+  },
+  "As_IV+calculated": {
+   "k": 35.36674669867947,
+   "covered": 1.0
+  },
+  "As_VI+calculated": {
+   "k": 21.814525810324128,
+   "covered": 1.0
+  },
+  "As_XXII+calculated": {
+   "k": 35.04861944777911,
+   "covered": 1.0
+  },
+  "As_XXIII+calculated": {
+   "k": 55.85414165666266,
+   "covered": 1.0
+  },
+  "As_XXIV+calculated": {
+   "k": 52.3547418967587,
+   "covered": 1.0
+  },
+  "As_XXV+calculated": {
+   "k": 22.19627851140456,
+   "covered": 1.0
+  },
+  "As_XXVI+calculated": {
+   "k": 21.01920768307323,
+   "covered": 1.0
+  },
+  "As_XXXII+calculated": {
+   "k": 40.55222088835534,
+   "covered": 1.0
+  },
+  "Tl_LXXX+calculated": {
+   "k": 72.01500600240095,
+   "covered": 1.0
+  },
+  "Pd_XLV+calculated": {
+   "k": 33.13985594237695,
+   "covered": 1.0
+  },
+  "Rn_LXXXV+calculated": {
+   "k": 71.76050420168067,
+   "covered": 1.0
+  },
+  "Pa_XC+calculated": {
+   "k": 32.121848739495796,
+   "covered": 1.0
+  },
+  "Po_LXXXIII+calculated": {
+   "k": 71.66506602641056,
+   "covered": 1.0
+  },
+  "At_LXXXIV+calculated": {
+   "k": 71.76050420168067,
+   "covered": 1.0
+  }
+ }
+}

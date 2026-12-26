@@ -1,0 +1,70 @@
+{
+ "frozen": "2026-12-25T22:03:32+00:00",
+ "table_sha256": "35158363f6330ca59e4c3ac1ef95958297626477587373d7ba6c10c2875d5ddf",
+ "score": "T(model) = 2 sum over events of ln[p(model) / p(smooth density)] at ln(source-frame chirp mass)",
+ "primary": "lead = T(two peaks and broken power law | 173 events) - T(frozen wave | 173 events). lead > 0 supports the conventional model against the wave, lead < 0 the wave; decided if the value lies outside the central 90% of the losing model",
+ "secondary": {
+  "does the wave add to peaks": "T(Gaussian mixture x frozen wave) - T(Gaussian mixture), both 173 events, against its distribution when the mixture is true",
+  "second harmonic": "|c(19.4)| / |c(9.7)| of all events above 4 solar masses; wave alone predicts the value under 'wave', the peaks the one under 'peaks'"
+ },
+ "second_harmonic": {
+  "wave": [
+   0.18709282787392584,
+   0.026393368175140475
+  ],
+  "peaks": [
+   0.13389828618445102,
+   0.04473746418918351
+  ]
+ },
+ "expected_lead": {
+  "50 events, frozen wave true": {
+   "quantiles_5_50_95": [
+    -14.281535873719426,
+    -5.434318087591111,
+    2.501830576665724
+   ],
+   "share_positive": 0.13425
+  },
+  "50 events, two peaks and broken power law true": {
+   "quantiles_5_50_95": [
+    -2.0069470821058033,
+    5.049564610190426,
+    11.949157565962263
+   ],
+   "share_positive": 0.87775
+  },
+  "100 events, frozen wave true": {
+   "quantiles_5_50_95": [
+    -22.584078844585477,
+    -10.773448535443103,
+    0.5018702123016848
+   ],
+   "share_positive": 0.062
+  },
+  "100 events, two peaks and broken power law true": {
+   "quantiles_5_50_95": [
+    0.19734195655650263,
+    10.143692178737812,
+    19.674997106676894
+   ],
+   "share_positive": 0.9525
+  },
+  "200 events, frozen wave true": {
+   "quantiles_5_50_95": [
+    -38.8203984270617,
+    -21.884638743859202,
+    -6.075205113107083
+   ],
+   "share_positive": 0.009
+  },
+  "200 events, two peaks and broken power law true": {
+   "quantiles_5_50_95": [
+    6.0876812435341074,
+    19.937415216992648,
+    34.074125711811554
+   ],
+   "share_positive": 0.989
+  }
+ }
+}

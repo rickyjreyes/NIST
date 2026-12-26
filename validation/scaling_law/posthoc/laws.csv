@@ -1,0 +1,22 @@
+law,kind,applies,frozen_b,gain,p,p_holm,supported,best_in_hindsight,p_hindsight
+"lines, Hartree-Fock, counts per array",atomic structure,164,1.901,100.9,0.0002,0.004199,True,167.1,0.0002
+"arrays, Hartree-Fock means and widths (closed form)",atomic structure,164,1.605,74.29,0.0002,0.004199,True,132.4,0.0002
+"arrays, Hartree-Fock energies",atomic structure,164,1.145,23.74,0.0002,0.004199,True,54.97,0.0002
+"arrays, hydrogen formula",atomic structure,155,0.5821,4.712,0.0002,0.004199,True,10.26,0.0002
+coverage: k = c / range,coverage,230,1.5,4.473,0.0012,0.0204,False,5.968,0.0005999
+scale invariance: one free k for all,scale invariance,230,0.5,0.9856,0.04159,0.6655,False,1.378,0.07738
+power law in electron number,empirical,230,0.5,0.5602,0.08078,1,False,0.5602,0.1984
+power law in Z,empirical,230,0.5,0.2957,0.08818,1,False,0.2957,0.2456
+same k as the neighbouring ion,empirical,86,0.5,0.4344,0.1388,1,False,0.4344,0.2559
+power law in radius,empirical,230,0.5,0.1036,0.2164,1,False,2.712,0.018
+power law in effective charge,empirical,230,1,-0.6569,0.2665,1,False,1.901,0.04639
+power law in charge + 1,empirical,230,0.5,-0.214,0.2727,1,False,1.796,0.05419
+"power law in Z, charge, effective charge, radius",empirical,230,0.5,-2.393,0.3263,1,False,0,1
+WCT: 4 pi / ln(3/2) for all,WCT,230,0.5,-0.6051,0.3709,1,False,0,1
+power law in ionization energy,empirical,230,1,-1.701,0.5223,1,False,0,1
+WCT: whole turns in the range of the list,WCT,230,0,0,1,1,False,0,1
+confinement between shell radii,WCT,191,0,0,1,1,False,0,1
+confinement between nucleus and atom,WCT,230,0,0,1,1,False,0,1
+"arrays, Slater screening",atomic structure,163,0,0,1,1,False,0,1
+same k as the isoelectronic neighbour,empirical,93,0,0,1,1,False,0.3733,0.2817
+harmonics of one free base frequency,WCT,230,0,0,1,1,False,3.997,0.2354

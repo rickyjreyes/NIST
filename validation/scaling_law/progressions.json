@@ -1,0 +1,251 @@
+{
+ "element": {
+  "observed": {
+   "chains": 32,
+   "spectra": 161,
+   "step": 0.4244425714634629,
+   "step_shuffled": 0.47527197456867615,
+   "p_step": 0.00974951252437378,
+   "trend": -0.25147456709956706,
+   "p_trend": 0.013399330033498325,
+   "strength": 0.5774215367965368,
+   "strength_shuffled": 0.49359893465908955,
+   "p_strength": 0.03234838258087096,
+   "ordered": 1,
+   "ordered_shuffled": 0.96915,
+   "p_ordered": 0.6352182390880456,
+   "eligible_ordered": 22
+  },
+  "twin0": {
+   "chains": 32,
+   "spectra": 161,
+   "step": 0.41711946781168424,
+   "step_shuffled": 0.46705103769732137,
+   "p_step": 0.004499775011249437,
+   "trend": 0.08832521645021646,
+   "p_trend": 0.38543072846357684,
+   "strength": 0.497849025974026,
+   "strength_shuffled": 0.49333960768398044,
+   "p_strength": 0.4549272536373181,
+   "ordered": 2,
+   "ordered_shuffled": 0.9728,
+   "p_ordered": 0.2536373181340933,
+   "eligible_ordered": 22
+  },
+  "twin1": {
+   "chains": 32,
+   "spectra": 161,
+   "step": 0.5132706616543408,
+   "step_shuffled": 0.522072612425176,
+   "p_step": 0.35983200839958,
+   "trend": -0.0556141774891775,
+   "p_trend": 0.5835208239588021,
+   "strength": 0.5109036796536798,
+   "strength_shuffled": 0.4933489549512994,
+   "p_strength": 0.34528273586320685,
+   "ordered": 0,
+   "ordered_shuffled": 0.8785,
+   "p_ordered": 1.0,
+   "eligible_ordered": 22
+  },
+  "theory": {
+   "chains": 29,
+   "spectra": 150,
+   "step": 0.45632062903674503,
+   "step_shuffled": 0.4939350781314707,
+   "p_step": 0.049147542622868856,
+   "trend": -0.052119719361098674,
+   "p_trend": 0.6179191040447978,
+   "strength": 0.5692566054635021,
+   "strength_shuffled": 0.4827714128974493,
+   "p_strength": 0.03559822008899555,
+   "ordered": 3,
+   "ordered_shuffled": 0.89125,
+   "p_ordered": 0.05469726513674316,
+   "eligible_ordered": 21
+  },
+  "observed, spectra with theory": {
+   "chains": 29,
+   "spectra": 150,
+   "step": 0.4216394411890873,
+   "step_shuffled": 0.4738029842947887,
+   "p_step": 0.009449527523623819,
+   "trend": -0.25778474399164053,
+   "p_trend": 0.013549322533873306,
+   "strength": 0.5829676071055382,
+   "strength_shuffled": 0.4826937304075268,
+   "p_strength": 0.017799110044497773,
+   "ordered": 1,
+   "ordered_shuffled": 0.9124,
+   "p_ordered": 0.6146192690365482,
+   "eligible_ordered": 21
+  },
+  "longest run": {
+   "observed": {
+    "members": 7,
+    "chains": [
+     "16/0",
+     "78/0"
+    ],
+    "p": 0.008359916400835991
+   },
+   "twin0": {
+    "members": 4,
+    "chains": [
+     "12/0",
+     "14/0",
+     "18/0",
+     "38/0",
+     "54/0"
+    ],
+    "p": 0.994470055299447
+   },
+   "twin1": {
+    "members": 5,
+    "chains": [
+     "78/0"
+    ],
+    "p": 0.47560524394756054
+   },
+   "theory": {
+    "members": 6,
+    "chains": [
+     "78/0"
+    ],
+    "p": 0.07665923340766592
+   }
+  },
+  "steps": {
+   "pairs": 121,
+   "same_sign": 0.6776859504132231,
+   "spearman": 0.337711692182631,
+   "p": 0.0001999600079984003
+  }
+ },
+ "isoelectronic": {
+  "observed": {
+   "chains": 36,
+   "spectra": 160,
+   "step": 0.4007249354324694,
+   "step_shuffled": 0.4498857017819921,
+   "p_step": 0.0026498675066246686,
+   "trend": -0.30298220298220296,
+   "p_trend": 0.0026498675066246686,
+   "strength": 0.5990139490139489,
+   "strength_shuffled": 0.5393901001082263,
+   "p_strength": 0.07414629268536573,
+   "ordered": 1,
+   "ordered_shuffled": 0.4811,
+   "p_ordered": 0.3928803559822009,
+   "eligible_ordered": 17
+  },
+  "twin0": {
+   "chains": 36,
+   "spectra": 160,
+   "step": 0.42761440016924945,
+   "step_shuffled": 0.4065034667988534,
+   "p_step": 0.8790560471976401,
+   "trend": -0.00829725829725831,
+   "p_trend": 0.9356032198390081,
+   "strength": 0.5204184704184703,
+   "strength_shuffled": 0.5393412827681587,
+   "p_strength": 0.6715164241787911,
+   "ordered": 1,
+   "ordered_shuffled": 0.47285,
+   "p_ordered": 0.3873806309684516,
+   "eligible_ordered": 17
+  },
+  "twin1": {
+   "chains": 36,
+   "spectra": 160,
+   "step": 0.480238370728957,
+   "step_shuffled": 0.4944481006848348,
+   "p_step": 0.263886805659717,
+   "trend": -0.11075036075036075,
+   "p_trend": 0.2822358882055897,
+   "strength": 0.5962722462722464,
+   "strength_shuffled": 0.5390254208754202,
+   "p_strength": 0.08289585520723963,
+   "ordered": 1,
+   "ordered_shuffled": 0.47925,
+   "p_ordered": 0.3928803559822009,
+   "eligible_ordered": 17
+  },
+  "theory": {
+   "chains": 31,
+   "spectra": 145,
+   "step": 0.3831409814514549,
+   "step_shuffled": 0.4018005112937622,
+   "p_step": 0.1465926703664817,
+   "trend": -0.13540706605222735,
+   "p_trend": 0.200089995500225,
+   "strength": 0.5522762184052508,
+   "strength_shuffled": 0.5184399102778918,
+   "p_strength": 0.22293885305734712,
+   "ordered": 0,
+   "ordered_shuffled": 0.47705,
+   "p_ordered": 1.0,
+   "eligible_ordered": 17
+  },
+  "observed, spectra with theory": {
+   "chains": 31,
+   "spectra": 145,
+   "step": 0.38639831051059903,
+   "step_shuffled": 0.42697848260503923,
+   "p_step": 0.012449377531123443,
+   "trend": -0.3034632034632035,
+   "p_trend": 0.0039998000099995,
+   "strength": 0.5504678117581342,
+   "strength_shuffled": 0.5184548711772121,
+   "p_strength": 0.2327883605819709,
+   "ordered": 1,
+   "ordered_shuffled": 0.48035,
+   "p_ordered": 0.3944302784860757,
+   "eligible_ordered": 17
+  },
+  "longest run": {
+   "observed": {
+    "members": 4,
+    "chains": [
+     "4/4",
+     "38/38"
+    ],
+    "p": 0.985910140898591
+   },
+   "twin0": {
+    "members": 4,
+    "chains": [
+     "5/5",
+     "11/11",
+     "18/18",
+     "24/24"
+    ],
+    "p": 0.985510144898551
+   },
+   "twin1": {
+    "members": 4,
+    "chains": [
+     "5/5",
+     "7/7",
+     "8/8",
+     "18/18",
+     "24/24"
+    ],
+    "p": 0.9851201487985121
+   },
+   "theory": {
+    "members": 7,
+    "chains": [
+     "7/7"
+    ],
+    "p": 0.005099949000509995
+   }
+  },
+  "steps": {
+   "pairs": 114,
+   "same_sign": 0.6052631578947368,
+   "spearman": 0.24338510763249024,
+   "p": 0.004599080183963208
+  }
+ }
+}
