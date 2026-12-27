@@ -1,0 +1,28 @@
+{
+ "source_sha256": "bdd2f1c9844dc3eb90df50ea80e98fae6e6195fdda800b4d4bdd3c98e545e4c7",
+ "lines": 26351,
+ "nist_lines": 9862,
+ "not_in_nist": 19380,
+ "K2 all lines": {
+  "lines": 26351,
+  "statistic": 41.11237119831738,
+  "clump_strength": 0.3,
+  "clump_range": 0.15,
+  "exceedances": 6788,
+  "trials": 20000,
+  "p": 0.3394330283485826,
+  "highest_peak_at": 22.387154861944776,
+  "p_highest_peak_anywhere": 0.8032098395080246
+ },
+ "K3 lines that NIST does not list": {
+  "lines": 19380,
+  "statistic": 5.800009294918007,
+  "clump_strength": 0.3,
+  "clump_range": 0.0015,
+  "exceedances": 9607,
+  "trials": 20000,
+  "p": 0.48037598120093994,
+  "highest_peak_at": 19.046818727490997,
+  "p_highest_peak_anywhere": 0.11829408529573521
+ }
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": "independent_atomic_replication_v1_result",
+  "protocol": "config/independent_atomic_replication_v1.json",
+  "git_commit": "1896bb79de3b24c8fa0392783330332947b098a9",
+  "source": {
+    "catalog": "Kurucz CD-ROM 23 / GFALL atomic line catalog",
+    "input": "external/kurucz/gfall.dat",
+    "sha256": "bdd2f1c9844dc3eb90df50ea80e98fae6e6195fdda800b4d4bdd3c98e545e4c7"
+  },
+  "selection": {
+    "source_rows": 564988,
+    "feii_code_rows": 45815,
+    "nonnegative_finite_energy_rows": 45815,
+    "in_frozen_wavenumber_range_rows": 26362,
+    "exact_duplicate_wavenumbers_removed": 11,
+    "retained_lines": 26351,
+    "wavenumber_min": 5722.63400000001,
+    "wavenumber_max": 49990.698
+  },
+  "primary": {
+    "target_k": 31.3265,
+    "retained_lines": 26351,
+    "bins": 160,
+    "baseline_sigma_bins": 6,
+    "degree": 1,
+    "amplitude": 0.0734364049332949,
+    "phase": -0.573709248213794,
+    "observed_deltaD": 70.028684032457,
+    "null_n": 5000,
+    "exceedances": 0,
+    "empirical_p": 0.0001999600079984,
+    "null_mean": 2.94800759322926,
+    "null_sd": 2.73265812209971,
+    "null_z": 24.547774892413,
+    "null_q95": 8.41316127958595
+  },
+  "classification": "PASS",
+  "exploratory": {
+    "k_best": 21.9735894357743,
+    "deltaD_best": 100.347435396679,
+    "amplitude_best": 0.0867787316394227,
+    "phase_best": -1.52076335978049,
+    "target_relative_offset": 0.298562257648499,
+    "primary_classification_unchanged": true
+  },
+  "claim_boundary": "catalog-level replication only; does not by itself constitute an independent laboratory experiment or establish WCT as the causal mechanism"
+}
