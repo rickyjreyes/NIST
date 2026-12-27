@@ -57,7 +57,7 @@ def main():
         # any pair, any whole number up to 5
         fit = np.array([[(np.abs(np.log(2 * np.pi * np.arange(1, 6)[:, None] / rows[b][1][None] / k[i])) < .03).any() for b in N] for i in range(len(N))])
         zf = fit[np.arange(len(N)), P].mean(1)
-        out[name] = dict(ions=len(N), median_k=float(np.median(k)), median_rule=float(np.median(K)), below_the_lowest_k_searched=float((K < 5).mean()),
+        out[name] = dict(ions=len(N), median_k=float(np.median(k)), median_rule=float(np.median(K)),
                          correlation=dict(value=c, chance=float(z.mean()), p=float(((z >= c).sum() + 1) / (DRAWS + 1))), correlation_without_length=dict(value=c1, chance=float(z1.mean()), p=float(((z1 >= c1).sum() + 1) / (DRAWS + 1))),
                          within_3_percent=dict(value=float(h(K).mean()), chance=float(zh.mean()), p=float(((zh >= h(K).mean() - 1e-12).sum() + 1) / (DRAWS + 1))),
                          some_pair_and_n_up_to_5=dict(value=float(np.diag(fit).mean()), chance=float(zf.mean()), p=float(((zf >= np.diag(fit).mean() - 1e-12).sum() + 1) / (DRAWS + 1))))

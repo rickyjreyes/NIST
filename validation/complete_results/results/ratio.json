@@ -3,7 +3,6 @@
   "ions": 556,
   "median_k": 36.9895,
   "median_rule": 19.238170950790416,
-  "below_the_lowest_k_searched": 0.17446043165467626,
   "correlation": {
    "value": 0.15398750961389585,
    "chance": 0.0026932680376581686,
@@ -29,7 +28,6 @@
   "ions": 556,
   "median_k": 36.9895,
   "median_rule": 19.60512859312056,
-  "below_the_lowest_k_searched": 0.1564748201438849,
   "correlation": {
    "value": 0.06792123409349483,
    "chance": 0.001940198654234232,

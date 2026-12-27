@@ -1,0 +1,35 @@
+{
+ "draws_per_amplitude": 4000,
+ "lists": {
+  "NIST": {
+   "lines": 9862,
+   "observed": 305.30928746442476,
+   "limit_5_percent": 287.8227522017059,
+   "upper_95": 0.428,
+   "upper_99": 0.4991111111111111,
+   "amplitude_seen_in_80_percent": 0.3339449541284404,
+   "amplitude_seen_in_95_percent": 0.4121212121212121,
+   "lower_95": 0.036818181818181826
+  },
+  "Kurucz, all": {
+   "lines": 26351,
+   "observed": 41.11237119831738,
+   "limit_5_percent": 116.3664501997479,
+   "upper_95": 0.11727941176470588,
+   "upper_99": 0.14458762886597937,
+   "amplitude_seen_in_80_percent": 0.12479091995221028,
+   "amplitude_seen_in_95_percent": 0.16333333333333327,
+   "lower_95": 0.0
+  },
+  "Kurucz, not in NIST": {
+   "lines": 19380,
+   "observed": 5.800009294918007,
+   "limit_5_percent": 22.69308883166993,
+   "upper_95": 0.05740384615384615,
+   "upper_99": 0.07278846153846154,
+   "amplitude_seen_in_80_percent": 0.0667340191036003,
+   "amplitude_seen_in_95_percent": 0.08650306748466258,
+   "lower_95": 0.0
+  }
+ }
+}
