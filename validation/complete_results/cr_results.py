@@ -131,6 +131,10 @@ def ions():
         for k, d in get(f, "endpoints").items():
             if not k.startswith("N7"):
                 add(g, s, kind.get(k[:2], "conventional"), "blind", k, d.get("value"), d.get("chance"), d["p"], 1, "exchanged between sequences", True, f"validation/{f}")
+    for r in ("calculated", "measured"):
+        for q, t in (("correlation", "ln k follows ln(2π/ln q)"), ("within_3_percent", "k = 2π/ln q within 3%"), ("some_pair_and_n_up_to_5", "some pair with n up to 5 within 3%")):
+            d = get("complete_results/results/ratio.json", r, q)
+            add("examined ions", "This study", "one pair", "examined", f"556 ions, two largest groups, {r} energies: {t}" if q[0] != "s" else f"556 ions, {r} energies: {t}", d["value"], d["chance"], d["p"], 1, "exchanged between sequences", True, f"validation/complete_results/results/ratio.json: {r}/{q}", False)
     C, J = "physical_closure/results/closure.json", "complete_results/results/controls.json"
     for r, k in (("measured", "one pair"), ("Hartree-Fock", "one pair")):
         d = get(C, "rules", r, "pair rule, k within 3%")
