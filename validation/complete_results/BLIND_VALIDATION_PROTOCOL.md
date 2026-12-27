@@ -51,3 +51,6 @@ The assignment "photon energy = √λ of one loop" is ours; the manuscript does 
 **B6. What the examined molecules lead us to expect** (102, development only): direct 0.93 and 75%; one pair 11%; fundamental 0%; loop 0.03, ladder 0.49, loss by stretching −0.13, partial −0.04. So W2 to W5 are expected to fail. They are tested because they are the only WCT-specific statements available, and new data could contradict the expectation.
 
 **B7. Order.** Protocol and code; predictions with hashes; download; constants; one evaluation. Each step is a commit of its own.
+
+**B8. Code and power** (written while part A ran and before any molecule was opened). `cr_blind.py` and `cr_models.py` compute the endpoints; `python cr_blind.py develop` gives the numbers of B6 and what the test can see. A curve in which the loop makes up 20% and conventional physics 80% is found by W3 and W5 with 40 molecules in practically every trial. W5 finds 10%. W4 needs about 50%. The exchange within a class is a hard control: molecules of one class resemble each other, so chance is 0.83 for V1 and 47% for V2 on the examined molecules.
+Kinds with fewer than 3 molecules are left out of V1, V2, W1 and W2. In V4 only molecules count whose two nearest neighbours differ. A missing D is set to 4B³/ω², and so is a D more than 100 times larger; a missing ωx is zero.
