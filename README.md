@@ -235,3 +235,17 @@ Rscript R/compare_python_r.R \
 
 R outputs are written under `outputs_r/` and `tables_r/` so the canonical
 Python results under `outputs/` and `tables/` are never modified.
+
+## Licence
+
+**All rights reserved.** You may run this repository for non-commercial scientific review,
+verification and replication, and publish what you find, including criticism. Any other use,
+including commercial use and redistribution, needs the author's written permission, and no patent
+licence is granted. The [LICENSE](LICENSE) has the full terms. It is a custom licence that legal
+counsel has not yet reviewed.
+
+NIST spectral data keep their own terms. Third-party material and works published elsewhere keep
+their own licences.
+
+The R package metadata previously stated "License: MIT". Any rights already granted by that
+statement are not withdrawn.

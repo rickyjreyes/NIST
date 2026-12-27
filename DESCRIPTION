@@ -12,7 +12,7 @@ Description: An independent R computational reproduction of the canonical
     parametric Poisson bootstrap. This is a computational reproduction only; it
     is not an independent dataset, an independent scientific confirmation, nor
     endorsed/certified/validated by NIST. NIST is the data provider only.
-License: MIT
+License: file LICENSE
 Encoding: UTF-8
 Depends: R (>= 4.1.0)
 Imports:
