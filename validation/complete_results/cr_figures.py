@@ -1,4 +1,4 @@
-"""python cr_figures.py band <gfall.dat> -> results/fe_band.csv;  python cr_figures.py -> figures/fig1_fe.png, fig2_overview.png"""
+"""python cr_figures.py band <gfall.dat> -> results/fe_band.csv;  python cr_figures.py -> figures/fig1_fe.png, fig2_overview.png, fig3_power.png"""
 import csv
 import sys
 from pathlib import Path
@@ -78,6 +78,25 @@ def fig2(plt):
     f.savefig(CR / "figures" / "fig2_overview.png", dpi=200, bbox_inches="tight")
 
 
+def fig3(plt):
+    f, ax = plt.subplots(figsize=(7.4, 4.1))
+    D = list(csv.DictReader(open(CR / "fe_power.csv")))
+    for n, c, t, x, y in (("Kurucz, not in NIST", GREEN, "Kurucz,\nlines not\nin NIST", .004, .84), ("Kurucz, all", BLUE, "Kurucz,\nall lines", .152, .80), ("NIST", ORANGE, "NIST", .345, .75)):
+        q = np.array([(float(r["amplitude"]), float(r["power"])) for r in D if r["list"] == n])
+        ax.plot(*q.T, color=c, lw=2, marker="o", ms=5, mec="white", mew=.8)
+        ax.text(x, y, t, color=INK, fontsize=9, va="center")
+    ax.axvline(.25, color=GRAY, lw=1, ls="--")
+    ax.text(.256, .12, "amplitude measured in NIST", color=INK, fontsize=9, va="bottom")
+    ax.axhline(.05, color=GRAY, lw=.8, ls=":")
+    ax.text(.6, .06, "false alarms 5%", color=INK, fontsize=8.5, ha="right", va="bottom")
+    ax.set_xlim(-.005, .605), ax.set_ylim(0, 1.03)
+    ax.set_xlabel("amplitude A of the wave put into clumped lists", color=INK), ax.set_ylabel("share of lists in which it is found", color=INK)
+    ax.set_title("A wave as strong as in NIST would have shown up in Kurucz's list", loc="left", fontsize=11, color=INK)
+    style(ax)
+    f.tight_layout()
+    f.savefig(CR / "figures" / "fig3_power.png", dpi=170)
+
+
 if __name__ == "__main__":
     if sys.argv[1:2] == ["band"]:
         band(sys.argv[2])
@@ -86,4 +105,4 @@ if __name__ == "__main__":
         matplotlib.use("Agg")
         import matplotlib.pyplot as plt
         (CR / "figures").mkdir(exist_ok=True)
-        fig1(plt), fig2(plt)
+        fig1(plt), fig2(plt), fig3(plt)
