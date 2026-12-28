@@ -204,6 +204,27 @@ Paper-style account: [`MANUSCRIPT.md`](validation/collective_closure/MANUSCRIPT.
 - **The inputs are conventional quantum mechanics.** Nothing here is specific to WCT, and no new law is shown.
 - **Between atoms, black holes, CMS and LHCb** no transformation has been derived. That is unresolved, not disproved.
 
+## Complete results and final verdict
+
+[`validation/complete_results/CONCLUSIONS.md`](validation/complete_results/CONCLUSIONS.md) closes the investigation: all frozen
+tests run, every p-value accounted for, main numbers repeated by a second program.
+
+- **Conventional physics predicts the recurrences.** 88 ions and 86 molecules that were not seen before, predictions frozen first.
+- **Fe II:** the author's frozen test on Kurucz's list passes (p = 0.0002, independent lines). With clumped lines p = 0.34, in lines
+  NIST does not list 0.48. The peak stays in place in all ten binnings, and so does the peak of 93% of clumped lists without a wave.
+- **No statement specific to WCT survives** against conventional physics. One pair of energies with a whole number does not predict k,
+  and the WCT loop fails on the new molecules.
+- **The scale-winding map cannot be tested yet:** the theory does not say which curve, modes, exponent and winding number belong to a system.
+
+Reports: [molecules](validation/complete_results/MOLECULAR_BLIND_VALIDATION_REPORT.md),
+[Fe II and Kurucz](validation/complete_results/FEII_KURUCZ_NULL_AND_POWER.md),
+[bin stability](validation/complete_results/BIN_STABILITY_FROZEN_RESULT.md),
+[all p-values](validation/complete_results/FREQUENTIST_SIGNIFICANCE_REPORT.md),
+[conventional against WCT](validation/complete_results/CONVENTIONAL_VS_WCT_COMPARISON.md),
+[across domains](validation/complete_results/CROSS_DOMAIN_MECHANISM_STATUS.md),
+[what failed](validation/complete_results/NEGATIVE_RESULTS.md),
+[inventory of all studies](validation/complete_results/COMPLETE_SPECTRAL_RESULTS_INVENTORY.md).
+
 ## Repository layout
 
 ```
@@ -236,6 +257,7 @@ validation/                                   # start with the REPORT.md of each
   physical_closure/                           # scale-winding relation and transition groups, all NIST lists, blind test
   collective_closure/                         # atoms, black holes, particle spectra: collective law, reserved data, GWTC-7
   scale_relations/                            # why scales differ: molecules (frozen test), ions, what is missing between domains
+  complete_results/                           # final verdict: frozen molecule test, Kurucz, bin stability, registry of all p-values
   expanded_spectra/  atomic_signatures/  configuration_selection/   # earlier studies
 ```
 

@@ -33,6 +33,8 @@ AGAINST = {"E1 ", "E5 ", "E6 ", "E11", "E12", "E14", "E15", "E16", "N5 ", "W3 "}
 def add(group, study, kind, data, text, value, chance, p, search=1, null="", adequate=True, source="", floor=None, note=""):
     """kind: identity-free class of the statement. pattern: a recurrence exists; conventional; one pair; WCT; constant; relation"""
     floor = floor if floor is not None else any(abs(p * (n + 1) - 1) < 1e-6 for n in DRAWS)
+    if text.startswith(("NC2 ", "C7 ")):  # controls of study 13 that test the geometry
+        kind = "WCT against chance" if text[0] == "N" else "WCT against conventional"
     if kind == "WCT":
         kind = "WCT against chance" if text[:3] in AGAINST else "WCT against conventional"
     ROWS.append(dict(id=f"S{len(ROWS) + 1:03d}", group=group, study=study, kind=kind, data=data, statement=text, value=value, chance=chance, p_local=p, p_search=min(1., p * search) if not isinstance(search, tuple) else search[0], null=null, null_adequate=adequate, p_is_limit=bool(floor), source=source, note=note))
@@ -68,6 +70,11 @@ def fe():
     for q, t in (("K2 all lines", "the same with clumped lines"), ("K3 lines that NIST does not list", "the same, only lines missing in NIST")):
         d = get("complete_results/results/kurucz_clumped.json", q)
         add("Fe II, Kurucz", "This study", "pattern", "other catalogue", t, d["statistic"], None, d["p"], 1, "clumped lines, corrected", True, f"validation/complete_results/results/kurucz_clumped.json: {q}", False)
+    q = CR / "author_protocols" / "output" / "resolution_invariant_v1_null_summary.csv"
+    if q.exists():
+        w = max(csv.DictReader(open(q)), key=lambda r: float(r["global_p"]))
+        v = next(csv.DictReader(open(q.with_name("resolution_invariant_v1_verdict.csv"))))
+        add("Fe II", "Author's protocol V2", "pattern", "examined", "highest peak at each of 10 bin numbers, largest p", float(w["observed_max_deltaD"]), None, float(w["global_p"]), 1, P, False, "validation/complete_results/author_protocols/output", None, f"verdict of the protocol: {v['classification']}")
     for t, p, s in (("Fe II, scan of all k, blocks of residuals", .0006, .0118), ("Co II, k = 30.2, scan of all k", .0002, .0118)):
         add("Fe II" if t[0] == "F" else "single spectra", "Author's final audit", "pattern", "examined", t, None, None, p, (s,), "Poisson-like and residual blocks", False, AUDIT, None, "author's verdict: conditional; held-out likelihood and 70% binning stability fail")
     return C

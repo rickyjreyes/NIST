@@ -105,3 +105,83 @@ def test_table_is_what_the_script_writes(tmp_path):
     finally:
         (CR / "results.csv").write_bytes(before[0]), (CR / "results" / "summary.json").write_bytes(before[1])
     assert R.DRAWS
+
+
+def test_frozen_files_are_unchanged_and_older_than_the_constants():
+    F = json.loads((CR / "rule.json").read_text())["sha256"]
+    assert {f: sha(CR / f) for f in F} == F
+    t = lambda f: subprocess.run(["git", "log", "--reverse", "--format=%ct", "--", str(CR / f)], capture_output=True, text=True, cwd=ROOT).stdout.split()
+    p, c, b = t("predictions.npz"), t("constants.csv"), t("results/blind.json")
+    if len(p) and len(c) and p[0] != c[0]:  # a shallow clone has no order
+        assert int(p[0]) < int(c[0]) < int(b[0]) and len(p) == 1
+
+
+def test_blind_result_belongs_to_frozen_molecules_and_none_was_seen_before():
+    C = list(csv.DictReader(open(CR / "constants.csv")))
+    P = {(r["a"], r["b"]): r["set"] for r in csv.DictReader(open(CR / "predictions.csv"))}
+    old = {(r["a"], r["b"]) for r in csv.DictReader(open(ROOT / "validation" / "scale_relations" / "constants.csv"))}
+    N = [(r["a"], r["b"]) for r in C]
+    assert len(set(N)) == 86 and set(N) <= set(P) and not set(N) & old and sum(P[n] == "new" for n in N) == 84
+
+
+def test_blind_verdicts_follow_the_registered_correction():
+    from cr_blind import holm
+    B = J("blind")
+    p = {n: e["p"] for n, e in (B["endpoints"] | B["kurucz"]).items() if "p" in e}
+    q = dict(zip(p, holm(np.array(list(p.values())))))
+    assert len(p) == 11
+    for n, e in B["endpoints"].items():
+        if "p" in e:
+            assert e["p_corrected"] == pytest.approx(q[n]) and e["passed"] == (q[n] <= .05)
+    assert {n[:2] for n, e in B["endpoints"].items() if e.get("passed")} == {"V1", "V2", "V4"}
+
+
+def test_second_program_agrees():
+    V, W = J("verify"), J("verify_rest")
+    assert V["molecules"] == 86 and V["same_k"] == 1 and V["largest_difference_of_a_match"] < 1e-4
+    for e in V["endpoints"].values():
+        assert e["value"] == pytest.approx(e["first_value"], abs=1e-4)
+        s = np.sqrt(2 * max(e["p"], 1e-5) * (1 - min(e["p"], 1 - 1e-5)) / 200000)
+        assert abs(e["p"] - e["first_p"]) < 5 * s + 1e-5
+    for n in ("K2 all lines", "K3 lines that NIST does not list"):
+        assert abs(W[n]["p"] - W[n]["first_p"]) < .02 and W[n]["statistic"] == pytest.approx(W[n]["first_statistic"], abs=1e-3)
+    assert W["corrections"]["largest_relative_difference"] < 1e-4 and not W["frozen files"]["changed"]
+
+
+def test_second_program_finds_a_planted_wave_and_nothing_in_equal_spacing():
+    import cr_verify as V
+    r = np.random.default_rng(3)
+    u = np.linspace(0, 1, 6000)
+    l = 9 + 3 * u + .3 / 25 * np.sin(25 * 3 * u) + r.normal(0, 1e-4, 6000)
+    c, R, k = V.curve(np.exp(l))
+    assert abs(k - 25) < .3 and np.nanmax(c) > 100
+    assert np.nanmax(V.curve(np.exp(9 + 3 * u))[0]) < 30
+
+
+def test_registry_is_complete():
+    R = json.loads((CR / "registry.json").read_text())
+    S = R["statements"]
+    assert [s["id"] for s in S] == [r["id"] for r in ROWS]
+    assert all(s[c] for s in S for c in ("prediction", "acceptance", "status", "dataset", "independent_units", "null_reason", "power", "shares_data_with"))
+    assert not [s for s in S if s["wct_specific"] and s["tests_what"] == "WCT against conventional" and s["null_adequate"] and s["p_corrected"] <= .05]
+    assert not [s for s in S if s["family"] in ("F1", "F2", "F3", "F4", "F6", "F12", "F13", "F14") and s["null_adequate"] and s["p_corrected"] <= .05]
+
+
+def test_simulation_counts():
+    from cr_registry import simulation
+    assert simulation(1 / 500001)[:3] == (500000, 0, 0.) and simulation(1 / 500001)[3] == pytest.approx(3 / 500000, rel=.01)
+    n, r, lo, hi = simulation(43 / 20001)
+    assert (n, r) == (20000, 42) and lo < 42 / 20000 < hi
+
+
+def test_bin_stability_follows_the_frozen_rule():
+    O = CR / "author_protocols" / "output"
+    T = {n: list(csv.DictReader(open(O / f"resolution_invariant_v1_{n}.csv"))) for n in ("observed", "null_summary", "injection_summary", "verdict", "top_peaks")}
+    d = json.loads((CR / "author_protocols" / "resolution_invariant_protocol_v1.json").read_text())
+    r, k = d["decision_rules"], d["target_k"]
+    assert [int(x["bins"]) for x in T["observed"]] == d["bin_grid"] and all(int(x["null_n"]) == 5000 for x in T["null_summary"]) and len(T["injection_summary"]) == 30
+    win = np.mean([abs(float(x["k_best"]) / k - 1) <= .02 for x in T["observed"]])
+    top = np.mean([any(abs(float(p["k"]) / k - 1) <= .02 for p in T["top_peaks"] if p["bins"] == x["bins"]) for x in T["observed"]])
+    I = lambda a: [float(x["sig_correct_prob"]) for x in T["injection_summary"] if float(x["amplitude_ratio"]) == a]
+    ok = win >= r["winner_target_retention_min"] and top >= r["target_top5_retention_min"] and max(I(0)) <= .05 and min(I(1)) >= .8 and max(float(x["significant_target_lock_rate"]) for x in T["null_summary"]) <= .05
+    assert T["verdict"][0]["classification"] == ("PASS" if ok else "FAIL")

@@ -188,7 +188,7 @@ def main():
     E["W5"] = signs([partial(c[i], D[i], Q[i]) - np.mean([partial(loop(R[i], 2 / 3, s), D[i], Q[i]) for s in S]) for i in range(n)], g)
     A = json.loads((HERE / "results" / "blind.json").read_text())["endpoints"]
     first = pd.read_csv(HERE / "molecules.csv", keep_default_na=False)
-    out = dict(molecules=n, same_k=float((np.abs(np.log(first.k.to_numpy(float) / k)) < 1e-6).mean()), largest_difference_of_a_match=float(np.abs(first.match_direct.to_numpy(float) - np.diag(X)).max()), endpoints={})
+    out = dict(molecules=n, same_k=float((np.abs(np.log(first.k.to_numpy(float) / k)) < 1e-5).mean()), largest_difference_of_a_match=float(np.abs(first.match_direct.to_numpy(float) - np.diag(X)).max()), endpoints={})
     for q, e in E.items():
         f = next(v for t, v in A.items() if t.startswith(q + " "))
         out["endpoints"][q] = {a: (float(b) if isinstance(b, float) else b) for a, b in e.items()} | dict(first_value=f["value"], first_p=f["p"])

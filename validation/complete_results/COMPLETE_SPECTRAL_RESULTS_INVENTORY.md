@@ -1,6 +1,6 @@
 # Inventory of all spectral results
 
-Scope: [`RESEARCH_SCOPE.md`](../../RESEARCH_SCOPE.md). Every study once, with what passed and what failed. Numbers, nulls and corrected p-values are in [`results.csv`](results.csv) (one row per statement) and [`all_pvalues.csv.gz`](all_pvalues.csv.gz) (every p-value in every result file). Historical files are unchanged.
+Scope: [`RESEARCH_SCOPE.md`](../../RESEARCH_SCOPE.md). Every study once, with what passed and what failed. Numbers, nulls and corrected p-values are in [`results.csv`](results.csv) (one row per statement, more detail in [`registry.csv`](registry.csv)) and [`all_pvalues.csv.gz`](all_pvalues.csv.gz) (every p-value in every result file). Historical files are unchanged.
 
 ## 1. Studies
 
@@ -23,7 +23,7 @@ Scope: [`RESEARCH_SCOPE.md`](../../RESEARCH_SCOPE.md). Every study once, with wh
 | 15 | [`collective_closure`](../collective_closure/REPORT.md) | **14 blind ions**; GWTC, CMS, LHCb | N1 to N4: curve, k (9 of 14), four peaks, harmonics | N5 one loop, N6 multiples of 9.7, N7 Fe II beyond 50,000 cm⁻¹; no common invariant |
 | 16 | [`scale_relations`](../scale_relations/REPORT.md) | 348 pairs of ions; **102 blind molecules** | M1 to M7: isotopes, calculated bonds, ω/B; A3 to A5 | A1, A2 shift of the highest peak; M8 |
 | 17 | Raw-table and separate-code checks | parts of 10, 11, 14, 15, 16 | same k from separate code in all 807 lists and 14 ions; no lines mixed in from predicted levels | three reading errors found and corrected before evaluation, listed in the reports |
-| 18 | This study | Kurucz Fe II; 88 ions again; new molecules | see [`FREQUENTIST_SIGNIFICANCE_REPORT.md`](FREQUENTIST_SIGNIFICANCE_REPORT.md) | |
+| 18 | This study | Kurucz Fe II; Fe II in ten binnings; 88 ions again; **86 new molecules** | V1, V2, V4: calculated molecules, ω/B. Author's V1 on Kurucz and V2 on bin numbers, each by its own rule. 88 ions against harder controls | Fe II against clumped lines in Kurucz (0.34; 0.48 in new lines). V3 typical curve as good. W1, W2 one pair. W3 to W5 WCT loop |
 
 ## 2. Overlaps
 
@@ -37,11 +37,14 @@ The same data were used several times. These blocks count once each:
 | Blind ions | 14, 15, 18 | 74 + 14 ions, predictions frozen before opening |
 | Neutral-atom levels | 13, 18 | 52 atoms, new configurations of elements already seen |
 | Molecules, first set | 16 | 102 |
-| Molecules, second set | 18 | not opened before |
+| Molecules, second set | 18 | 86 of 236 frozen predictions; the rest have no complete constants |
 
-So there are **five** blocks in which a frozen prediction met unseen data with a clear positive outcome: the unseen lists, the 420 lists, the blind ions, the neutral-atom levels (controls) and the molecules. The theory behind the prediction is the same in all: ordinary quantum mechanics.
+So there are **six** blocks in which a frozen prediction met unseen data with a clear positive outcome: the unseen lists, the 420 lists, the blind ions, the neutral-atom levels (controls) and both sets of molecules. The theory behind the prediction is the same in all: ordinary quantum mechanics.
+
+Verdict on all of it: [`CONCLUSIONS.md`](CONCLUSIONS.md). What failed: [`NEGATIVE_RESULTS.md`](NEGATIVE_RESULTS.md).
 
 ## 3. What is still closed
 
 * 87 of the 108 reserved ions. They have 2 to 5 known levels, too few for a frequency.
 * The GWTC-7 predictions of `../collective_closure`, on their own schedule.
+* 150 molecules with frozen predictions and without complete constants. They stay a prospective test when constants appear.

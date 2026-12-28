@@ -1,4 +1,4 @@
-"""python cr_figures.py band <gfall.dat> -> results/fe_band.csv;  python cr_figures.py -> figures/fig1_fe.png, fig2_overview.png, fig3_power.png"""
+"""python cr_figures.py band <gfall.dat> -> results/fe_band.csv;  python cr_figures.py -> figures/fig1_fe.png, fig2_overview.png, fig3_power.png, fig4_molecules.png"""
 import csv
 import sys
 from pathlib import Path
@@ -97,6 +97,30 @@ def fig3(plt):
     f.savefig(CR / "figures" / "fig3_power.png", dpi=170)
 
 
+def fig4(plt):
+    import json
+    M = json.loads((CR / "results" / "compare.json").read_text())["models"]
+    L = [("calculated rotation", "Calculated rotation and vibration", BLUE), ("calculated groups", "Calculated groups, position and width", BLUE), ("earlier molecule", "Earlier molecule with nearest ω/B", BLUE), ("typical", "Typical curve of earlier molecules", BLUE), ("the same groups", "Calculated groups as points", BLUE),
+         ("whole-number", "Whole-number ladder 1, 2, 3, …", GRAY), ("one pair", "One pair and a whole number", GRAY), ("k = 2", "k = 2π/ln q", GRAY), ("WCT loop, curvature", "WCT loop, term 2/3", ORANGE)]
+    f, A = plt.subplots(1, 2, figsize=(9.8, 4.1), sharey=True)
+    y = np.arange(len(L))[::-1]
+    for ax, c, t in zip(A, ("agreement", "within_3_percent"), ("Agreement of the whole curve", "Highest peak within 3%")):
+        for j, (a, n, col) in zip(y, L):
+            v = next(m for q, m in M.items() if q.startswith(a))[c]
+            if v is None:
+                ax.text(.02, j, "gives no curve", va="center", fontsize=8.5, color=GRAY)
+                continue
+            ax.barh(j, v, color=col, height=.62)
+            ax.text(v + .015, j, f"{v:.2f}" if c == "agreement" else f"{v:.0%}", va="center", fontsize=9, color=INK)
+        ax.set_xlim(0, 1.08), ax.set_title(t, loc="left", fontsize=10.5, color=INK)
+        ax.set_xticks([0, .5, 1], ["0", "0.5", "1"] if c == "agreement" else ["0", "50%", "100%"])
+        style(ax)
+        ax.tick_params(axis="y", length=0)
+    A[0].set_yticks(y, [n for _, n, _ in L])
+    f.tight_layout()
+    f.savefig(CR / "figures" / "fig4_molecules.png", dpi=170)
+
+
 if __name__ == "__main__":
     if sys.argv[1:2] == ["band"]:
         band(sys.argv[2])
@@ -105,4 +129,4 @@ if __name__ == "__main__":
         matplotlib.use("Agg")
         import matplotlib.pyplot as plt
         (CR / "figures").mkdir(exist_ok=True)
-        fig1(plt), fig2(plt), fig3(plt)
+        fig1(plt), fig2(plt), fig3(plt), fig4(plt)
