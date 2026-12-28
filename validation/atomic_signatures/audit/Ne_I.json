@@ -1,0 +1,47 @@
+{
+ "name": "Ne_I",
+ "lines": 1106,
+ "tier": "A",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 18.983193277310924,
+   "dD": 38.53473330590195,
+   "sigma_k": 0.9861944777911162,
+   "dispersion": 3.025791601535221,
+   "max_abs_difference": 0.0008615528661000127,
+   "canonical_k": 18.983193277310924,
+   "finite": true,
+   "min_dD": 0.027490004595789375,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 35.52581032412965,
+   "dD": 25.715867643945927,
+   "sigma_k": 0.5567226890756309,
+   "dispersion": 2.211273254902323,
+   "max_abs_difference": 0.0008061617541752497,
+   "canonical_k": 35.52581032412965,
+   "finite": true,
+   "min_dD": 0.0005064074580443381,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 35.58943577430972,
+   "dD": 23.52184371309547,
+   "sigma_k": 0.5090036014405754,
+   "dispersion": 1.9612863585436606,
+   "max_abs_difference": 0.0012920260463289424,
+   "canonical_k": 35.58943577430972,
+   "finite": true,
+   "min_dD": 0.002387666495821479,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

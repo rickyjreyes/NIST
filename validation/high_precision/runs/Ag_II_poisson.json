@@ -1,0 +1,32 @@
+{
+ "species": "Ag_II",
+ "null": "poisson",
+ "k_reference": 29.640456182472988,
+ "k_best": 29.640456182472988,
+ "observed_scan": 17.58786085262564,
+ "observed_fixed": 17.58786085262564,
+ "lines": 304,
+ "cox": [
+  0.15,
+  0.005
+ ],
+ "level_shift_sd": 2000.0,
+ "labelled_share": 1.0,
+ "terms": 44,
+ "trials": 20000000,
+ "invalid": 0,
+ "exceed_scan": 169536,
+ "exceed_fixed": 3241,
+ "rescanned": 64918,
+ "audited_trials": 200000,
+ "audit_mismatches": 0,
+ "largest_null": 42.535419482592395,
+ "entropy": 20261223,
+ "key": [
+  3,
+  2
+ ],
+ "batch": 5000,
+ "checksum": "60380547f7254fd855a15e34b77b65f8d8bee81722b8bfd5ad22c252f81a2e4d",
+ "seconds": 547.5821402072906
+}

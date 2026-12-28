@@ -1,0 +1,57 @@
+{
+  "adequate_nulls": 137,
+  "archived_line_lists": 1072,
+  "archived_rows": 293652,
+  "catalogue_entries": 1093,
+  "catalogue_level_holdings": 6036,
+  "catalogue_level_records": 120306,
+  "catalogue_lines": 300833,
+  "cohorts": {
+    "later": {
+      "lists": 335,
+      "rows": 36124,
+      "scanned": 333,
+      "usable": 34566
+    },
+    "rest": {
+      "lists": 62,
+      "rows": 1683,
+      "scanned": 33,
+      "usable": 1624
+    },
+    "survey": {
+      "lists": 255,
+      "rows": 246789,
+      "scanned": 254,
+      "usable": 230219
+    },
+    "unopened": {
+      "lists": 420,
+      "rows": 9056,
+      "scanned": 187,
+      "usable": 8798
+    }
+  },
+  "elements": 110,
+  "full_survey_simulated_spectra": 38402000,
+  "high_precision_draws": 360000000,
+  "high_precision_receipts": 18,
+  "historical_p_entries": 19749,
+  "level_records": 41800,
+  "level_tables": 309,
+  "molecules_missing_constants": 150,
+  "molecules_predicted": 338,
+  "molecules_with_constants": 188,
+  "natural_catalogue_entries": 1079,
+  "natural_catalogue_lines": 296998,
+  "pairs": 325221,
+  "registry_families": 14,
+  "registry_statements": 164,
+  "scanned": 807,
+  "scanned_elements": 98,
+  "scanned_usable": 272027,
+  "stable": 268,
+  "stage_values": 110,
+  "union_natural_species": 1211,
+  "usable_lines": 275207
+}

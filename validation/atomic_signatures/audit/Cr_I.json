@@ -1,0 +1,47 @@
+{
+ "name": "Cr_I",
+ "lines": 3892,
+ "tier": "A",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 15.420168067226891,
+   "dD": 51.7533468617433,
+   "sigma_k": 0.5090036014405763,
+   "dispersion": 2.6795176891146606,
+   "max_abs_difference": 0.000744139148103784,
+   "canonical_k": 15.420168067226891,
+   "finite": true,
+   "min_dD": 0.04089815741640319,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 15.515606242496998,
+   "dD": 26.55049704785473,
+   "sigma_k": 0.6680672268907566,
+   "dispersion": 2.181775721307007,
+   "max_abs_difference": 0.0007669925695061863,
+   "canonical_k": 15.515606242496998,
+   "finite": true,
+   "min_dD": 0.033226184248916824,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 56.6812725090036,
+   "dD": 23.522173584005422,
+   "sigma_k": 0.7475990396158458,
+   "dispersion": 2.0621624565844145,
+   "max_abs_difference": 0.00014011398778634998,
+   "canonical_k": 56.6812725090036,
+   "finite": true,
+   "min_dD": 0.08280494639277282,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

@@ -1,0 +1,47 @@
+{
+ "name": "Kr_II",
+ "lines": 888,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 63.87094837935174,
+   "dD": 11.177689313010513,
+   "sigma_k": 0.7157863145258112,
+   "dispersion": 1.101167877900133,
+   "max_abs_difference": 0.000346309210415896,
+   "canonical_k": 63.87094837935174,
+   "finite": true,
+   "min_dD": 0.011041936033224896,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 63.74369747899159,
+   "dD": 8.678135763429237,
+   "sigma_k": 0.6998799519807903,
+   "dispersion": 1.100844817365267,
+   "max_abs_difference": 0.00020570481663861884,
+   "canonical_k": 63.74369747899159,
+   "finite": true,
+   "min_dD": 0.0006278473849607557,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 63.58463385354141,
+   "dD": 6.03781901653644,
+   "sigma_k": 0.7635054021608632,
+   "dispersion": 0.9731740604252641,
+   "max_abs_difference": 0.00014933210954382048,
+   "canonical_k": 63.58463385354141,
+   "finite": true,
+   "min_dD": 0.002007362451894068,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": true
+}

@@ -1,0 +1,47 @@
+{
+ "name": "Co_III",
+ "lines": 310,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 14.243097238895558,
+   "dD": 58.366492414647716,
+   "sigma_k": 0.38175270108043247,
+   "dispersion": 1.0654705952936656,
+   "max_abs_difference": 0.0010346090016639664,
+   "canonical_k": 14.243097238895558,
+   "finite": true,
+   "min_dD": 0.010301115332249927,
+   "float32_nonfinite": 0.008,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 41.15666266506602,
+   "dD": 39.95061834354278,
+   "sigma_k": 0.2385954381752704,
+   "dispersion": 0.8726672388698884,
+   "max_abs_difference": 0.0011370389935079217,
+   "canonical_k": 41.15666266506602,
+   "finite": true,
+   "min_dD": 0.3282412677622797,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 41.15666266506602,
+   "dD": 34.149015267148755,
+   "sigma_k": 0.2385954381752704,
+   "dispersion": 0.7723586049504962,
+   "max_abs_difference": 0.0009278027625949647,
+   "canonical_k": 41.15666266506602,
+   "finite": true,
+   "min_dD": 0.0676599082185283,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

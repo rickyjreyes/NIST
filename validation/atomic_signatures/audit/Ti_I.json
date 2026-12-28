@@ -1,0 +1,47 @@
+{
+ "name": "Ti_I",
+ "lines": 3551,
+ "tier": "A",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 38.993397358943575,
+   "dD": 98.90412913386447,
+   "sigma_k": 0.2385954381752704,
+   "dispersion": 4.043470726902946,
+   "max_abs_difference": 0.001211142178318525,
+   "canonical_k": 38.993397358943575,
+   "finite": true,
+   "min_dD": 0.0011203086301167942,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 39.05702280912365,
+   "dD": 104.74181553792342,
+   "sigma_k": 0.20678271308523577,
+   "dispersion": 3.572612363479126,
+   "max_abs_difference": 0.001185581474121733,
+   "canonical_k": 39.05702280912365,
+   "finite": true,
+   "min_dD": 0.005144658670021921,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 39.05702280912365,
+   "dD": 99.03780732961692,
+   "sigma_k": 0.22268907563025309,
+   "dispersion": 3.281693357460386,
+   "max_abs_difference": 0.0001245565687737482,
+   "canonical_k": 39.05702280912365,
+   "finite": true,
+   "min_dD": 0.008133591009414,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": true
+}

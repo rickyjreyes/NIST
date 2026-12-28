@@ -1,0 +1,47 @@
+{
+ "name": "Ce_II",
+ "lines": 547,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 23.08703481392557,
+   "dD": 21.22329041688068,
+   "sigma_k": 1.3520408163265305,
+   "dispersion": 1.1038938319042497,
+   "max_abs_difference": 0.004139834034331713,
+   "canonical_k": 23.08703481392557,
+   "finite": true,
+   "min_dD": 0.7560112516592894,
+   "float32_nonfinite": 0.03,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 23.150660264105642,
+   "dD": 10.366152564588965,
+   "sigma_k": 2.020108043217286,
+   "dispersion": 0.9815965447649717,
+   "max_abs_difference": 0.0012034405619427702,
+   "canonical_k": 23.150660264105642,
+   "finite": true,
+   "min_dD": 0.7244773002236625,
+   "float32_nonfinite": 0.054,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 22.864345738295317,
+   "dD": 5.202851051402977,
+   "sigma_k": 4.453781512605042,
+   "dispersion": 0.9451400049271044,
+   "max_abs_difference": 0.0006376796206124524,
+   "canonical_k": 22.864345738295317,
+   "finite": true,
+   "min_dD": 0.5117333023239025,
+   "float32_nonfinite": 0.068,
+   "boundary": false
+  }
+ ],
+ "stable": true
+}

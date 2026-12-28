@@ -1,0 +1,47 @@
+{
+ "name": "Ta_I",
+ "lines": 508,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 73.44657863145258,
+   "dD": 11.003312120291705,
+   "sigma_k": 0.6680672268907557,
+   "dispersion": 0.9354462993659695,
+   "max_abs_difference": 0.0002226994186593778,
+   "canonical_k": 73.44657863145258,
+   "finite": true,
+   "min_dD": 0.00047262286122599174,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 73.57382953181272,
+   "dD": 9.680221376508369,
+   "sigma_k": 0.6521608643457384,
+   "dispersion": 0.8988098225491717,
+   "max_abs_difference": 0.00012625156117085368,
+   "canonical_k": 73.57382953181272,
+   "finite": true,
+   "min_dD": 0.01199391393623471,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 73.57382953181272,
+   "dD": 10.992683228402038,
+   "sigma_k": 0.6044417767106864,
+   "dispersion": 0.8902861421856492,
+   "max_abs_difference": 0.00011648067916780747,
+   "canonical_k": 73.57382953181272,
+   "finite": true,
+   "min_dD": 0.001354235601057414,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": true
+}

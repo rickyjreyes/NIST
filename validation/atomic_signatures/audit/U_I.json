@@ -1,0 +1,47 @@
+{
+ "name": "U_I",
+ "lines": 200,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 73.03301320528212,
+   "dD": 53.63641235862353,
+   "sigma_k": 0.4771908763505408,
+   "dispersion": 1.6171665265739799,
+   "max_abs_difference": 6.497173841957249e-05,
+   "canonical_k": 73.03301320528212,
+   "finite": true,
+   "min_dD": 6.2875381660381295,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 72.74669867947179,
+   "dD": 54.81306950067803,
+   "sigma_k": 0.44537815126050617,
+   "dispersion": 1.3883030466970014,
+   "max_abs_difference": 0.0020667469329040955,
+   "canonical_k": 72.74669867947179,
+   "finite": true,
+   "min_dD": 2.4196020626645534,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 72.87394957983193,
+   "dD": 54.20592285091924,
+   "sigma_k": 0.3658463385354125,
+   "dispersion": 1.1727436953298478,
+   "max_abs_difference": 0.0029708724232269113,
+   "canonical_k": 72.87394957983193,
+   "finite": true,
+   "min_dD": 1.0620015009390043,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": true
+}

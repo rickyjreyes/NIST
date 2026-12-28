@@ -1,0 +1,47 @@
+{
+ "name": "Re_I",
+ "lines": 432,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 31.421968787515006,
+   "dD": 17.255257127571898,
+   "sigma_k": 0.5726290516206483,
+   "dispersion": 0.9889415531193422,
+   "max_abs_difference": 0.00046500109309377535,
+   "canonical_k": 31.421968787515006,
+   "finite": true,
+   "min_dD": 0.0160328558552881,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 31.517406962785113,
+   "dD": 12.813308379968456,
+   "sigma_k": 0.6521608643457402,
+   "dispersion": 0.8988596290340806,
+   "max_abs_difference": 0.00011243944731198496,
+   "canonical_k": 31.517406962785113,
+   "finite": true,
+   "min_dD": 0.03362438587680214,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 31.64465786314526,
+   "dD": 7.616569069179528,
+   "sigma_k": 0.7635054021608649,
+   "dispersion": 0.7579753050548145,
+   "max_abs_difference": 0.0003512649654320299,
+   "canonical_k": 31.64465786314526,
+   "finite": true,
+   "min_dD": 0.01186756255158218,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": true
+}

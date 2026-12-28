@@ -1,0 +1,32 @@
+{
+ "species": "Co_I",
+ "null": "poisson",
+ "k_reference": 47.96458583433373,
+ "k_best": 47.96458583433373,
+ "observed_scan": 55.966033075071024,
+ "observed_fixed": 55.966033075071024,
+ "lines": 397,
+ "cox": [
+  0.5500000000000002,
+  0.01
+ ],
+ "level_shift_sd": 2000.0,
+ "labelled_share": 0.8488664987405542,
+ "terms": 39,
+ "trials": 20000000,
+ "invalid": 0,
+ "exceed_scan": 0,
+ "exceed_fixed": 0,
+ "rescanned": 0,
+ "audited_trials": 200000,
+ "audit_mismatches": 0,
+ "largest_null": 43.81752966550717,
+ "entropy": 20261223,
+ "key": [
+  1,
+  2
+ ],
+ "batch": 5000,
+ "checksum": "46db5ddb12632b08beea8fa35fc8e559a89a350bbdfdc1f7f92231ed0f2b6716",
+ "seconds": 885.9984319210052
+}

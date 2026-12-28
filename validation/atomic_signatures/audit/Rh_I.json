@@ -1,0 +1,47 @@
+{
+ "name": "Rh_I",
+ "lines": 466,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 40.29771908763505,
+   "dD": 9.681159509472899,
+   "sigma_k": 0.8907563025210088,
+   "dispersion": 0.9035681949868942,
+   "max_abs_difference": 0.001352577524975196,
+   "canonical_k": 40.29771908763505,
+   "finite": true,
+   "min_dD": 0.0019822233759661484,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 73.98739495798318,
+   "dD": 10.737623830313174,
+   "sigma_k": 0.9384753901560643,
+   "dispersion": 1.0567415287875555,
+   "max_abs_difference": 0.0002271745034128081,
+   "canonical_k": 73.98739495798318,
+   "finite": true,
+   "min_dD": 0.0036621287618009944,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 73.86014405762305,
+   "dD": 10.214212149218845,
+   "sigma_k": 0.8430372148859604,
+   "dispersion": 0.8459927034082558,
+   "max_abs_difference": 0.0002430682786220828,
+   "canonical_k": 73.86014405762305,
+   "finite": true,
+   "min_dD": 0.005579002882219624,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

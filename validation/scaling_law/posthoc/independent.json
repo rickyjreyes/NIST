@@ -1,0 +1,22 @@
+{
+ "tier_b": {
+  "lists": 164,
+  "own": 0.5597918992635567,
+  "exchanged": 0.08677226288154691,
+  "largest_exchanged": 0.15765693526338231,
+  "p": 4.999750012499375e-05,
+  "own_in_report": 0.5751944455487805,
+  "best_k_as_predicted_3pct": 0.3231707317073171,
+  "best_k_as_in_report_3pct": 0.6463414634146342
+ },
+ "tier_a": {
+  "lists": 102,
+  "own": 0.21160097308867848,
+  "exchanged": 0.06325058940756335,
+  "largest_exchanged": 0.13056637580400224,
+  "p": 4.999750012499375e-05,
+  "own_in_report": 0.2014285245098039,
+  "best_k_as_predicted_3pct": 0.11764705882352941,
+  "best_k_as_in_report_3pct": 0.6764705882352942
+ }
+}

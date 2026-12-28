@@ -1,0 +1,47 @@
+{
+ "name": "Hf_I",
+ "lines": 5102,
+ "tier": "A",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 16.819927971188473,
+   "dD": 27.431336204882776,
+   "sigma_k": 0.39765906362545067,
+   "dispersion": 1.6568161591060058,
+   "max_abs_difference": 7.065206656342582e-05,
+   "canonical_k": 16.819927971188473,
+   "finite": true,
+   "min_dD": 7.235547895504131e-05,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 27.668067226890756,
+   "dD": 17.66080911382521,
+   "sigma_k": 0.6044417767106847,
+   "dispersion": 1.418487932031517,
+   "max_abs_difference": 6.0031493926970825e-05,
+   "canonical_k": 27.668067226890756,
+   "finite": true,
+   "min_dD": 0.0016612889079952347,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 27.69987995198079,
+   "dD": 14.075153235630243,
+   "sigma_k": 0.6362545018007211,
+   "dispersion": 1.1459982850878956,
+   "max_abs_difference": 2.0234163670806993e-05,
+   "canonical_k": 27.69987995198079,
+   "finite": true,
+   "min_dD": 0.002211768753559944,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

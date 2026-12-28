@@ -1,0 +1,47 @@
+{
+ "name": "Nd_II",
+ "lines": 568,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 39.534213685474185,
+   "dD": 28.699494152003773,
+   "sigma_k": 0.8748499399759915,
+   "dispersion": 1.109840421046303,
+   "max_abs_difference": 0.0009167107960310616,
+   "canonical_k": 39.534213685474185,
+   "finite": true,
+   "min_dD": 0.009038600274605782,
+   "float32_nonfinite": 0.002,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 39.72509003601441,
+   "dD": 19.534090765085317,
+   "sigma_k": 0.9384753901560607,
+   "dispersion": 1.0528355156672509,
+   "max_abs_difference": 0.0015698896855615985,
+   "canonical_k": 39.72509003601441,
+   "finite": true,
+   "min_dD": 0.0932265743161875,
+   "float32_nonfinite": 0.002,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 39.91596638655462,
+   "dD": 12.320402771357209,
+   "sigma_k": 1.1293517406962756,
+   "dispersion": 0.9523972370235646,
+   "max_abs_difference": 0.000939096673056028,
+   "canonical_k": 39.91596638655462,
+   "finite": true,
+   "min_dD": 0.040742454316701954,
+   "float32_nonfinite": 0.004,
+   "boundary": false
+  }
+ ],
+ "stable": true
+}

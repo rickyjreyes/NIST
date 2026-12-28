@@ -1,0 +1,47 @@
+{
+ "name": "Sc_I",
+ "lines": 1751,
+ "tier": "A",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 14.752100840336134,
+   "dD": 46.694897769091256,
+   "sigma_k": 0.5090036014405763,
+   "dispersion": 4.012270623502534,
+   "max_abs_difference": 0.00040324222114485053,
+   "canonical_k": 14.752100840336134,
+   "finite": true,
+   "min_dD": 0.029355356432165684,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 26.172869147659064,
+   "dD": 39.95803925937624,
+   "sigma_k": 0.4612845138055217,
+   "dispersion": 3.150957886230671,
+   "max_abs_difference": 0.00027409768716246674,
+   "canonical_k": 26.172869147659064,
+   "finite": true,
+   "min_dD": 0.09120233993848517,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 26.10924369747899,
+   "dD": 30.670801051406947,
+   "sigma_k": 0.4930972388955581,
+   "dispersion": 2.8140814617597734,
+   "max_abs_difference": 0.0007596412157102606,
+   "canonical_k": 26.10924369747899,
+   "finite": true,
+   "min_dD": 0.003036022084231923,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

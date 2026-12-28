@@ -1,0 +1,215 @@
+{
+ "spectrum": "Er_I",
+ "lines": 230,
+ "catalogue": {
+  "rows": 232,
+  "with_observed_wavelength": 232,
+  "with_ritz_wavelength": 13,
+  "with_both": 13,
+  "ritz_only": 0,
+  "median_abs_difference_ppm": 0.7959182921624119,
+  "with_uncertainty": 0,
+  "median_uncertainty_ppm": NaN,
+  "with_intensity": 230,
+  "with_transition_probability": 11,
+  "forbidden": 0,
+  "with_configurations": 12,
+  "excluded_no_wavenumber": 0,
+  "excluded_same_wavenumber": 0,
+  "of_these_same_transition": 0,
+  "excluded_outside_window": 2,
+  "usable": 230
+ },
+ "window": [
+  11799.76,
+  29559.3
+ ],
+ "decades": 0.39999999999999997,
+ "bins": 64,
+ "k_min": 20.465645307627618,
+ "k": 66.70228091236494,
+ "k_by_bins": [
+  20.478391356542616,
+  66.70228091236494,
+  66.00240096038415
+ ],
+ "stable": false,
+ "at_edge": false,
+ "cycles": 9.777695241425604,
+ "k_68": [
+  65.65246098439376,
+  67.87935174069628
+ ],
+ "recurrence_ratio": 1.0987766867852058,
+ "peak": 16.398855380536283,
+ "peak_per_line": 0.07129937121972296,
+ "amplitude": 0.3807139914254059,
+ "phase": 2.5175428374311033,
+ "dispersion": 1.3829214477464342,
+ "at_k_star": 3.395794697247269,
+ "peaks": [
+  {
+   "k": 66.70228091236494,
+   "height": 16.3989,
+   "width": 6.203481392557023,
+   "ratio": 1.0
+  },
+  {
+   "k": 20.478391356542616,
+   "height": 15.753,
+   "width": 2.22689075630252,
+   "ratio": 0.307011860410705
+  },
+  {
+   "k": 56.808523409363744,
+   "height": 15.6841,
+   "width": 4.867346938775505,
+   "ratio": 0.8516728758346382
+  },
+  {
+   "k": 47.74189675870348,
+   "height": 12.1597,
+   "width": 13.043217286914768,
+   "ratio": 0.7157460900239369
+  },
+  {
+   "k": 40.10684273709484,
+   "height": 9.97407,
+   "width": 13.806722689075634,
+   "ratio": 0.6012814282886093
+  }
+ ],
+ "cox": [
+  0.7,
+  0.045
+ ],
+ "p_cox_averaged": 0.4984590539710241,
+ "labelled_terms": 0.05652173913043478,
+ "labelled_configurations": 0.05217391304347826,
+ "amplitude_interference": null,
+ "amplitude_random_lines": 0.21924239835446105,
+ "nulls": {
+  "cox": {
+   "adequacy": 10,
+   "adequate": true,
+   "trials": 2000,
+   "scan": 1322,
+   "own": 73,
+   "star": 1412,
+   "invalid": 0,
+   "audited": 200,
+   "mismatches": 0
+  },
+  "sources": {
+   "adequacy": 4,
+   "adequate": false,
+   "trials": 20000,
+   "scan": 134,
+   "own": 7,
+   "star": 3315,
+   "invalid": 0,
+   "audited": 200,
+   "mismatches": 0
+  },
+  "poisson": {
+   "adequacy": 5,
+   "adequate": false,
+   "trials": 2000,
+   "scan": 17,
+   "own": 2,
+   "star": 358,
+   "invalid": 0,
+   "audited": 200,
+   "mismatches": 0
+  },
+  "resmooth": {
+   "adequacy": null,
+   "adequate": false,
+   "trials": 20000,
+   "scan": 21,
+   "own": 0,
+   "star": 0,
+   "invalid": 0
+  }
+ },
+ "holdout": {
+  "score": -30.9404265822059,
+  "k": [
+   68.19747899159664,
+   56.99939975990396,
+   66.28871548619448,
+   43.89255702280912
+  ],
+  "trials": 2000,
+  "exceed": 1302,
+  "p": 0.6511744127936032
+ },
+ "coherence": [],
+ "coherence_reference": {
+  "n": 115,
+  "agreement": 0.015,
+  "clumped_mean": 0.3195402298850574,
+  "clumped_catalogues": 29,
+  "p": 0.9333333333333333
+ },
+ "regions": {
+  "removed_block_k": [
+   67.94297719087635,
+   55.72689075630252,
+   20.478391356542616,
+   56.967587034813924,
+   66.41596638655462,
+   39.852340936374546,
+   42.17466986794718,
+   20.478391356542616
+  ],
+  "halves": [
+   {
+    "k": 20.478391356542616,
+    "amplitude": 0.33398578680327956,
+    "phase": 2.5418850039182175
+   },
+   {
+    "k": 55.12244897959184,
+    "amplitude": 0.4080934216113213,
+    "phase": 2.4766868772503776
+   }
+  ],
+  "survives_removal": 0.25,
+  "phase_difference_halves_deg": 3.7355774902265653
+ },
+ "injection": {
+  "0.15": {
+   "power_05": 0.07,
+   "power_01": 0.04,
+   "frequency_found": 0.16
+  },
+  "0.25": {
+   "power_05": 0.07,
+   "power_01": 0.02,
+   "frequency_found": 0.28
+  },
+  "0.4": {
+   "power_05": 0.14,
+   "power_01": 0.04,
+   "frequency_found": 0.43
+  }
+ },
+ "beyond": null,
+ "old_window": {
+  "lines": 232,
+  "k_by_bins": [
+   66.8295318127251,
+   66.95678271308523,
+   67.17947178871549
+  ],
+  "peak": [
+   14.4178,
+   15.7338,
+   13.3915
+  ],
+  "stable": true,
+  "at_edge": false
+ },
+ "seconds": 17.9
+}

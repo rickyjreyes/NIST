@@ -1,0 +1,47 @@
+{
+ "name": "U_II",
+ "lines": 257,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 23.850540216086433,
+   "dD": 27.68033777656229,
+   "sigma_k": 1.7496998799519812,
+   "dispersion": 1.0001789384372384,
+   "max_abs_difference": 0.008769601701614338,
+   "canonical_k": 23.850540216086433,
+   "finite": true,
+   "min_dD": 0.1313234733223959,
+   "float32_nonfinite": 0.114,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 25.027611044417768,
+   "dD": 16.29727187558811,
+   "sigma_k": 1.3361344537815114,
+   "dispersion": 0.8509945410563048,
+   "max_abs_difference": 0.011146514918295658,
+   "canonical_k": 25.027611044417768,
+   "finite": true,
+   "min_dD": 0.0681816760090181,
+   "float32_nonfinite": 0.132,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 25.31392557022809,
+   "dD": 10.28884538356667,
+   "sigma_k": 1.177070828331333,
+   "dispersion": 0.7553397341477456,
+   "max_abs_difference": 0.01089465732047179,
+   "canonical_k": 25.31392557022809,
+   "finite": true,
+   "min_dD": 0.01190132606156671,
+   "float32_nonfinite": 0.16,
+   "boundary": false
+  }
+ ],
+ "stable": true
+}

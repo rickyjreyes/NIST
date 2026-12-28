@@ -1,0 +1,114 @@
+{
+ "molecules": 86,
+ "kinds": {
+  "chloride": 22,
+  "bromide": 17,
+  "sulfide": 16,
+  "iodide": 11,
+  "equal atoms": 10,
+  "nitride": 6,
+  "carbide": 2,
+  "fluoride": 2
+ },
+ "k_range": [
+  27.38175270108043,
+  63.01200480192077
+ ],
+ "endpoints": {
+  "V1 direct curve": {
+   "n": 82,
+   "value": 0.92620679880427,
+   "chance": 0.8759005989322893,
+   "sd": 0.005421769780062031,
+   "p": 4.9999750001249995e-06,
+   "p_corrected": 5.4999725001374995e-05,
+   "passed": true
+  },
+  "V2 direct k within 3%": {
+   "n": 82,
+   "value": 0.8780487804878049,
+   "chance": 0.801448536585366,
+   "sd": 0.018767675831001564,
+   "p": 0.0004999975000124999,
+   "p_corrected": 0.004999975000124999,
+   "passed": true
+  },
+  "V3 direct against the generic curve": {
+   "n": 86,
+   "value": 0.0006134715925388744,
+   "low": -0.011319242482119463,
+   "high": 0.013409405495097297,
+   "p": 0.46200768996155017,
+   "p_corrected": 1.0,
+   "passed": false
+  },
+  "V4 nearest in omega/B against nearest in mass": {
+   "n": 75,
+   "value": 0.03938481433362722,
+   "low": 0.015143972765544123,
+   "high": 0.06370191309575211,
+   "p": 0.0005849970750146249,
+   "p_corrected": 0.005264973675131624,
+   "passed": true
+  },
+  "V5 isotope": {
+   "n": 0,
+   "note": "fewer than 6 new deuterides: not tested"
+  },
+  "W1 one pair, k within 3%": {
+   "n": 82,
+   "value": 0.24390243902439024,
+   "chance": 0.21074963414634149,
+   "sd": 0.01376382890709628,
+   "p": 0.028629856850715747,
+   "p_corrected": 0.22903885480572597,
+   "passed": false
+  },
+  "W2 fundamental, k within 3%": {
+   "n": 82,
+   "value": 0.0,
+   "chance": 0.0,
+   "sd": 0.0,
+   "p": 1.0,
+   "p_corrected": 1.0,
+   "passed": false
+  },
+  "W3 loop, specific": {
+   "n": 86,
+   "value": -0.13848153177252726,
+   "low": -0.14415285255205643,
+   "high": -0.13266859402360698,
+   "p": 1.0,
+   "p_corrected": 1.0,
+   "passed": false
+  },
+  "W4 curvature term": {
+   "n": 86,
+   "value": -0.5984375627641787,
+   "low": -0.60326120458476,
+   "high": -0.5910240120623098,
+   "p": 1.0,
+   "p_corrected": 1.0,
+   "passed": false
+  },
+  "W5 loop beyond direct": {
+   "n": 86,
+   "value": -0.025266527110665942,
+   "low": -0.044248578106956135,
+   "high": -0.005569552645891855,
+   "p": 0.992160039199804,
+   "p_corrected": 1.0,
+   "passed": false
+  }
+ },
+ "kurucz": {
+  "K2 all lines": {
+   "p": 0.3394330283485826,
+   "p_corrected": 1.0
+  },
+  "K3 lines that NIST does not list": {
+   "p": 0.48037598120093994,
+   "p_corrected": 1.0
+  }
+ }
+}

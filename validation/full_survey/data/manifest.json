@@ -1,0 +1,2297 @@
+{
+ "Fe_II": {
+  "spectrum": "Fe II",
+  "catalogued": 14471,
+  "rows": 11384,
+  "bytes": 2940591,
+  "sha256": "94ad26ba8736644eafedfd8198df8de6a3dbaf245e1bd13502987211799b65a0",
+  "retrieved": "2026-12-23T17:22:01+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Fe+II&limits_type=0&low_w=200&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Th_I": {
+  "spectrum": "Th I",
+  "catalogued": 13387,
+  "rows": 13387,
+  "bytes": 3017783,
+  "sha256": "d72793dd03136a2c02672e3325e4aae5b142312eec56974ef8ab9fb51c4d8850",
+  "retrieved": "2026-12-23T17:22:06+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Th+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Fe_I": {
+  "spectrum": "Fe I",
+  "catalogued": 10031,
+  "rows": 10031,
+  "bytes": 2496052,
+  "sha256": "4fad1e149cd1a6852d71e95045ecc5198c47c5815ba695f50e86057f04faa1e7",
+  "retrieved": "2026-12-23T17:22:10+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Fe+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "W_I": {
+  "spectrum": "W I",
+  "catalogued": 7049,
+  "rows": 7049,
+  "bytes": 1339028,
+  "sha256": "fe3056986d202a11df88849021dc9c6b3bb583921bdd9fee54d1a0e6b42d7be6",
+  "retrieved": "2026-12-23T17:22:13+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=W+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Th_II": {
+  "spectrum": "Th II",
+  "catalogued": 6502,
+  "rows": 6502,
+  "bytes": 1587815,
+  "sha256": "db9ab3ef7efbb6f620bb9184e7f491163201af99c285be1a5d943f51c0028dfd",
+  "retrieved": "2026-12-23T17:22:16+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Th+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Cr_II": {
+  "spectrum": "Cr II",
+  "catalogued": 5370,
+  "rows": 5370,
+  "bytes": 1326034,
+  "sha256": "53ddfa460b8335fe69b940b137a9e14a23b05693c422beb414f4a1ffb56d9e75",
+  "retrieved": "2026-12-23T17:22:18+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Cr+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Hf_I": {
+  "spectrum": "Hf I",
+  "catalogued": 5341,
+  "rows": 5341,
+  "bytes": 1199278,
+  "sha256": "4874c92d9b87e20c030ca3ab811bbdb0325cae1d6e6970052dadb47d6a75f6b1",
+  "retrieved": "2026-12-23T17:22:21+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Hf+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Fe_III": {
+  "spectrum": "Fe III",
+  "catalogued": 4702,
+  "rows": 4702,
+  "bytes": 1099122,
+  "sha256": "503c88051fc3175f7378e81947c7b8d64bb27ce3309d741fec2e74af3af8d4fd",
+  "retrieved": "2026-12-23T17:22:23+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Fe+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Cr_I": {
+  "spectrum": "Cr I",
+  "catalogued": 4369,
+  "rows": 4369,
+  "bytes": 1045965,
+  "sha256": "e773baca86e848e4a8f8053ce79cf390f6adeb39bbad2fdb9a109b1fcb2bcb8b",
+  "retrieved": "2026-12-23T17:22:25+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Cr+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ti_I": {
+  "spectrum": "Ti I",
+  "catalogued": 4029,
+  "rows": 4029,
+  "bytes": 976401,
+  "sha256": "33400a819a7b2d9483fab564c294cc5b128b60494287e9c1f43e37d4e5c12010",
+  "retrieved": "2026-12-23T17:22:27+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ti+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "V_I": {
+  "spectrum": "V I",
+  "catalogued": 3985,
+  "rows": 3985,
+  "bytes": 995793,
+  "sha256": "289fc6e97ed9648834bbc75a14901455e3ad9b3e6f112a2414995b40c5eeacbe",
+  "retrieved": "2026-12-23T17:22:29+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=V+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Mn_II": {
+  "spectrum": "Mn II",
+  "catalogued": 3975,
+  "rows": 3975,
+  "bytes": 909518,
+  "sha256": "0787047fe4d8de31c871288e2f7b2fc01f2eafc08ae1f39d89be56df1e26c421",
+  "retrieved": "2026-12-23T17:22:31+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Mn+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "V_II": {
+  "spectrum": "V II",
+  "catalogued": 3568,
+  "rows": 3568,
+  "bytes": 875299,
+  "sha256": "63fca3f26ede6fc7c3475d10d8431e8b28193e78d6ad6fe2b83b3e4581ea7bb1",
+  "retrieved": "2026-12-23T17:22:34+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=V+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Co_II": {
+  "spectrum": "Co II",
+  "catalogued": 3168,
+  "rows": 3168,
+  "bytes": 809323,
+  "sha256": "2cc53f545b2e45681e7ece4fdf8a9c0a4f4a951c3c0cb11eec2cdb55a90e27f5",
+  "retrieved": "2026-12-23T17:22:35+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Co+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ar_II": {
+  "spectrum": "Ar II",
+  "catalogued": 2858,
+  "rows": 2858,
+  "bytes": 724455,
+  "sha256": "10a96842c2e3b64f6c78d061cb9b74ab98eae69ae454ea94f7ead53622eb7ee1",
+  "retrieved": "2026-12-23T17:22:37+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ar+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "W_II": {
+  "spectrum": "W II",
+  "catalogued": 2838,
+  "rows": 2838,
+  "bytes": 576323,
+  "sha256": "7a9363e74a3fcb518490cddf84720d9285c3d7b438bf7c5216244d1066ffa2cd",
+  "retrieved": "2026-12-23T17:22:39+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=W+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "W_III": {
+  "spectrum": "W III",
+  "catalogued": 2644,
+  "rows": 2644,
+  "bytes": 537558,
+  "sha256": "287c8d056916d6ad85b56719a3f8b7748ef65c7eb23e8975076e14fb92dffcb8",
+  "retrieved": "2026-12-23T17:22:41+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=W+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Cu_II": {
+  "spectrum": "Cu II",
+  "catalogued": 2557,
+  "rows": 2557,
+  "bytes": 658056,
+  "sha256": "8a1fa580d2488404cf4f63dca108dd492dd2e0579fd6bff7b8f9023fabe54f88",
+  "retrieved": "2026-12-23T17:22:42+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Cu+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Fe_V": {
+  "spectrum": "Fe V",
+  "catalogued": 2310,
+  "rows": 2310,
+  "bytes": 547275,
+  "sha256": "59dab850662c11e5cfe5c3532bc5e8220ecb786184a53113465f395990aa497c",
+  "retrieved": "2026-12-23T17:22:44+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Fe+V&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "He_I": {
+  "spectrum": "He I",
+  "catalogued": 2300,
+  "rows": 2300,
+  "bytes": 564919,
+  "sha256": "1c2cfb3d2804e4e0babeb0ad3759d161c957e4c8a38522765e15619b09b9573d",
+  "retrieved": "2026-12-23T17:22:46+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=He+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Pt_II": {
+  "spectrum": "Pt II",
+  "catalogued": 2268,
+  "rows": 2268,
+  "bytes": 546688,
+  "sha256": "a46bac03837332c2f31b21c78bbe939e7def5c2adec3608c9174ddae48da02a5",
+  "retrieved": "2026-12-23T17:22:47+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Pt+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Sc_I": {
+  "spectrum": "Sc I",
+  "catalogued": 2198,
+  "rows": 2198,
+  "bytes": 484100,
+  "sha256": "e6c1cfa746af2a3d015593713cd4a540e4a34857adb17b89144f49f685083ba8",
+  "retrieved": "2026-12-23T17:22:49+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Sc+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "C_I": {
+  "spectrum": "C I",
+  "catalogued": 2102,
+  "rows": 2102,
+  "bytes": 507953,
+  "sha256": "b1f086f856aee9e24be6a27cd5ac704be6fa60699ad9f31af518737f9bdea592",
+  "retrieved": "2026-12-23T17:22:50+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=C+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Co_III": {
+  "spectrum": "Co III",
+  "catalogued": 2064,
+  "rows": 2064,
+  "bytes": 508002,
+  "sha256": "9da91f9b426c2e31e76d6b0d7f8f2bc6539b50e95d7eaf8a09f476f9672b8731",
+  "retrieved": "2026-12-23T17:22:52+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Co+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ne_II": {
+  "spectrum": "Ne II",
+  "catalogued": 1914,
+  "rows": 1914,
+  "bytes": 478004,
+  "sha256": "d747fea1f30244765d8f9519459a418f881f20c71bb5bc5afabe913def8c953e",
+  "retrieved": "2026-12-23T17:22:53+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ne+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ti_II": {
+  "spectrum": "Ti II",
+  "catalogued": 1872,
+  "rows": 1872,
+  "bytes": 453874,
+  "sha256": "df68e3f5e6cf46f0605ccae70d18476922ef090632e93b99df258d2c150b1f86",
+  "retrieved": "2026-12-23T17:22:55+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ti+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Cs_II": {
+  "spectrum": "Cs II",
+  "catalogued": 1757,
+  "rows": 1757,
+  "bytes": 452911,
+  "sha256": "93776445adfc04290c0b98deefebdd7eb5316fe6ff3225046436d210c2aab46e",
+  "retrieved": "2026-12-23T17:22:56+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Cs+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Pt_V": {
+  "spectrum": "Pt V",
+  "catalogued": 1729,
+  "rows": 1729,
+  "bytes": 413130,
+  "sha256": "2e1c91324fdebb2bf4a4a909c6c950bd86540b6d8e94026187114ad85f5a6d47",
+  "retrieved": "2026-12-23T17:22:58+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Pt+V&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "O_II": {
+  "spectrum": "O II",
+  "catalogued": 1630,
+  "rows": 1630,
+  "bytes": 355313,
+  "sha256": "61565a4f8c0ab43e28ca2354d7ff378bfff5c1d408f3fd3a8b70e99c5a23a586",
+  "retrieved": "2026-12-23T17:22:59+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=O+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "C_II": {
+  "spectrum": "C II",
+  "catalogued": 1605,
+  "rows": 1605,
+  "bytes": 379712,
+  "sha256": "e5ac67b65bf8dcd97b6dd56d857ab22ed2ffa53736f6527f40f740744f89d725",
+  "retrieved": "2026-12-23T17:23:00+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=C+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ne_I": {
+  "spectrum": "Ne I",
+  "catalogued": 1597,
+  "rows": 1597,
+  "bytes": 428105,
+  "sha256": "bc55bec7a187e57bf7b716166298c99169d2bd34a7eff22602a77b5c4a39f171",
+  "retrieved": "2026-12-23T17:23:02+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ne+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ni_V": {
+  "spectrum": "Ni V",
+  "catalogued": 1582,
+  "rows": 1582,
+  "bytes": 391309,
+  "sha256": "c94fb6b5e1b89fd714fd50e30e4adc4e0fddfbd7f177fe72570d3be8d792455e",
+  "retrieved": "2026-12-23T17:23:03+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ni+V&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Pt_IV": {
+  "spectrum": "Pt IV",
+  "catalogued": 1531,
+  "rows": 1531,
+  "bytes": 373170,
+  "sha256": "42ecc66e539cecb23bf48db6c480339ae6cce64b869db1fb8c2a715f9a435ed3",
+  "retrieved": "2026-12-23T17:23:05+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Pt+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "O_IV": {
+  "spectrum": "O IV",
+  "catalogued": 1525,
+  "rows": 1525,
+  "bytes": 306146,
+  "sha256": "4da7de41d89eef4261bfa773020c12f6916df0b82552373d681371d98e125cd0",
+  "retrieved": "2026-12-23T17:23:06+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=O+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Xe_III": {
+  "spectrum": "Xe III",
+  "catalogued": 1512,
+  "rows": 1512,
+  "bytes": 335781,
+  "sha256": "e17568d70477beacf42aaabde9d3323be17bf68752e62c24917216f447110cf0",
+  "retrieved": "2026-12-23T17:23:08+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Xe+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Pt_VI": {
+  "spectrum": "Pt VI",
+  "catalogued": 1467,
+  "rows": 1467,
+  "bytes": 356836,
+  "sha256": "1be9688bd78b5d87f7c7f7f98322221b156487b213f15ab5ea73b7f5e85ed6e3",
+  "retrieved": "2026-12-23T17:23:09+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Pt+VI&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "S_I": {
+  "spectrum": "S I",
+  "catalogued": 1437,
+  "rows": 1437,
+  "bytes": 347417,
+  "sha256": "dfc6a03784d9d374a6ea9c5cf0c961e9603d87efdc217ab40c3bc7d057555d4c",
+  "retrieved": "2026-12-23T17:23:10+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=S+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "I_I": {
+  "spectrum": "I I",
+  "catalogued": 1432,
+  "rows": 1432,
+  "bytes": 376058,
+  "sha256": "5a087c1bcd1064d788209e0d35db60c5a9981bf92befdf9e6861afefe973bfce",
+  "retrieved": "2026-12-23T17:23:12+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=I+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Al_II": {
+  "spectrum": "Al II",
+  "catalogued": 1429,
+  "rows": 1429,
+  "bytes": 276483,
+  "sha256": "61f890d60120acd06c13acf918e5aef60a15bc2160372cf3d8be9566d023b9b4",
+  "retrieved": "2026-12-23T17:23:13+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Al+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Re_III": {
+  "spectrum": "Re III",
+  "catalogued": 1381,
+  "rows": 1381,
+  "bytes": 332170,
+  "sha256": "0d4bc6cd2e0aa56e9e48525b1b8e8af22f902c9d89c3e699b342934bdf423278",
+  "retrieved": "2026-12-23T17:23:14+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Re+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "N_III": {
+  "spectrum": "N III",
+  "catalogued": 1378,
+  "rows": 1378,
+  "bytes": 279809,
+  "sha256": "1bf8238c01f6b45fe0ff73024afcc33710b50a327914720ec7f54b9c95304424",
+  "retrieved": "2026-12-23T17:23:15+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=N+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Na_VII": {
+  "spectrum": "Na VII",
+  "catalogued": 1374,
+  "rows": 1374,
+  "bytes": 308773,
+  "sha256": "b28c4f6d548389317f5dabee820bff1750752ade49768604cb46a27a5b8131c3",
+  "retrieved": "2026-12-23T17:23:16+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Na+VII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ir_IV": {
+  "spectrum": "Ir IV",
+  "catalogued": 1374,
+  "rows": 1374,
+  "bytes": 328214,
+  "sha256": "51ec1dc6febd0b0f51ec41a62e659c5a042011032a3cdb69395193c010ddaf14",
+  "retrieved": "2026-12-23T17:23:18+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ir+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "S_II": {
+  "spectrum": "S II",
+  "catalogued": 1349,
+  "rows": 1349,
+  "bytes": 330092,
+  "sha256": "185ec5e154ea7e971804d9409779179f0675ecaf7de157d8e098d6865e8299fc",
+  "retrieved": "2026-12-23T17:23:19+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=S+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Na_II": {
+  "spectrum": "Na II",
+  "catalogued": 1345,
+  "rows": 1345,
+  "bytes": 271571,
+  "sha256": "a9363a49afb6abd23a5a51f1853302c22833f478c54b08a1264892e78b30906d",
+  "retrieved": "2026-12-23T17:23:20+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Na+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Mg_I": {
+  "spectrum": "Mg I",
+  "catalogued": 1342,
+  "rows": 1342,
+  "bytes": 261333,
+  "sha256": "86dfd455726431730196401ebd0d35c7fb41fc68eba4fe2a9543b66b34888220",
+  "retrieved": "2026-12-23T17:23:22+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Mg+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "N_I": {
+  "spectrum": "N I",
+  "catalogued": 1309,
+  "rows": 1309,
+  "bytes": 278456,
+  "sha256": "554245f4f81ed682c91f968796f9d92edf41bf9187a35cbe1d4d3aba50e0f94f",
+  "retrieved": "2026-12-23T17:23:23+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=N+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Si_III": {
+  "spectrum": "Si III",
+  "catalogued": 1298,
+  "rows": 1298,
+  "bytes": 249346,
+  "sha256": "0d2c7fc1ccdc9b1cf6309a0642240bbe0d895a448a02931832f5704cf22bd99f",
+  "retrieved": "2026-12-23T17:23:24+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Si+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "S_IV": {
+  "spectrum": "S IV",
+  "catalogued": 1199,
+  "rows": 1199,
+  "bytes": 246756,
+  "sha256": "b46e6b376fd09a628b771e5749b080d78877a78784d1225b89df3d26dca63997",
+  "retrieved": "2026-12-23T17:23:26+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=S+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Sr_IV": {
+  "spectrum": "Sr IV",
+  "catalogued": 1183,
+  "rows": 1183,
+  "bytes": 291190,
+  "sha256": "e676feb498686924342500502147111384ac50d5d4791dc340786bcce50934aa",
+  "retrieved": "2026-12-23T17:23:27+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Sr+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Kr_II": {
+  "spectrum": "Kr II",
+  "catalogued": 1178,
+  "rows": 1178,
+  "bytes": 252005,
+  "sha256": "242e0ac5779fe781b78904885445679fdf41f794ddcde15ce5843e918c6bb515",
+  "retrieved": "2026-12-23T17:23:28+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Kr+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Xe_I": {
+  "spectrum": "Xe I",
+  "catalogued": 1143,
+  "rows": 1143,
+  "bytes": 266536,
+  "sha256": "e366429e2b9615df8d9447f1e3b968f16c998c8df9f84c780a3d6de5722522f9",
+  "retrieved": "2026-12-23T17:23:29+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Xe+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Xe_II": {
+  "spectrum": "Xe II",
+  "catalogued": 1115,
+  "rows": 1115,
+  "bytes": 246417,
+  "sha256": "c3dbc6c245d2ca5f730ce50aa0fc6bf66693c453caffceaa9d4ee3be8622bcd1",
+  "retrieved": "2026-12-23T17:23:30+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Xe+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Os_III": {
+  "spectrum": "Os III",
+  "catalogued": 1061,
+  "rows": 1061,
+  "bytes": 250942,
+  "sha256": "9854820a838e1d141671f7c47eea5ae5365c0fef03164b15a9d666ea43c853dc",
+  "retrieved": "2026-12-23T17:23:31+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Os+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Cs_III": {
+  "spectrum": "Cs III",
+  "catalogued": 1010,
+  "rows": 1010,
+  "bytes": 273820,
+  "sha256": "406e5f8b3477a447ca914948ff427f3ffca0c3509555d5de1cb3bc7d8b53dc8f",
+  "retrieved": "2026-12-23T17:23:32+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Cs+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "O_III": {
+  "spectrum": "O III",
+  "catalogued": 1005,
+  "rows": 1005,
+  "bytes": 207217,
+  "sha256": "452aa061a3abd6e5d2c983175433694fa1c8e73a3fe7215ed2e69e1d9fad2b1e",
+  "retrieved": "2026-12-23T17:23:33+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=O+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Cu_I": {
+  "spectrum": "Cu I",
+  "catalogued": 1003,
+  "rows": 1003,
+  "bytes": 236310,
+  "sha256": "89bb9a6f8be1b78b45703f46e614495d00ce646aa05b4b67bdb83741d88a66a0",
+  "retrieved": "2026-12-23T17:23:35+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Cu+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Pt_I": {
+  "spectrum": "Pt I",
+  "catalogued": 995,
+  "rows": 995,
+  "bytes": 237745,
+  "sha256": "8134d06a34ed506bc9f918402be25e03224cb50094af37ee69358e80b271facb",
+  "retrieved": "2026-12-23T17:23:36+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Pt+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Re_IV": {
+  "spectrum": "Re IV",
+  "catalogued": 982,
+  "rows": 982,
+  "bytes": 235766,
+  "sha256": "c6582af370753c7905292e1bb730940c365fba433ea0dde5a468f7306ff1fb37",
+  "retrieved": "2026-12-23T17:23:37+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Re+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Mo_V": {
+  "spectrum": "Mo V",
+  "catalogued": 966,
+  "rows": 966,
+  "bytes": 228685,
+  "sha256": "1cd42e9c043f025bd2cfc5c43aa7df9235cb9b87274981b771a0636414bb3a1e",
+  "retrieved": "2026-12-23T17:23:38+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Mo+V&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Mg_VIII": {
+  "spectrum": "Mg VIII",
+  "catalogued": 944,
+  "rows": 944,
+  "bytes": 192508,
+  "sha256": "bf20b2c575d337640cdbd266cb5ef906da9c0cff435a8d1cb15817cd6e91ef20",
+  "retrieved": "2026-12-23T17:23:39+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Mg+VIII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "O_I": {
+  "spectrum": "O I",
+  "catalogued": 910,
+  "rows": 910,
+  "bytes": 194998,
+  "sha256": "9925d83ed60d60dbcbeecf329ab87daa8ab88ca657cd04ff4220a81dcf80c334",
+  "retrieved": "2026-12-23T17:23:40+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=O+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ne_III": {
+  "spectrum": "Ne III",
+  "catalogued": 910,
+  "rows": 910,
+  "bytes": 212358,
+  "sha256": "739b861b39c03e059b6c5a105f69f950168818917a51dc5baeff6a5c877fabd9",
+  "retrieved": "2026-12-23T17:23:41+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ne+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "In_II": {
+  "spectrum": "In II",
+  "catalogued": 899,
+  "rows": 899,
+  "bytes": 201851,
+  "sha256": "4e8dde2874952e989a6526b9b5f95d0f474d93ae6f92964e56892c8c5958850f",
+  "retrieved": "2026-12-23T17:23:42+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=In+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Mg_VI": {
+  "spectrum": "Mg VI",
+  "catalogued": 890,
+  "rows": 890,
+  "bytes": 179372,
+  "sha256": "baf9ed36348ab1cb03e3e763f14906009b0a36c043a8a10292021900268964e5",
+  "retrieved": "2026-12-23T17:23:43+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Mg+VI&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "C_III": {
+  "spectrum": "C III",
+  "catalogued": 882,
+  "rows": 882,
+  "bytes": 176219,
+  "sha256": "fbec108911eb60b08b3ec850abee6c119bb5d8b3ab1ac991d86fd6eeb94fd0f6",
+  "retrieved": "2026-12-23T17:23:44+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=C+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Kr_III": {
+  "spectrum": "Kr III",
+  "catalogued": 877,
+  "rows": 877,
+  "bytes": 181643,
+  "sha256": "b4a515bfe6df2b70f08cba56bf14a7b96024b9af772de4bd28c61c0ff048684f",
+  "retrieved": "2026-12-23T17:23:45+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Kr+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Na_I": {
+  "spectrum": "Na I",
+  "catalogued": 869,
+  "rows": 869,
+  "bytes": 194688,
+  "sha256": "e800c561be5a6e84e1dc24ae6af15b77dbf4a12618b65e5605ddd371cbdf37c2",
+  "retrieved": "2026-12-23T17:23:46+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Na+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "S_V": {
+  "spectrum": "S V",
+  "catalogued": 866,
+  "rows": 866,
+  "bytes": 164433,
+  "sha256": "d70ff5433e56330bef515c6359f7b6eab4b20a3d39fa403e3441db15eea57d56",
+  "retrieved": "2026-12-23T17:23:47+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=S+V&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Kr_I": {
+  "spectrum": "Kr I",
+  "catalogued": 862,
+  "rows": 862,
+  "bytes": 200916,
+  "sha256": "c09717b1a3e320dbfdb53ee967fdf8e9dc4c9160e630849bf9222460fa90c053",
+  "retrieved": "2026-12-23T17:23:48+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Kr+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Sc_II": {
+  "spectrum": "Sc II",
+  "catalogued": 829,
+  "rows": 829,
+  "bytes": 162812,
+  "sha256": "159637fed649c259c5e36b63d2e50c66095ae14dac969aea3bb4125151ade627",
+  "retrieved": "2026-12-23T17:23:49+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Sc+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Mg_IV": {
+  "spectrum": "Mg IV",
+  "catalogued": 821,
+  "rows": 821,
+  "bytes": 172866,
+  "sha256": "2b0898a49c6853da5ba48c2ce1b1e2e297d622cc2e30781f8b19a9d47e0c2ba1",
+  "retrieved": "2026-12-23T17:23:50+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Mg+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ti_III": {
+  "spectrum": "Ti III",
+  "catalogued": 819,
+  "rows": 819,
+  "bytes": 165682,
+  "sha256": "467c4a9e18905c24bbf867e98394e8797bda6389d59bd74a284ab5fbc2469244",
+  "retrieved": "2026-12-23T17:23:51+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ti+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Nb_IV": {
+  "spectrum": "Nb IV",
+  "catalogued": 819,
+  "rows": 819,
+  "bytes": 193011,
+  "sha256": "e7ea7ebc1cf3d85a178482946f9f304c9a1705a95647a8c9ed1672cf46d8cab5",
+  "retrieved": "2026-12-23T17:23:52+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Nb+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Mo_I": {
+  "spectrum": "Mo I",
+  "catalogued": 818,
+  "rows": 818,
+  "bytes": 186031,
+  "sha256": "af02a58e95c726abd45bcd06593e6fa4a9a780378c57229509f19b71534ccbaa",
+  "retrieved": "2026-12-23T17:23:53+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Mo+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "N_II": {
+  "spectrum": "N II",
+  "catalogued": 809,
+  "rows": 809,
+  "bytes": 159310,
+  "sha256": "6e35a39b44e0bf2b086be68c416cf9cb33d7d3da77ce8ce0cf5d7a985ef987df",
+  "retrieved": "2026-12-23T17:23:54+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=N+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "W_IV": {
+  "spectrum": "W IV",
+  "catalogued": 791,
+  "rows": 791,
+  "bytes": 170270,
+  "sha256": "9625bbf5479f1c88fd19cee422687cb83504126f001226767c719c88a87f6740",
+  "retrieved": "2026-12-23T17:23:55+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=W+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Pt_VII": {
+  "spectrum": "Pt VII",
+  "catalogued": 786,
+  "rows": 786,
+  "bytes": 186330,
+  "sha256": "bd2bf7bf38dae985a76d2fc2ac92f10261df801ae151046b67f912d07681d21f",
+  "retrieved": "2026-12-23T17:23:56+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Pt+VII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Xe_IV": {
+  "spectrum": "Xe IV",
+  "catalogued": 769,
+  "rows": 769,
+  "bytes": 169162,
+  "sha256": "d7b95a81a12187d474e7ee53d25691da187ef250e590dc37d0f7f7f9092ca3bd",
+  "retrieved": "2026-12-23T17:23:57+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Xe+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Si_I": {
+  "spectrum": "Si I",
+  "catalogued": 754,
+  "rows": 754,
+  "bytes": 147729,
+  "sha256": "9e4f25e00ef5b854a0442712bd7507b3d2517296770bc97bcb1610a7fc7fb871",
+  "retrieved": "2026-12-23T17:23:58+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Si+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Hg_I": {
+  "spectrum": "Hg I",
+  "catalogued": 754,
+  "rows": 754,
+  "bytes": 168662,
+  "sha256": "dc77b39a378a577505171e6100344493e0bf06cbad4680f68985e8cd4f5cb45f",
+  "retrieved": "2026-12-23T17:23:59+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Hg+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ne_VIII": {
+  "spectrum": "Ne VIII",
+  "catalogued": 745,
+  "rows": 745,
+  "bytes": 166140,
+  "sha256": "292e9630d50372c0d67838e391cd692cee6eabe6552ae18f34b18ec27f6b6292",
+  "retrieved": "2026-12-23T17:24:00+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ne+VIII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Rb_II": {
+  "spectrum": "Rb II",
+  "catalogued": 699,
+  "rows": 699,
+  "bytes": 155295,
+  "sha256": "389731130b9332a25331a817f14b6e2a9a50181b832407de93429b06fe7a3291",
+  "retrieved": "2026-12-23T17:24:01+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Rb+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "S_XV": {
+  "spectrum": "S XV",
+  "catalogued": 698,
+  "rows": 698,
+  "bytes": 143507,
+  "sha256": "2e4f1165e3d019040c4a7dca4ef7ac790c0e0901b85d986e07e1932b35bf40b7",
+  "retrieved": "2026-12-23T17:24:02+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=S+XV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Na_IV": {
+  "spectrum": "Na IV",
+  "catalogued": 687,
+  "rows": 687,
+  "bytes": 157441,
+  "sha256": "df091056410ea845a1d7e17978d0cf85e9935c42e00cbae262fb0f7d133a5dd9",
+  "retrieved": "2026-12-23T17:24:03+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Na+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Be_II": {
+  "spectrum": "Be II",
+  "catalogued": 681,
+  "rows": 681,
+  "bytes": 152278,
+  "sha256": "667af0bfdad42da1b70f8f2d80887fb2818d3fd7ceba97ec83226a9edc7bbfbe",
+  "retrieved": "2026-12-23T17:24:04+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Be+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ca_III": {
+  "spectrum": "Ca III",
+  "catalogued": 676,
+  "rows": 676,
+  "bytes": 170523,
+  "sha256": "e22fcea8a409f53bcdeffc48eefd5729d465ea711b7d74565f475b1f3c65d7ec",
+  "retrieved": "2026-12-23T17:24:05+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ca+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Li_II": {
+  "spectrum": "Li II",
+  "catalogued": 663,
+  "rows": 663,
+  "bytes": 138061,
+  "sha256": "3b1217dff96d91409ece7e0201c28ce0420c06fd1882239aee92b6f15aa71aca",
+  "retrieved": "2026-12-23T17:24:06+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Li+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ne_VII": {
+  "spectrum": "Ne VII",
+  "catalogued": 661,
+  "rows": 661,
+  "bytes": 143665,
+  "sha256": "57119faa49f26b1515f1354e4f6a8743bd5c745da8d5024f2c16a2afa1b4242a",
+  "retrieved": "2026-12-23T17:24:07+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ne+VII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Na_VI": {
+  "spectrum": "Na VI",
+  "catalogued": 657,
+  "rows": 657,
+  "bytes": 143774,
+  "sha256": "c1ec9be31b57f2272bbf7768852d09394e369e55bbb2a052df5845685e848ad2",
+  "retrieved": "2026-12-23T17:24:08+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Na+VI&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Fe_VII": {
+  "spectrum": "Fe VII",
+  "catalogued": 651,
+  "rows": 651,
+  "bytes": 154709,
+  "sha256": "a2fac97f7258b1fca64c8500faf2395863d95721a89c79bbacc924b5bca78620",
+  "retrieved": "2026-12-23T17:24:09+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Fe+VII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ne_IV": {
+  "spectrum": "Ne IV",
+  "catalogued": 643,
+  "rows": 643,
+  "bytes": 154684,
+  "sha256": "910711afe6fc8a6d151d821aab730451be7554e35c7db26c522c48f33552fb75",
+  "retrieved": "2026-12-23T17:24:10+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ne+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Sm_II": {
+  "spectrum": "Sm II",
+  "catalogued": 635,
+  "rows": 635,
+  "bytes": 93135,
+  "sha256": "ed960887a13092caff64bd2ec3477db6392402d4322640ec56b04dea24bf380f",
+  "retrieved": "2026-12-23T17:24:11+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Sm+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "K_I": {
+  "spectrum": "K I",
+  "catalogued": 634,
+  "rows": 634,
+  "bytes": 116686,
+  "sha256": "66ba3ee8e998c5c92b7efc7ad03f2715981f93d76e6d0cb6e7f8974d68a60b79",
+  "retrieved": "2026-12-23T17:24:12+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=K+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Y_V": {
+  "spectrum": "Y V",
+  "catalogued": 632,
+  "rows": 632,
+  "bytes": 163817,
+  "sha256": "b2bcc73bd022b33577b1b70175dbae64d60286341029ec95a5c394c85f1b5435",
+  "retrieved": "2026-12-23T17:24:13+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Y+V&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Mn_I": {
+  "spectrum": "Mn I",
+  "catalogued": 631,
+  "rows": 631,
+  "bytes": 125658,
+  "sha256": "cc8e91f5a6a938d810c61cb04de0ac7a027597963ded15d793b1a55839ff6c38",
+  "retrieved": "2026-12-23T17:24:14+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Mn+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Sr_V": {
+  "spectrum": "Sr V",
+  "catalogued": 625,
+  "rows": 625,
+  "bytes": 146833,
+  "sha256": "60329c49eb9b460a3d754569359288554e183b082ae32446bce3760d415c96ce",
+  "retrieved": "2026-12-23T17:24:14+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Sr+V&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Nd_II": {
+  "spectrum": "Nd II",
+  "catalogued": 617,
+  "rows": 617,
+  "bytes": 127063,
+  "sha256": "3c9d4ff37d21994d9d71be5cc29beeb8eb07277006134a70bdabbb46ac07f526",
+  "retrieved": "2026-12-23T17:24:15+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Nd+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Sr_III": {
+  "spectrum": "Sr III",
+  "catalogued": 613,
+  "rows": 613,
+  "bytes": 152177,
+  "sha256": "1614b6117e21752ba38e705bf11e374b412b5f960925d40b23f7e96bb8cf603e",
+  "retrieved": "2026-12-23T17:24:16+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Sr+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Mg_II": {
+  "spectrum": "Mg II",
+  "catalogued": 601,
+  "rows": 601,
+  "bytes": 119434,
+  "sha256": "3218178ff9dd9c3af6ddd11759bc8347d8522dbf1edc6356d23d283c1a2d0aeb",
+  "retrieved": "2026-12-23T17:24:17+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Mg+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Al_V": {
+  "spectrum": "Al V",
+  "catalogued": 600,
+  "rows": 600,
+  "bytes": 125532,
+  "sha256": "70323cb0778781c5bca0a8c02802d0b8f87aecfa94c113f0df215dddf7cf7dc5",
+  "retrieved": "2026-12-23T17:24:18+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Al+V&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Tc_I": {
+  "spectrum": "Tc I",
+  "catalogued": 600,
+  "rows": 600,
+  "bytes": 121532,
+  "sha256": "fb60f835713687c10315493f8105271e920189c400d66b2ec64906487f5cf24f",
+  "retrieved": "2026-12-23T17:24:19+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Tc+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Na_X": {
+  "spectrum": "Na X",
+  "catalogued": 594,
+  "rows": 594,
+  "bytes": 128783,
+  "sha256": "05e2b265ca4abcd2711e4761d68efe4ab7641e286976f46f23b220ab17d98996",
+  "retrieved": "2026-12-23T17:24:20+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Na+X&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ga_IV": {
+  "spectrum": "Ga IV",
+  "catalogued": 594,
+  "rows": 594,
+  "bytes": 113166,
+  "sha256": "8ed719d1b9971e27fd99d4c1b4fea79f81d024fb20ddea918e1680389e082c90",
+  "retrieved": "2026-12-23T17:24:21+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ga+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "B_II": {
+  "spectrum": "B II",
+  "catalogued": 592,
+  "rows": 592,
+  "bytes": 131436,
+  "sha256": "5043df67fb7191620c1de28e4a749db14427c26acff9902daea9ca3e8cf844fb",
+  "retrieved": "2026-12-23T17:24:22+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=B+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Si_II": {
+  "spectrum": "Si II",
+  "catalogued": 590,
+  "rows": 590,
+  "bytes": 111700,
+  "sha256": "94334847149101a5fdf2246e6e40e156fe64ccb3c70ece31c33bf4bbe9eb6467",
+  "retrieved": "2026-12-23T17:24:23+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Si+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Al_I": {
+  "spectrum": "Al I",
+  "catalogued": 589,
+  "rows": 589,
+  "bytes": 116367,
+  "sha256": "243e4f29845e7d64bc18d3d34708611c168fe5ad4d1792f2b344d814b32c701d",
+  "retrieved": "2026-12-23T17:24:24+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Al+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Si_XIII": {
+  "spectrum": "Si XIII",
+  "catalogued": 587,
+  "rows": 587,
+  "bytes": 121379,
+  "sha256": "48e3c6c3dba98b59ead2cbe3e554861f97b422be5a665c248eeba72f8af0c8b4",
+  "retrieved": "2026-12-23T17:24:25+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Si+XIII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Be_I": {
+  "spectrum": "Be I",
+  "catalogued": 581,
+  "rows": 581,
+  "bytes": 129289,
+  "sha256": "999ad0fc3ae4102e9234d8764763f06f406911b33f8db1372d27260721b28f93",
+  "retrieved": "2026-12-23T17:24:26+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Be+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ni_I": {
+  "spectrum": "Ni I",
+  "catalogued": 576,
+  "rows": 576,
+  "bytes": 118899,
+  "sha256": "fc5e67405312fc5141f30880d3121284fad4f441f47f544fe45581e28ef4d585",
+  "retrieved": "2026-12-23T17:24:27+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ni+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Rb_IV": {
+  "spectrum": "Rb IV",
+  "catalogued": 573,
+  "rows": 573,
+  "bytes": 124971,
+  "sha256": "f0e75c62fdf59efab189479156f04d97ff641531b319c2bc624f801031668018",
+  "retrieved": "2026-12-23T17:24:28+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Rb+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Zn_I": {
+  "spectrum": "Zn I",
+  "catalogued": 570,
+  "rows": 570,
+  "bytes": 130809,
+  "sha256": "490f93f3e8e7d2f9dc67da56c63c53b7458fa2e81c6777444b05cb4f0f7f1106",
+  "retrieved": "2026-12-23T17:24:29+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Zn+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "H_I": {
+  "spectrum": "H I",
+  "catalogued": 568,
+  "rows": 568,
+  "bytes": 126629,
+  "sha256": "7bf33a9ae0fbf38941cad5ca434df977af0fa6097850eed5bc3cf457e5ff79a6",
+  "retrieved": "2026-12-23T17:24:30+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=H+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Na_III": {
+  "spectrum": "Na III",
+  "catalogued": 560,
+  "rows": 560,
+  "bytes": 136969,
+  "sha256": "996af2648e15035efecf75801454c243f5324c8c9d0ffba69b658e99c134c749",
+  "retrieved": "2026-12-23T17:24:31+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Na+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ce_II": {
+  "spectrum": "Ce II",
+  "catalogued": 560,
+  "rows": 560,
+  "bytes": 122730,
+  "sha256": "f1f580092f4470025b2e550abd17c81e7db7f52a83cd33fbc3d792c02b137815",
+  "retrieved": "2026-12-23T17:24:32+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ce+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Hg_II": {
+  "spectrum": "Hg II",
+  "catalogued": 554,
+  "rows": 554,
+  "bytes": 130583,
+  "sha256": "1b745f19f2f9296059f7c7d9d93c5b5ea30b2b9fbcd01cb5c7d70c15d226a92f",
+  "retrieved": "2026-12-23T17:24:33+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Hg+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Pr_II": {
+  "spectrum": "Pr II",
+  "catalogued": 548,
+  "rows": 548,
+  "bytes": 101855,
+  "sha256": "30b2c852c4f9a6d6eb0f6bca72009f72b14028847032e80f9516cfb2a3c41cc5",
+  "retrieved": "2026-12-23T17:24:33+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Pr+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ru_I": {
+  "spectrum": "Ru I",
+  "catalogued": 541,
+  "rows": 541,
+  "bytes": 108855,
+  "sha256": "3b8f42f52708cb2cc1fbd41243f1d6d017f0accbee2850c008bc497101d9896c",
+  "retrieved": "2026-12-23T17:24:34+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ru+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Tm_I": {
+  "spectrum": "Tm I",
+  "catalogued": 538,
+  "rows": 538,
+  "bytes": 140192,
+  "sha256": "acf9b8ab39b2a1ef7e4e10266970c3064f7fc29b17ff6ffc0a5f8411c56f7499",
+  "retrieved": "2026-12-23T17:24:35+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Tm+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "N_IV": {
+  "spectrum": "N IV",
+  "catalogued": 536,
+  "rows": 536,
+  "bytes": 107900,
+  "sha256": "af8dd68d4a9aa65e830c4d78b03a63004488a0841ef0bf189aa5ce6b0eac4561",
+  "retrieved": "2026-12-23T17:24:36+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=N+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ba_III": {
+  "spectrum": "Ba III",
+  "catalogued": 535,
+  "rows": 535,
+  "bytes": 130524,
+  "sha256": "ad27ffe523f1b9fc2d2fd94b54f269d7e998fe37b184b1c1a0607287ff6ca681",
+  "retrieved": "2026-12-23T17:24:37+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ba+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Os_I": {
+  "spectrum": "Os I",
+  "catalogued": 534,
+  "rows": 534,
+  "bytes": 51873,
+  "sha256": "54d5fc6687cdb4ca9bbe652ecadca856ac4a269f69d23c84802df62e9c465074",
+  "retrieved": "2026-12-23T17:24:38+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Os+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Na_V": {
+  "spectrum": "Na V",
+  "catalogued": 529,
+  "rows": 529,
+  "bytes": 118503,
+  "sha256": "f0288f49853217f5b9f196d439648b3620099a6603ce3ebfff45e9bb517d40ac",
+  "retrieved": "2026-12-23T17:24:39+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Na+V&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ta_I": {
+  "spectrum": "Ta I",
+  "catalogued": 526,
+  "rows": 526,
+  "bytes": 108819,
+  "sha256": "0856d2cbfe3bd4330531754cc3f06357d4ccdfa37a25474914aed6965278a861",
+  "retrieved": "2026-12-23T17:24:40+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ta+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Mg_V": {
+  "spectrum": "Mg V",
+  "catalogued": 518,
+  "rows": 518,
+  "bytes": 104721,
+  "sha256": "aca9b3358cabad3a0938e2352081f7e3c30f24f4ca24553084153036dfac8355",
+  "retrieved": "2026-12-23T17:24:41+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Mg+V&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ne_VI": {
+  "spectrum": "Ne VI",
+  "catalogued": 515,
+  "rows": 515,
+  "bytes": 115246,
+  "sha256": "aa7b39a2c54ac854a27c0c79a60bb54ab6d3c9b8120f39672184d5349a142989",
+  "retrieved": "2026-12-23T17:24:42+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ne+VI&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Al_VI": {
+  "spectrum": "Al VI",
+  "catalogued": 515,
+  "rows": 515,
+  "bytes": 104496,
+  "sha256": "6b80f193a019be41ffcbe1b8620ce8cb325e99dc7e430e3526375f82e3318f87",
+  "retrieved": "2026-12-23T17:24:42+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Al+VI&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "F_V": {
+  "spectrum": "F V",
+  "catalogued": 513,
+  "rows": 513,
+  "bytes": 101543,
+  "sha256": "75f77cb3e55b0872c0351d6147225c12d36ea06ff09e4247ffa351e76cf0ac27",
+  "retrieved": "2026-12-23T17:24:43+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=F+V&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ar_III": {
+  "spectrum": "Ar III",
+  "catalogued": 509,
+  "rows": 509,
+  "bytes": 123670,
+  "sha256": "840ef35b1cbe452900f9bbb9cfa14022c1057278b5e816051d24a865c47c2596",
+  "retrieved": "2026-12-23T17:24:44+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ar+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Nb_I": {
+  "spectrum": "Nb I",
+  "catalogued": 509,
+  "rows": 509,
+  "bytes": 49460,
+  "sha256": "e6d39850d5c269ff38df10e28cf4d8dc299e286e9bac0eab42add5c3659257ee",
+  "retrieved": "2026-12-23T17:24:45+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Nb+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ga_VI": {
+  "spectrum": "Ga VI",
+  "catalogued": 501,
+  "rows": 501,
+  "bytes": 97345,
+  "sha256": "6da01a916d6e406dc82a30e9bc820c07b032315c52deccbb28fa7ac17281615f",
+  "retrieved": "2026-12-23T17:24:46+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ga+VI&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Zr_III": {
+  "spectrum": "Zr III",
+  "catalogued": 490,
+  "rows": 490,
+  "bytes": 100210,
+  "sha256": "e69d747c941501fc7739c6b3b5e3abc3b6154da09ba9a71beea0d9f8a3e6ac71",
+  "retrieved": "2026-12-23T17:24:47+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Zr+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Kr_IV": {
+  "spectrum": "Kr IV",
+  "catalogued": 485,
+  "rows": 485,
+  "bytes": 99700,
+  "sha256": "882210cda960f7a9d06d1e6cfa19301cf2c85ba85cf61dac416c4e46c5df3c7b",
+  "retrieved": "2026-12-23T17:24:48+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Kr+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "B_IV": {
+  "spectrum": "B IV",
+  "catalogued": 478,
+  "rows": 478,
+  "bytes": 106252,
+  "sha256": "7a8300b7b4bbecebc205cc3881408602dd9c0b714acb118157358d22d5336083",
+  "retrieved": "2026-12-23T17:24:49+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=B+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ir_II": {
+  "spectrum": "Ir II",
+  "catalogued": 473,
+  "rows": 473,
+  "bytes": 113417,
+  "sha256": "8fb7158fe87c784ed6cb5071cef7d21c474cf142a481e2cab571833ca982e637",
+  "retrieved": "2026-12-23T17:24:50+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ir+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "F_VII": {
+  "spectrum": "F VII",
+  "catalogued": 470,
+  "rows": 470,
+  "bytes": 97942,
+  "sha256": "7f53c714fd6d34dbd30b30bae89aed0e4f595c600312a4205299193fafdc91c3",
+  "retrieved": "2026-12-23T17:24:51+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=F+VII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Rh_I": {
+  "spectrum": "Rh I",
+  "catalogued": 468,
+  "rows": 468,
+  "bytes": 93656,
+  "sha256": "48bc5bc2d11bda9834ea0166dd6948f4b236c070fbe970ef41a75ed7e0105629",
+  "retrieved": "2026-12-23T17:24:52+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Rh+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Gd_II": {
+  "spectrum": "Gd II",
+  "catalogued": 465,
+  "rows": 465,
+  "bytes": 68944,
+  "sha256": "0169bde26524ebf1e23feb2322339e8c4b40a92a31e3e2414c631a0bc8c4a214",
+  "retrieved": "2026-12-23T17:24:53+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Gd+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Na_VIII": {
+  "spectrum": "Na VIII",
+  "catalogued": 464,
+  "rows": 464,
+  "bytes": 100485,
+  "sha256": "9eff1eda7d06013be7c8bda659b036207a917a20cc04dccd5a463ba9e76b69e3",
+  "retrieved": "2026-12-23T17:24:54+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Na+VIII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Mg_IX": {
+  "spectrum": "Mg IX",
+  "catalogued": 461,
+  "rows": 461,
+  "bytes": 89223,
+  "sha256": "e65c01fb79d1f12c8f5d56adb16335af548a7d2aab9f4efd67fdb9d564df6a7a",
+  "retrieved": "2026-12-23T17:24:54+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Mg+IX&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ar_I": {
+  "spectrum": "Ar I",
+  "catalogued": 461,
+  "rows": 461,
+  "bytes": 111362,
+  "sha256": "776ea9108c8a187ac4d963bd842ce5cede2753d980fc1c7f2727bcbff8570ec5",
+  "retrieved": "2026-12-23T17:24:55+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ar+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ti_XII": {
+  "spectrum": "Ti XII",
+  "catalogued": 460,
+  "rows": 460,
+  "bytes": 91381,
+  "sha256": "d430004d84169433e1f947f2dfa3f6d345469e5e5f96893df4e702ca41c11a24",
+  "retrieved": "2026-12-23T17:24:56+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ti+XII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Zr_I": {
+  "spectrum": "Zr I",
+  "catalogued": 459,
+  "rows": 459,
+  "bytes": 44586,
+  "sha256": "9f6e8100a0ef5aff4ac27f6940872a65fe87d4207ad5bd476e858f6a6487d4f5",
+  "retrieved": "2026-12-23T17:24:57+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Zr+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "S_VI": {
+  "spectrum": "S VI",
+  "catalogued": 457,
+  "rows": 457,
+  "bytes": 90358,
+  "sha256": "b1add9347ce520cc78a9e4a84978eb6a9865de88f7797cb57f15237fd747ad5b",
+  "retrieved": "2026-12-23T17:24:58+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=S+VI&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Sc_V": {
+  "spectrum": "Sc V",
+  "catalogued": 456,
+  "rows": 456,
+  "bytes": 94353,
+  "sha256": "e236d67de102b95fad90feb574e30da0b3dc357254041d971d378c203cfe566a",
+  "retrieved": "2026-12-23T17:24:59+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Sc+V&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ag_II": {
+  "spectrum": "Ag II",
+  "catalogued": 455,
+  "rows": 455,
+  "bytes": 120663,
+  "sha256": "3fbbc444227823267d8d1f45a233710eb9d204613ce98e4ee3880a921c1374e2",
+  "retrieved": "2026-12-23T17:25:00+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ag+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Mg_III": {
+  "spectrum": "Mg III",
+  "catalogued": 452,
+  "rows": 452,
+  "bytes": 96185,
+  "sha256": "de5f191b5c7adf5ec333e88ae736bdc4520bb857d5b4d672d1e2cdd9c0de56de",
+  "retrieved": "2026-12-23T17:25:01+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Mg+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ga_VII": {
+  "spectrum": "Ga VII",
+  "catalogued": 451,
+  "rows": 451,
+  "bytes": 91664,
+  "sha256": "a49caf0e44dd4801555509a0b91cb71742651f1aa62f6174a21b872d4357f590",
+  "retrieved": "2026-12-23T17:25:02+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ga+VII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "N_V": {
+  "spectrum": "N V",
+  "catalogued": 442,
+  "rows": 442,
+  "bytes": 93361,
+  "sha256": "9e2dca1073dc6b335c3039be93672c918e3b177f4ce29d243566749d75f385f1",
+  "retrieved": "2026-12-23T17:25:03+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=N+V&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Al_VIII": {
+  "spectrum": "Al VIII",
+  "catalogued": 440,
+  "rows": 440,
+  "bytes": 88101,
+  "sha256": "e59254177f21dd3b377e9a4b09d494d4fa006ed5de6cf05d09861038555a3adc",
+  "retrieved": "2026-12-23T17:25:04+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Al+VIII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Re_I": {
+  "spectrum": "Re I",
+  "catalogued": 432,
+  "rows": 432,
+  "bytes": 42129,
+  "sha256": "fabaa96a7534ec9247346454a573adebc6e5833c96c5004b38977205896636af",
+  "retrieved": "2026-12-23T17:25:04+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Re+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Zr_VI": {
+  "spectrum": "Zr VI",
+  "catalogued": 427,
+  "rows": 427,
+  "bytes": 110456,
+  "sha256": "f1295f3fd1b70ddad3cc06cf9f4476cd93191870d939b85857367fb938fa0f38",
+  "retrieved": "2026-12-23T17:25:05+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Zr+VI&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Tb_II": {
+  "spectrum": "Tb II",
+  "catalogued": 424,
+  "rows": 424,
+  "bytes": 63164,
+  "sha256": "f8acfe9dbcb1c58490093c67e9ae48936bb91f559fa1cf59e5b13567efc42247",
+  "retrieved": "2026-12-23T17:25:06+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Tb+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "V_IV": {
+  "spectrum": "V IV",
+  "catalogued": 423,
+  "rows": 423,
+  "bytes": 85059,
+  "sha256": "35a0c6326b3d0665aab38249af641051e01ec95971f98e4bd8e6a06ff3cc205e",
+  "retrieved": "2026-12-23T17:25:07+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=V+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Dy_II": {
+  "spectrum": "Dy II",
+  "catalogued": 421,
+  "rows": 421,
+  "bytes": 62713,
+  "sha256": "6f1830450637b78ef22ac06ca0ccc97ccb940ce8bc92384402f4955eabc246b5",
+  "retrieved": "2026-12-23T17:25:08+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Dy+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Co_I": {
+  "spectrum": "Co I",
+  "catalogued": 420,
+  "rows": 420,
+  "bytes": 86768,
+  "sha256": "e47c6b621c58b189fcddaf8b165e8be6207b6891462a4facda12711ce5d08970",
+  "retrieved": "2026-12-23T17:25:09+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Co+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Mo_VII": {
+  "spectrum": "Mo VII",
+  "catalogued": 413,
+  "rows": 413,
+  "bytes": 92940,
+  "sha256": "896901091013bc0bbe1d1132a4e7d0f0611d81565e96974bdcbd22a65567b576",
+  "retrieved": "2026-12-23T17:25:10+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Mo+VII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Al_IV": {
+  "spectrum": "Al IV",
+  "catalogued": 409,
+  "rows": 409,
+  "bytes": 89206,
+  "sha256": "8b0e2ae6b2f5a4162d8f846fafb0dc45241dfea07dd31f6d98d75c3da17513ec",
+  "retrieved": "2026-12-23T17:25:10+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Al+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Sc_IV": {
+  "spectrum": "Sc IV",
+  "catalogued": 408,
+  "rows": 408,
+  "bytes": 84537,
+  "sha256": "f01375f78b78bf2db1c3efdbc7afa5d29f61f4160b2ba1d5b6bf55d4dcd97b3b",
+  "retrieved": "2026-12-23T17:25:11+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Sc+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ir_I": {
+  "spectrum": "Ir I",
+  "catalogued": 402,
+  "rows": 402,
+  "bytes": 80574,
+  "sha256": "80ee6a110df2f0e30c0ee848ce9220cdeb40b9dd0b59eb73b8639f7df736e833",
+  "retrieved": "2026-12-23T17:25:12+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ir+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Re_V": {
+  "spectrum": "Re V",
+  "catalogued": 401,
+  "rows": 401,
+  "bytes": 97416,
+  "sha256": "80fe38e2aa6a42fa6be0471e38441a6c6cf09d6ee1097e5e4f20988ca9993829",
+  "retrieved": "2026-12-23T17:25:13+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Re+V&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "W_VII": {
+  "spectrum": "W VII",
+  "catalogued": 397,
+  "rows": 397,
+  "bytes": 97100,
+  "sha256": "66ddc7a919fdfe759a1f61364608a407b72faa337fd232b6038d5d5f838134e4",
+  "retrieved": "2026-12-23T17:25:14+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=W+VII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "La_I": {
+  "spectrum": "La I",
+  "catalogued": 393,
+  "rows": 393,
+  "bytes": 81984,
+  "sha256": "ebe373c6c54018699b56b3cfb29ac31df6a33a6f89339887e5e68e4fbe5eb6f4",
+  "retrieved": "2026-12-23T17:25:15+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=La+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "O_V": {
+  "spectrum": "O V",
+  "catalogued": 391,
+  "rows": 391,
+  "bytes": 79496,
+  "sha256": "4de59cda2bfc838ced303ee0d7fce3d35edfd1f05497214970d68c35e56590ce",
+  "retrieved": "2026-12-23T17:25:16+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=O+V&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "B_III": {
+  "spectrum": "B III",
+  "catalogued": 390,
+  "rows": 390,
+  "bytes": 90950,
+  "sha256": "b1563faef17fecf7911dbe20fe948cfc9e63feaf40558f627737b7ccd8c7779e",
+  "retrieved": "2026-12-23T17:25:17+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=B+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Mg_VII": {
+  "spectrum": "Mg VII",
+  "catalogued": 379,
+  "rows": 379,
+  "bytes": 72781,
+  "sha256": "e3336410f7109ba14964874272ec236d839ca3ad86282bbc4b03b8f8ca350efa",
+  "retrieved": "2026-12-23T17:25:17+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Mg+VII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ne_V": {
+  "spectrum": "Ne V",
+  "catalogued": 374,
+  "rows": 374,
+  "bytes": 83301,
+  "sha256": "5611a6f31ac5dfdc16a662d88c0233e31feb85d731d01d5787323eb333e7e0b7",
+  "retrieved": "2026-12-23T17:25:18+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ne+V&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Al_IX": {
+  "spectrum": "Al IX",
+  "catalogued": 372,
+  "rows": 372,
+  "bytes": 82164,
+  "sha256": "89c358aac7b969740c767bf70413989f239c4a71efe9c17b8801336819bb119a",
+  "retrieved": "2026-12-23T17:25:19+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Al+IX&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Pr_III": {
+  "spectrum": "Pr III",
+  "catalogued": 372,
+  "rows": 372,
+  "bytes": 36334,
+  "sha256": "f7193740971975bdd77b8ff214fd253f11499b99e172fb5fbfe34886fa9b13c9",
+  "retrieved": "2026-12-23T17:25:20+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Pr+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "B_I": {
+  "spectrum": "B I",
+  "catalogued": 371,
+  "rows": 371,
+  "bytes": 82911,
+  "sha256": "c2c466434508248ccffbc28ac2d442122b1306b285e1f8a2a6b4e128bd7692d8",
+  "retrieved": "2026-12-23T17:25:21+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=B+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Gd_I": {
+  "spectrum": "Gd I",
+  "catalogued": 371,
+  "rows": 371,
+  "bytes": 55584,
+  "sha256": "1c2dd28c20e12bbbeb199f3a5cb564dd0ebbf4a7d2a2f9907939b30e7ef3af96",
+  "retrieved": "2026-12-23T17:25:22+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Gd+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Si_IX": {
+  "spectrum": "Si IX",
+  "catalogued": 366,
+  "rows": 366,
+  "bytes": 70350,
+  "sha256": "5c32f8eda1575e0762aafcd57af44c12bacc259804d26060917e852660883805",
+  "retrieved": "2026-12-23T17:25:22+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Si+IX&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Sr_I": {
+  "spectrum": "Sr I",
+  "catalogued": 361,
+  "rows": 361,
+  "bytes": 80163,
+  "sha256": "d365904c9d181b9c8d33c08bab95b5d56d9b25ea1ffa8617b4861bf85c11b843",
+  "retrieved": "2026-12-23T17:25:23+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Sr+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Y_I": {
+  "spectrum": "Y I",
+  "catalogued": 361,
+  "rows": 361,
+  "bytes": 85054,
+  "sha256": "306055bc975cdec3122fff5ebfff5c3522c6e11c59c213b03bf4971c69e8a707",
+  "retrieved": "2026-12-23T17:25:24+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Y+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Pt_VIII": {
+  "spectrum": "Pt VIII",
+  "catalogued": 360,
+  "rows": 360,
+  "bytes": 86994,
+  "sha256": "3251f53bb41a3efd543dc70b4b8bd793428aa1c412165a033bb702b0d37b0f98",
+  "retrieved": "2026-12-23T17:25:25+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Pt+VIII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Fe_XVI": {
+  "spectrum": "Fe XVI",
+  "catalogued": 358,
+  "rows": 358,
+  "bytes": 76635,
+  "sha256": "7fc593ca5bef2351f34c575318aa3b27ac4c7cb3a46848236f5d287281150b48",
+  "retrieved": "2026-12-23T17:25:26+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Fe+XVI&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Al_VII": {
+  "spectrum": "Al VII",
+  "catalogued": 350,
+  "rows": 350,
+  "bytes": 71567,
+  "sha256": "cdb35be0264ba1d5d88fe961023b5f204374fd710392c2ffd24d4edc35417076",
+  "retrieved": "2026-12-23T17:25:27+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Al+VII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Eu_I": {
+  "spectrum": "Eu I",
+  "catalogued": 350,
+  "rows": 350,
+  "bytes": 80657,
+  "sha256": "e52fd9f4441ed9da308f55a2d61d03d1ef679f81257f3caad087947a1d08d434",
+  "retrieved": "2026-12-23T17:25:28+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Eu+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Si_VI": {
+  "spectrum": "Si VI",
+  "catalogued": 346,
+  "rows": 346,
+  "bytes": 69467,
+  "sha256": "ee274547099292da82f70b3a36b699cc7fc55f07d4190505bd41d16c1d4af2ab",
+  "retrieved": "2026-12-23T17:25:28+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Si+VI&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Te_II": {
+  "spectrum": "Te II",
+  "catalogued": 345,
+  "rows": 345,
+  "bytes": 79617,
+  "sha256": "6ff2d27ab3d6a487790d3e699bf6d489034661d1a0b56994309771e66b4867db",
+  "retrieved": "2026-12-23T17:25:30+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Te+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ac_II": {
+  "spectrum": "Ac II",
+  "catalogued": 345,
+  "rows": 345,
+  "bytes": 77630,
+  "sha256": "806fa4927c627be3c481b27b3e707f788c460a98787f3385c7d938be7771155b",
+  "retrieved": "2026-12-23T17:25:31+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ac+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Li_I": {
+  "spectrum": "Li I",
+  "catalogued": 344,
+  "rows": 344,
+  "bytes": 69761,
+  "sha256": "865187f62b9d289131b8a72c775587144483403539425833d3041bd9d35cedae",
+  "retrieved": "2026-12-23T17:25:31+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Li+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Al_III": {
+  "spectrum": "Al III",
+  "catalogued": 344,
+  "rows": 344,
+  "bytes": 68115,
+  "sha256": "67689bc5bb12dd94eb3ac7884a269b22eb0c5dbe5c636fbb0d64a3caaddf997f",
+  "retrieved": "2026-12-23T17:25:32+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Al+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ga_I": {
+  "spectrum": "Ga I",
+  "catalogued": 342,
+  "rows": 342,
+  "bytes": 67544,
+  "sha256": "98ebd3c71687e49e02617f6c4206a4ce3886ef733db9db37c28989bd3a349b3d",
+  "retrieved": "2026-12-23T17:25:33+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ga+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Si_IV": {
+  "spectrum": "Si IV",
+  "catalogued": 332,
+  "rows": 332,
+  "bytes": 64393,
+  "sha256": "4da9fac2ed888414f9feeebe71af2076b0e81f92944b55fbbfcb47316c0e0fa4",
+  "retrieved": "2026-12-23T17:25:34+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Si+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "S_III": {
+  "spectrum": "S III",
+  "catalogued": 329,
+  "rows": 329,
+  "bytes": 67682,
+  "sha256": "096f073dc7a4e94d4fec137618e39f5b956ccc4ae6adb5a40baec4a5f941668b",
+  "retrieved": "2026-12-23T17:25:35+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=S+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Yb_II": {
+  "spectrum": "Yb II",
+  "catalogued": 327,
+  "rows": 327,
+  "bytes": 48125,
+  "sha256": "6531270888da4690cee00f0e8b5ffe33dc9af2238deed80b31d25c2b4244fee1",
+  "retrieved": "2026-12-23T17:25:36+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Yb+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Be_III": {
+  "spectrum": "Be III",
+  "catalogued": 323,
+  "rows": 319,
+  "bytes": 68942,
+  "sha256": "86e9a5c413485299a87bdbeee80223d7202aa6137aca4d7cccb95990e04b7623",
+  "retrieved": "2026-12-23T17:25:37+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Be+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Si_X": {
+  "spectrum": "Si X",
+  "catalogued": 315,
+  "rows": 315,
+  "bytes": 63076,
+  "sha256": "9b2b11b7340ca2c4ba45b714b5041ff7c86bd9c1c81f2006c4943628b2b0bc89",
+  "retrieved": "2026-12-23T17:25:37+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Si+X&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ba_I": {
+  "spectrum": "Ba I",
+  "catalogued": 312,
+  "rows": 312,
+  "bytes": 63729,
+  "sha256": "d6fb5d9d4091b738adc5885b8a27c5f0a89b480778e02073e40c9d73010fda3c",
+  "retrieved": "2026-12-23T17:25:38+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ba+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "K_II": {
+  "spectrum": "K II",
+  "catalogued": 293,
+  "rows": 293,
+  "bytes": 67205,
+  "sha256": "4a0e72fa385f74a35a6add199efd9fbd841e500730528a6de71051c6660d3c83",
+  "retrieved": "2026-12-23T17:25:39+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=K+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Cl_II": {
+  "spectrum": "Cl II",
+  "catalogued": 292,
+  "rows": 292,
+  "bytes": 58385,
+  "sha256": "66ce356c10a84c7d72627216202a24905f6fc656c8d1d0b5c0c49d9a515f0a3f",
+  "retrieved": "2026-12-23T17:25:40+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Cl+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Mn_VI": {
+  "spectrum": "Mn VI",
+  "catalogued": 286,
+  "rows": 286,
+  "bytes": 54135,
+  "sha256": "561fbc967613380bb8d8f8988efc806881a24bfbaf7ec0ef829bd19e479b7b09",
+  "retrieved": "2026-12-23T17:25:41+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Mn+VI&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Er_II": {
+  "spectrum": "Er II",
+  "catalogued": 285,
+  "rows": 285,
+  "bytes": 42509,
+  "sha256": "23060621d17cb91b059c28ad019d15f754a3c78d5e200fe94a6742ff5c874455",
+  "retrieved": "2026-12-23T17:25:42+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Er+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ho_II": {
+  "spectrum": "Ho II",
+  "catalogued": 284,
+  "rows": 284,
+  "bytes": 42521,
+  "sha256": "535040b94187ecb57cbc95f0e7ac687ce13a584c6aa6936bae592da382eb8cc5",
+  "retrieved": "2026-12-23T17:25:42+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ho+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ho_I": {
+  "spectrum": "Ho I",
+  "catalogued": 282,
+  "rows": 282,
+  "bytes": 42192,
+  "sha256": "7b8aeb48d33315728c50282e6dde7cdce0eca5370b52e063eeb3cdcbba688796",
+  "retrieved": "2026-12-23T17:25:43+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ho+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Si_XI": {
+  "spectrum": "Si XI",
+  "catalogued": 281,
+  "rows": 281,
+  "bytes": 54123,
+  "sha256": "a686f856ad329d44f7cfc78fed8f8a444183828869558145c7ff78c7b52bb3a4",
+  "retrieved": "2026-12-23T17:25:44+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Si+XI&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "S_XI": {
+  "spectrum": "S XI",
+  "catalogued": 281,
+  "rows": 281,
+  "bytes": 53347,
+  "sha256": "29ec6127656635c2f40062aa161a2b0525b8bd6e692def34918e7757a0c78b0f",
+  "retrieved": "2026-12-23T17:25:45+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=S+XI&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Xe_V": {
+  "spectrum": "Xe V",
+  "catalogued": 273,
+  "rows": 273,
+  "bytes": 58264,
+  "sha256": "2599862551215da13f27016532e4ddf2528326889918388ca6e83abf11f0a42f",
+  "retrieved": "2026-12-23T17:25:46+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Xe+V&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "La_II": {
+  "spectrum": "La II",
+  "catalogued": 273,
+  "rows": 273,
+  "bytes": 54712,
+  "sha256": "a8fb86091a465d29189de09194b8960b4161a9a86a79639a3f57b3bd9fc62c79",
+  "retrieved": "2026-12-23T17:25:47+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=La+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Yb_III": {
+  "spectrum": "Yb III",
+  "catalogued": 272,
+  "rows": 272,
+  "bytes": 26284,
+  "sha256": "c33459679b4c9720e49447932cbc3db39e94f7e57db71ad095b4d887b0b9b65f",
+  "retrieved": "2026-12-23T17:25:47+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Yb+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "S_X": {
+  "spectrum": "S X",
+  "catalogued": 270,
+  "rows": 270,
+  "bytes": 54328,
+  "sha256": "a581e4b5cf18652b789b606a4847a2580d3709c3586ad2f9cee805be1b57d020",
+  "retrieved": "2026-12-23T17:25:48+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=S+X&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "F_VI": {
+  "spectrum": "F VI",
+  "catalogued": 269,
+  "rows": 269,
+  "bytes": 50890,
+  "sha256": "3673a484ad53aacdf6057b24f2cf0aa415ea7f940c89aaf8c3a63cd8095dd6ab",
+  "retrieved": "2026-12-23T17:25:49+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=F+VI&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Al_XI": {
+  "spectrum": "Al XI",
+  "catalogued": 269,
+  "rows": 269,
+  "bytes": 58324,
+  "sha256": "73ab692dafe272071e6216ac50ba35c5efabbc9274ceb4c6c9bcbc279b2531bd",
+  "retrieved": "2026-12-23T17:25:50+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Al+XI&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Si_VIII": {
+  "spectrum": "Si VIII",
+  "catalogued": 269,
+  "rows": 269,
+  "bytes": 52996,
+  "sha256": "7bd6b36977cb6cdaa1449bc7d8b99ee26b452d5015c8944521d672cadbfa4bac",
+  "retrieved": "2026-12-23T17:25:51+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Si+VIII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Tm_II": {
+  "spectrum": "Tm II",
+  "catalogued": 267,
+  "rows": 267,
+  "bytes": 39860,
+  "sha256": "0e83892b6f61ae7faf587a669e0189b5ef6b3f906382b4fdd628815eb2ab0778",
+  "retrieved": "2026-12-23T17:25:52+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Tm+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "S_XII": {
+  "spectrum": "S XII",
+  "catalogued": 263,
+  "rows": 263,
+  "bytes": 52619,
+  "sha256": "040000ac1af345871169a9cc84012f3b55810d75fc52836e006ae6713097660b",
+  "retrieved": "2026-12-23T17:25:52+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=S+XII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ce_III": {
+  "spectrum": "Ce III",
+  "catalogued": 262,
+  "rows": 262,
+  "bytes": 25704,
+  "sha256": "04a8903bf239b440cfe7a6ade139be85583225b916ef4367062f561c4842c4c1",
+  "retrieved": "2026-12-23T17:25:53+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ce+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ni_XVIII": {
+  "spectrum": "Ni XVIII",
+  "catalogued": 261,
+  "rows": 261,
+  "bytes": 52261,
+  "sha256": "63df86f1011cd410d8646d9715689d6ddc659dfc97b31faa5aa8478fa3b8d1c9",
+  "retrieved": "2026-12-23T17:25:54+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ni+XVIII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "C_IV": {
+  "spectrum": "C IV",
+  "catalogued": 259,
+  "rows": 259,
+  "bytes": 55712,
+  "sha256": "3dae1ab77420b1800491ce3d375cc2927d9c9659021527458423a0ad257295f3",
+  "retrieved": "2026-12-23T17:25:55+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=C+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "S_VII": {
+  "spectrum": "S VII",
+  "catalogued": 259,
+  "rows": 259,
+  "bytes": 52535,
+  "sha256": "bad6e53f91a7dcd1b12aba6479d2fac46681d6b42c17cec3f85b067cc3524843",
+  "retrieved": "2026-12-23T17:25:56+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=S+VII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Sn_III": {
+  "spectrum": "Sn III",
+  "catalogued": 259,
+  "rows": 259,
+  "bytes": 58610,
+  "sha256": "4219885a60db31127c2681d8cfe50871d562ec4984b4d3e14e6c97a036372885",
+  "retrieved": "2026-12-23T17:25:57+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Sn+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "B_V": {
+  "spectrum": "B V",
+  "catalogued": 258,
+  "rows": 258,
+  "bytes": 61227,
+  "sha256": "71a9fe94b86014f7dd933202b4ff6e84e350821a4df76e315ee82e0405093a0b",
+  "retrieved": "2026-12-23T17:25:57+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=B+V&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "P_I": {
+  "spectrum": "P I",
+  "catalogued": 258,
+  "rows": 258,
+  "bytes": 47225,
+  "sha256": "6c166af592af03ae2c3f67e0f3ce61b34aaa16f4a2c0ca6918b7afff4aadc787",
+  "retrieved": "2026-12-23T17:25:58+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=P+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Fe_IV": {
+  "spectrum": "Fe IV",
+  "catalogued": 258,
+  "rows": 258,
+  "bytes": 41037,
+  "sha256": "5cf376f518e42aef84de89c1481ed3970970e3b77a884a04a92ba02592bec4fa",
+  "retrieved": "2026-12-23T17:25:59+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Fe+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "U_II": {
+  "spectrum": "U II",
+  "catalogued": 258,
+  "rows": 258,
+  "bytes": 25227,
+  "sha256": "ff9f77c9a810138e1690481238aa7eee90eee00fc48dc2d0626e0840b781acd0",
+  "retrieved": "2026-12-23T17:26:00+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=U+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ar_IV": {
+  "spectrum": "Ar IV",
+  "catalogued": 256,
+  "rows": 256,
+  "bytes": 59914,
+  "sha256": "0ab803fb0487cda27a88c6f6240d55cfabc7bc5d65fa17931625d3a6158177bf",
+  "retrieved": "2026-12-23T17:26:01+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ar+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "S_VIII": {
+  "spectrum": "S VIII",
+  "catalogued": 254,
+  "rows": 254,
+  "bytes": 52098,
+  "sha256": "146949e91b712eac9dc111dc261f598d5d75dec9c7b84efecc2d01bf7a64045e",
+  "retrieved": "2026-12-23T17:26:01+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=S+VIII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ti_V": {
+  "spectrum": "Ti V",
+  "catalogued": 252,
+  "rows": 252,
+  "bytes": 50783,
+  "sha256": "9f51ddde05e42a01bf1a95a71a079e139c28f0235fcbe9780cfc901a9c9866a7",
+  "retrieved": "2026-12-23T17:26:02+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ti+V&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ni_II": {
+  "spectrum": "Ni II",
+  "catalogued": 249,
+  "rows": 249,
+  "bytes": 49645,
+  "sha256": "1fa59910750e829e4b7ecc93f902e866b86d7ee2d35d0efcbc46652b468d9b2f",
+  "retrieved": "2026-12-23T17:26:03+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ni+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Tb_I": {
+  "spectrum": "Tb I",
+  "catalogued": 248,
+  "rows": 248,
+  "bytes": 36705,
+  "sha256": "a0e4cbffd7a2c4ab21ec117d46a44279335dc39026f098a837b150c262167717",
+  "retrieved": "2026-12-23T17:26:04+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Tb+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Mo_VI": {
+  "spectrum": "Mo VI",
+  "catalogued": 245,
+  "rows": 245,
+  "bytes": 55571,
+  "sha256": "617afd5faf848dd745e5a30f81104fec9025d78bf00eb6d17bf9e35fd6989077",
+  "retrieved": "2026-12-23T17:26:05+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Mo+VI&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Co_XVII": {
+  "spectrum": "Co XVII",
+  "catalogued": 239,
+  "rows": 239,
+  "bytes": 50876,
+  "sha256": "092934c0d6ae27701807fd6c6ec3fb883fbbff2a52a2c517aae8ca1efd1e58d9",
+  "retrieved": "2026-12-23T17:26:06+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Co+XVII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Si_VII": {
+  "spectrum": "Si VII",
+  "catalogued": 233,
+  "rows": 233,
+  "bytes": 45438,
+  "sha256": "939da3397cf100b445c5a53d54f00efad51e17dd47edb17fda0c76cfdfbf771d",
+  "retrieved": "2026-12-23T17:26:07+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Si+VII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Al_XII": {
+  "spectrum": "Al XII",
+  "catalogued": 232,
+  "rows": 232,
+  "bytes": 48178,
+  "sha256": "ad957b8dfd7eae4f57c7446b07c900d6f85110a967cf13031ddffdceecc46429",
+  "retrieved": "2026-12-23T17:26:08+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Al+XII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Rb_III": {
+  "spectrum": "Rb III",
+  "catalogued": 232,
+  "rows": 232,
+  "bytes": 53323,
+  "sha256": "72c2aaac31e2c7d475fe8af08b1ec892a4001a62ac687125c831199748d54fa6",
+  "retrieved": "2026-12-23T17:26:08+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Rb+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Er_I": {
+  "spectrum": "Er I",
+  "catalogued": 232,
+  "rows": 232,
+  "bytes": 34625,
+  "sha256": "e2be21ebd61e4c429a52e9a97d5b29b79ff4d14e14c1ee3a252afbe6fc47dd69",
+  "retrieved": "2026-12-23T17:26:09+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Er+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Mo_IX": {
+  "spectrum": "Mo IX",
+  "catalogued": 231,
+  "rows": 231,
+  "bytes": 45425,
+  "sha256": "0d10e7a3fd1af88667298ada7051b01d33867e44846f1a0fdd1fc7b03dfcbbc2",
+  "retrieved": "2026-12-23T17:26:10+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Mo+IX&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Cs_I": {
+  "spectrum": "Cs I",
+  "catalogued": 230,
+  "rows": 230,
+  "bytes": 53695,
+  "sha256": "3501793ca29c0ce68a0815700b5508ce48f8f1612d3cb2f519ad9a652eeeb832",
+  "retrieved": "2026-12-23T17:26:11+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Cs+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Dy_I": {
+  "spectrum": "Dy I",
+  "catalogued": 230,
+  "rows": 230,
+  "bytes": 38468,
+  "sha256": "0d2e6a6d78caf9b337e3e9fca65b8bd58a1506be4113b0b4d195e49f4a856cbf",
+  "retrieved": "2026-12-23T17:26:12+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Dy+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ne_IX": {
+  "spectrum": "Ne IX",
+  "catalogued": 229,
+  "rows": 229,
+  "bytes": 47293,
+  "sha256": "51b15fc729213dd6d2e24cb23366206bd4cb9a62c2a52e52d53dbeac78d8f69e",
+  "retrieved": "2026-12-23T17:26:13+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ne+IX&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Pm_I": {
+  "spectrum": "Pm I",
+  "catalogued": 229,
+  "rows": 229,
+  "bytes": 34565,
+  "sha256": "b0b236668babab996a7eccf1c28bfcabcce89ea0dcc5fd8f0ef6533c64a26cbf",
+  "retrieved": "2026-12-23T17:26:14+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Pm+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Eu_III": {
+  "spectrum": "Eu III",
+  "catalogued": 229,
+  "rows": 229,
+  "bytes": 22157,
+  "sha256": "9718ca5dfb34f6801a7fc8c0518c8d396e2d80fa0ad52327516d479909562477",
+  "retrieved": "2026-12-23T17:26:14+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Eu+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Mg_XI": {
+  "spectrum": "Mg XI",
+  "catalogued": 228,
+  "rows": 228,
+  "bytes": 47609,
+  "sha256": "8664e4f2c400b16cd190c031a2d4362102d3cccad9332956768d26cb6f12f27c",
+  "retrieved": "2026-12-23T17:26:15+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Mg+XI&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Sn_I": {
+  "spectrum": "Sn I",
+  "catalogued": 227,
+  "rows": 227,
+  "bytes": 54226,
+  "sha256": "ad53a5facf8f3bac356c37a20e62b75585d981d20fcdb86a830cb8c416436e27",
+  "retrieved": "2026-12-23T17:26:16+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Sn+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Th_III": {
+  "spectrum": "Th III",
+  "catalogued": 227,
+  "rows": 227,
+  "bytes": 51949,
+  "sha256": "128a8c45938f056204ed02fd681b012b6b1f1f861a8c1f5acfdda2fb7095f373",
+  "retrieved": "2026-12-23T17:26:17+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Th+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ge_I": {
+  "spectrum": "Ge I",
+  "catalogued": 224,
+  "rows": 224,
+  "bytes": 49269,
+  "sha256": "f9855aa51c1d887847e6295b3e024d370e171e0c2124000c7ce373493d2911ed",
+  "retrieved": "2026-12-23T17:26:18+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ge+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Mg_X": {
+  "spectrum": "Mg X",
+  "catalogued": 223,
+  "rows": 223,
+  "bytes": 47558,
+  "sha256": "191ea40e3a07608f5bbbf7525c438be389d2ed57bceff27499883344cd5417b7",
+  "retrieved": "2026-12-23T17:26:19+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Mg+X&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Cl_I": {
+  "spectrum": "Cl I",
+  "catalogued": 221,
+  "rows": 221,
+  "bytes": 40401,
+  "sha256": "f4c287fb4aace1a3f26a4f34a58f21fcabd850d9e51747d9860d116b27e0d6b0",
+  "retrieved": "2026-12-23T17:26:20+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Cl+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ar_VII": {
+  "spectrum": "Ar VII",
+  "catalogued": 218,
+  "rows": 218,
+  "bytes": 45909,
+  "sha256": "8e7ba269e8fc2e9398fdd149ef8946ce2930abad44b1ab1b79c70060aceda91c",
+  "retrieved": "2026-12-23T17:26:20+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ar+VII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Eu_II": {
+  "spectrum": "Eu II",
+  "catalogued": 218,
+  "rows": 218,
+  "bytes": 32771,
+  "sha256": "d864b0a0465f56e73a32f805839110fa94decb937e15988a5d607140afb82110",
+  "retrieved": "2026-12-23T17:26:21+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Eu+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Hf_II": {
+  "spectrum": "Hf II",
+  "catalogued": 218,
+  "rows": 218,
+  "bytes": 32337,
+  "sha256": "37979db62ab2bd112b59ad7df852dc4baa88d8347f6721d87f89fc54c33820bf",
+  "retrieved": "2026-12-23T17:26:22+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Hf+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ni_IV": {
+  "spectrum": "Ni IV",
+  "catalogued": 216,
+  "rows": 216,
+  "bytes": 39119,
+  "sha256": "8bbd276d582283470767b0eb273e5ecf3cad68d08471a44fbe5e1defaf1231d8",
+  "retrieved": "2026-12-23T17:26:23+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ni+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "U_I": {
+  "spectrum": "U I",
+  "catalogued": 216,
+  "rows": 216,
+  "bytes": 25487,
+  "sha256": "9018a58b0683d40a3c12c7f3a42463bfbeb28fa267a8e8123e3fcf373c6324c1",
+  "retrieved": "2026-12-23T17:26:24+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=U+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Sn_II": {
+  "spectrum": "Sn II",
+  "catalogued": 215,
+  "rows": 215,
+  "bytes": 51037,
+  "sha256": "e7089f445321d7ef8dd43d74dc6ca9fc304b988ee91dd524ab49bc232e47a5a8",
+  "retrieved": "2026-12-23T17:26:24+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Sn+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Rb_I": {
+  "spectrum": "Rb I",
+  "catalogued": 213,
+  "rows": 213,
+  "bytes": 44776,
+  "sha256": "220caa1665446c98792222d757c52d1d4f8fa35ea7754911519a01acbf474004",
+  "retrieved": "2026-12-23T17:26:25+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Rb+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Mo_II": {
+  "spectrum": "Mo II",
+  "catalogued": 209,
+  "rows": 209,
+  "bytes": 20284,
+  "sha256": "01e6f3d58f82269db8d43467f83bf7f209431499243d6b027afb37024ccd669e",
+  "retrieved": "2026-12-23T17:26:26+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Mo+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ce_I": {
+  "spectrum": "Ce I",
+  "catalogued": 209,
+  "rows": 209,
+  "bytes": 45010,
+  "sha256": "0ca233f8ee95875d25485ba11806003123130f35ba04636cac0be3320f1704f2",
+  "retrieved": "2026-12-23T17:26:27+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ce+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Xe_XI": {
+  "spectrum": "Xe XI",
+  "catalogued": 208,
+  "rows": 208,
+  "bytes": 42912,
+  "sha256": "8c5c2755046d74ffc94f0c266d62dd385436d3fa6c0e285eee6c6015ebb4ee8f",
+  "retrieved": "2026-12-23T17:26:28+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Xe+XI&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Zr_II": {
+  "spectrum": "Zr II",
+  "catalogued": 207,
+  "rows": 207,
+  "bytes": 20186,
+  "sha256": "51af8ac2127a6c411389e78dd2aac3306597874e79334dad0ac190e4a946afd9",
+  "retrieved": "2026-12-23T17:26:29+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Zr+II&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Cs_IV": {
+  "spectrum": "Cs IV",
+  "catalogued": 207,
+  "rows": 207,
+  "bytes": 46435,
+  "sha256": "8da92a911d89daa88464ee9b0fa01d0740819eba6806d2b9c84d394a5d07d8ed",
+  "retrieved": "2026-12-23T17:26:29+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Cs+IV&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Ca_I": {
+  "spectrum": "Ca I",
+  "catalogued": 206,
+  "rows": 206,
+  "bytes": 38700,
+  "sha256": "04767568948edf8aaf8a1a32edd6dcd5e113f52f945952d468d3419b5c13e75a",
+  "retrieved": "2026-12-23T17:26:30+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Ca+I&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "V_XIII": {
+  "spectrum": "V XIII",
+  "catalogued": 206,
+  "rows": 206,
+  "bytes": 43890,
+  "sha256": "fe9a785b3b987e0429deaf865b14b6d168801da7eb7ced77b53cc9442e8f8cf1",
+  "retrieved": "2026-12-23T17:26:31+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=V+XIII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Si_XII": {
+  "spectrum": "Si XII",
+  "catalogued": 205,
+  "rows": 205,
+  "bytes": 44951,
+  "sha256": "372a43d470eb6f0616aac912331bb23e70a27218fb5cc2b77ee2271032e49626",
+  "retrieved": "2026-12-23T17:26:32+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Si+XII&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ },
+ "Bi_III": {
+  "spectrum": "Bi III",
+  "catalogued": 204,
+  "rows": 204,
+  "bytes": 50587,
+  "sha256": "b0040d211603d9e2e188d53b4eb78f685ec237c9259bef5c2cc8548c3557c178",
+  "retrieved": "2026-12-23T17:26:33+00:00",
+  "url": "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=Bi+III&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=2&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&show_wn=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "name": "Os_I",
+ "lines": 534,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 23.850540216086433,
+   "dD": 15.531732723591968,
+   "sigma_k": 0.5408163265306118,
+   "dispersion": 0.8287482136111483,
+   "max_abs_difference": 0.0002481535946712299,
+   "canonical_k": 23.850540216086433,
+   "finite": true,
+   "min_dD": 0.01975386484416783,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 23.914165666266506,
+   "dD": 8.220574348764076,
+   "sigma_k": 0.7635054021608632,
+   "dispersion": 0.8611499391958518,
+   "max_abs_difference": 0.00025755533466753633,
+   "canonical_k": 23.914165666266506,
+   "finite": true,
+   "min_dD": 9.617885922297438e-06,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 67.43397358943577,
+   "dD": 5.36718193838514,
+   "sigma_k": 0.9543817527010816,
+   "dispersion": 0.88672353279996,
+   "max_abs_difference": 0.00016073361173596368,
+   "canonical_k": 67.43397358943577,
+   "finite": true,
+   "min_dD": 0.0031099933311458917,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

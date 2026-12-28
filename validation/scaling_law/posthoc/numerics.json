@@ -1,0 +1,20 @@
+{
+ "new": {
+  "lists": 331,
+  "same_best_k": 331,
+  "largest_shift": 0.0,
+  "largest_difference_of_peak": 1.1307330854970488e-05,
+  "lists_with_negative_values": 0,
+  "lists_with_values_off_by_1_percent": 0
+ },
+ "survey": {
+  "lists": 241,
+  "same_best_k": 241,
+  "largest_shift": 0.0,
+  "largest_difference_of_peak": 9.473452057040532e-06,
+  "lists_with_negative_values": 0,
+  "lists_with_values_off_by_1_percent": 0
+ },
+ "other_best_k": [],
+ "values_off": []
+}

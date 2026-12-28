@@ -1,0 +1,47 @@
+{
+ "name": "Ca_I",
+ "lines": 203,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 34.5078031212485,
+   "dD": 41.03811110093252,
+   "sigma_k": 0.3658463385354125,
+   "dispersion": 2.149213928275174,
+   "max_abs_difference": 0.002603446002793053,
+   "canonical_k": 34.5078031212485,
+   "finite": true,
+   "min_dD": 4.4467532535838546e-05,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 34.475990396158466,
+   "dD": 30.880480483241257,
+   "sigma_k": 0.413565426170468,
+   "dispersion": 1.9548914514859224,
+   "max_abs_difference": 0.001036089693288389,
+   "canonical_k": 34.475990396158466,
+   "finite": true,
+   "min_dD": 0.0037397571856416976,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 34.57142857142857,
+   "dD": 30.198072855170864,
+   "sigma_k": 0.4612845138055235,
+   "dispersion": 1.8518702298179759,
+   "max_abs_difference": 0.0009545001748962889,
+   "canonical_k": 34.57142857142857,
+   "finite": true,
+   "min_dD": 0.001004563011784925,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": true
+}

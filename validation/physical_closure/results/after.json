@@ -1,0 +1,29 @@
+{
+ "one of the four highest peaks; one ratio, one integer": {
+  "value": 0.10810810810810811,
+  "chance": 0.08947567567567569,
+  "p": 0.34333133373325336
+ },
+ "one of the four highest peaks; all groups": {
+  "value": 0.36486486486486486,
+  "chance": 0.09967297297297298,
+  "p": 0.0001999600079984003
+ },
+ "one of the four highest peaks; all calculated lines": {
+  "value": 0.4594594594594595,
+  "chance": 0.1311,
+  "p": 0.0001999600079984003
+ },
+ "complete": {
+  "k within 3%": 0.22972972972972974,
+  "curve": 0.4883625011652489
+ },
+ "without spin-orbit": {
+  "k within 3%": 0.10810810810810811,
+  "curve": 0.29196841660563605
+ },
+ "groups collapsed": {
+  "k within 3%": 0.06756756756756757,
+  "curve": 0.18428442430433714
+ }
+}

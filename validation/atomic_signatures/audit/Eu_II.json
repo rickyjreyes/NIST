@@ -1,0 +1,47 @@
+{
+ "name": "Eu_II",
+ "lines": 218,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 31.708283313325328,
+   "dD": 5.384103205768258,
+   "sigma_k": 1.463385354141657,
+   "dispersion": 0.9967982574066667,
+   "max_abs_difference": 0.0013627613679889627,
+   "canonical_k": 31.708283313325328,
+   "finite": true,
+   "min_dD": 0.006299125153435545,
+   "float32_nonfinite": 0.042,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 56.49039615846338,
+   "dD": 3.1264535420517374,
+   "sigma_k": 2.354141656662666,
+   "dispersion": 0.9970901571785649,
+   "max_abs_difference": 0.00024089393841997264,
+   "canonical_k": 56.49039615846338,
+   "finite": true,
+   "min_dD": 0.006011746282372904,
+   "float32_nonfinite": 0.078,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 80.0,
+   "dD": 2.4207918682083918,
+   "sigma_k": 4.008403361344541,
+   "dispersion": 0.8686783600281676,
+   "max_abs_difference": 0.00011849793925033936,
+   "canonical_k": 80.0,
+   "finite": true,
+   "min_dD": 0.01211552718788054,
+   "float32_nonfinite": 0.158,
+   "boundary": true
+  }
+ ],
+ "stable": false
+}

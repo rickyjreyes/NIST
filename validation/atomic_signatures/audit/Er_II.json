@@ -1,0 +1,47 @@
+{
+ "name": "Er_II",
+ "lines": 285,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 73.31932773109243,
+   "dD": 7.260308733404382,
+   "sigma_k": 1.2247899159663902,
+   "dispersion": 0.7789090147728417,
+   "max_abs_difference": 0.0008343960343850654,
+   "canonical_k": 73.31932773109243,
+   "finite": true,
+   "min_dD": 0.0005150551748596909,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 73.38295318127251,
+   "dD": 6.890493537392791,
+   "sigma_k": 1.0975390156062446,
+   "dispersion": 0.8066963901761257,
+   "max_abs_difference": 0.00021205792160383652,
+   "canonical_k": 73.38295318127251,
+   "finite": true,
+   "min_dD": 0.0011294647816126775,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 68.48379351740697,
+   "dD": 5.699517272450848,
+   "sigma_k": 1.7656062424970003,
+   "dispersion": 0.9060874534167308,
+   "max_abs_difference": 0.00013009769161786977,
+   "canonical_k": 68.48379351740697,
+   "finite": true,
+   "min_dD": 0.0015161829431946643,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

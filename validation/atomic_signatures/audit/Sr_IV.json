@@ -1,0 +1,47 @@
+{
+ "name": "Sr_IV",
+ "lines": 340,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 32.280912364945976,
+   "dD": 16.359341735285877,
+   "sigma_k": 0.9543817527010816,
+   "dispersion": 1.1897778666708567,
+   "max_abs_difference": 0.0015865935045873414,
+   "canonical_k": 32.280912364945976,
+   "finite": true,
+   "min_dD": 0.000780311460350698,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 42.111044417767104,
+   "dD": 12.926177074926162,
+   "sigma_k": 1.0180072028811544,
+   "dispersion": 1.0892434352675082,
+   "max_abs_difference": 0.000735926956780375,
+   "canonical_k": 42.111044417767104,
+   "finite": true,
+   "min_dD": 0.0006086365728674146,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 66.12965186074429,
+   "dD": 11.017988210085582,
+   "sigma_k": 0.8748499399759879,
+   "dispersion": 1.1080226296489062,
+   "max_abs_difference": 0.0013955298667074345,
+   "canonical_k": 66.12965186074429,
+   "finite": true,
+   "min_dD": 0.016472645185581853,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

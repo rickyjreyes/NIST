@@ -1,0 +1,47 @@
+{
+ "name": "O_IV",
+ "lines": 439,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 58.90816326530612,
+   "dD": 15.428789819918528,
+   "sigma_k": 0.6521608643457384,
+   "dispersion": 1.9738216430122395,
+   "max_abs_difference": 0.00036481243462382906,
+   "canonical_k": 58.90816326530612,
+   "finite": true,
+   "min_dD": 0.00790301924340207,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 58.71728691476591,
+   "dD": 13.299282521666543,
+   "sigma_k": 0.6521608643457384,
+   "dispersion": 1.5823112902848477,
+   "max_abs_difference": 0.0002682960836910553,
+   "canonical_k": 58.71728691476591,
+   "finite": true,
+   "min_dD": 0.004915459374199654,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 58.55822328931573,
+   "dD": 16.57017956963175,
+   "sigma_k": 0.6680672268907557,
+   "dispersion": 1.8402936868925766,
+   "max_abs_difference": 0.00039462902801123967,
+   "canonical_k": 58.55822328931573,
+   "finite": true,
+   "min_dD": 0.0015023010683127731,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": true
+}

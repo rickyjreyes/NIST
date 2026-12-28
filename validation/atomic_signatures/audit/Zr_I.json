@@ -1,0 +1,47 @@
+{
+ "name": "Zr_I",
+ "lines": 459,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 45.57863145258103,
+   "dD": 24.857057722154863,
+   "sigma_k": 0.5885354141656656,
+   "dispersion": 1.0837331259678706,
+   "max_abs_difference": 0.0007263543454922861,
+   "canonical_k": 45.57863145258103,
+   "finite": true,
+   "min_dD": 0.0014331495948372358,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 45.38775510204081,
+   "dD": 22.31701653879676,
+   "sigma_k": 0.5885354141656656,
+   "dispersion": 0.9754453540640237,
+   "max_abs_difference": 0.0011675277762925873,
+   "canonical_k": 45.38775510204081,
+   "finite": true,
+   "min_dD": 0.0024547932438980387,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 45.38775510204081,
+   "dD": 18.179747062346493,
+   "sigma_k": 0.6521608643457384,
+   "dispersion": 0.9426524385161263,
+   "max_abs_difference": 0.0016106255531267433,
+   "canonical_k": 45.38775510204081,
+   "finite": true,
+   "min_dD": 0.0037174584856115816,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": true
+}

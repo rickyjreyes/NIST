@@ -1,0 +1,47 @@
+{
+ "name": "S_IV",
+ "lines": 442,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 18.44237695078031,
+   "dD": 27.248803124048187,
+   "sigma_k": 0.4453781512605044,
+   "dispersion": 1.8678582315889678,
+   "max_abs_difference": 0.0005556922293434852,
+   "canonical_k": 18.44237695078031,
+   "finite": true,
+   "min_dD": 0.011570220408973252,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 55.72689075630252,
+   "dD": 22.8933275172984,
+   "sigma_k": 0.38175270108043335,
+   "dispersion": 1.7396607877386292,
+   "max_abs_difference": 0.0009333758381133705,
+   "canonical_k": 55.72689075630252,
+   "finite": true,
+   "min_dD": 0.014497360747216899,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 65.7797118847539,
+   "dD": 20.179508078831773,
+   "sigma_k": 0.4930972388955581,
+   "dispersion": 1.4061256486437745,
+   "max_abs_difference": 0.0012507443108997762,
+   "canonical_k": 65.7797118847539,
+   "finite": true,
+   "min_dD": 0.020839491762771865,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

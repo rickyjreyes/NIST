@@ -1,0 +1,47 @@
+{
+ "name": "V_I",
+ "lines": 3663,
+ "tier": "A",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 14.94297719087635,
+   "dD": 46.53276867374225,
+   "sigma_k": 0.5885354141656665,
+   "dispersion": 3.864527472397113,
+   "max_abs_difference": 0.0005441339821352642,
+   "canonical_k": 14.94297719087635,
+   "finite": true,
+   "min_dD": 0.03378693301534102,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 35.557623049219686,
+   "dD": 32.52361107218994,
+   "sigma_k": 0.7157863145258112,
+   "dispersion": 3.0023036165292205,
+   "max_abs_difference": 0.0005190940742672012,
+   "canonical_k": 35.557623049219686,
+   "finite": true,
+   "min_dD": 0.0018205770031948607,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 74.75090036014406,
+   "dD": 33.694591637666065,
+   "sigma_k": 0.4612845138055235,
+   "dispersion": 2.832409968719562,
+   "max_abs_difference": 0.00012405513854929495,
+   "canonical_k": 74.75090036014406,
+   "finite": true,
+   "min_dD": 0.01552649669589699,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

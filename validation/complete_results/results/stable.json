@@ -1,0 +1,25 @@
+{
+ "Fe II": {
+  "k": 31.3265306122449,
+  "share of bin numbers": 1.0,
+  "share of shifts": 1.0
+ },
+ "clump strength and range": [
+  0.5,
+  0.07
+ ],
+ "clumped": {
+  "lists": 500,
+  "keep_at_least_80_percent": 0.934,
+  "keep_all": 0.804,
+  "mean_share": 0.9526,
+  "keep_all_shifts": 0.758
+ },
+ "independent": {
+  "lists": 500,
+  "keep_at_least_80_percent": 0.994,
+  "keep_all": 0.976,
+  "mean_share": 0.9957999999999999,
+  "keep_all_shifts": 0.86
+ }
+}

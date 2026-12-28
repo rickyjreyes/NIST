@@ -1,0 +1,52 @@
+{
+ "all allowed": {
+  "lists": 511,
+  "same_k": 0.20743639921722112,
+  "same_k_steady": 0.24623115577889448,
+  "steady": 199,
+  "curve": 0.43968040607947506,
+  "median_lines": 254.0,
+  "median_lines_of_the_list": 138.0,
+  "same_k_steady_200_lines": 0.1941747572815534
+ },
+ "measured": {
+  "lists": 322,
+  "same_k": 0.48757763975155277,
+  "same_k_steady": 0.6859504132231405,
+  "steady": 121,
+  "curve": 0.7322654192162976,
+  "median_lines": 82.5,
+  "median_lines_of_the_list": 162.0,
+  "same_k_steady_200_lines": 0.6716417910447762
+ },
+ "stronger": {
+  "lists": 311,
+  "same_k": 0.2315112540192926,
+  "same_k_steady": 0.30303030303030304,
+  "steady": 132,
+  "curve": 0.538408599710257,
+  "median_lines": 79.0,
+  "median_lines_of_the_list": 167.0,
+  "same_k_steady_200_lines": 0.3625
+ },
+ "half": {
+  "lists": 658,
+  "same_k": 0.38753799392097266,
+  "same_k_steady": 0.5416666666666666,
+  "steady": 240,
+  "curve": 0.716704838880714,
+  "median_lines": 66.5,
+  "median_lines_of_the_list": 133.5,
+  "same_k_steady_200_lines": 0.5932203389830508
+ },
+ "other": {
+  "lists": 660,
+  "same_k": 0.3787878787878788,
+  "same_k_steady": 0.5311203319502075,
+  "steady": 241,
+  "curve": 0.717737856304961,
+  "median_lines": 67.0,
+  "median_lines_of_the_list": 133.0,
+  "same_k_steady_200_lines": 0.559322033898305
+ }
+}

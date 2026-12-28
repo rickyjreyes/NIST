@@ -1,0 +1,50 @@
+{
+ "lists": 211,
+ "arrays": 1259,
+ "draws": 400,
+ "note": "share of imitated tests with p below the level, if the effect in the new lists were as large as in the old ones",
+ "tests": {
+  "E3": {
+   "gain": 0.00029033635017318996,
+   "sd": 0.0004175945842425671,
+   "power_single": 0.0575,
+   "power_strictest": 0.0025
+  },
+  "E4": {
+   "gain": 0.0008818335390639489,
+   "sd": 0.0007907337506343213,
+   "power_single": 0.1675,
+   "power_strictest": 0.0125
+  },
+  "E8": {
+   "gain": 0.003647359034840588,
+   "sd": 0.002848743200754909,
+   "power_single": 0.215,
+   "power_strictest": 0.0075
+  },
+  "E9, first part": {
+   "gain": 0.00149740208678864,
+   "sd": 0.0011876986897856351,
+   "power_single": 0.19,
+   "power_strictest": 0.01
+  },
+  "E9, second part": {
+   "gain": 0.0013706557956757873,
+   "sd": 0.0010090216749853798,
+   "power_single": 0.215,
+   "power_strictest": 0.015
+  },
+  "C6": {
+   "gain": 0.005568702172100679,
+   "sd": 0.002936529400793459,
+   "power_single": 0.595,
+   "power_strictest": 0.085
+  },
+  "C7": {
+   "gain": 0.05260697609178999,
+   "sd": 0.01117570821223236,
+   "power_single": 0.995,
+   "power_strictest": 0.915
+  }
+ }
+}

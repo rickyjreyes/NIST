@@ -1,0 +1,344 @@
+{
+ "ions": 35,
+ "light_against_heavy": 0.5970243620289203,
+ "neither": [
+  "Li_III",
+  "Na_XI"
+ ],
+ "light": {
+  "ions": [
+   "He_II",
+   "Be_IV",
+   "C_VI",
+   "N_VII",
+   "O_VIII",
+   "F_IX",
+   "Ne_X",
+   "Si_XIV",
+   "P_XV"
+  ],
+  "lines": [
+   136,
+   140
+  ],
+  "energies_grow_by": 56.25,
+  "match_mean": 0.9879512116769287,
+  "match_lowest": 0.9655476017355538,
+  "two_maxima": {
+   "He_II": {
+    "k": 77.582,
+    "height_at_77_6": 118.29242706298828,
+    "height_at_71_6": 109.76419830322266
+   },
+   "Be_IV": {
+    "k": 77.646,
+    "height_at_77_6": 117.8912353515625,
+    "height_at_71_6": 105.75880432128906
+   },
+   "C_VI": {
+    "k": 77.582,
+    "height_at_77_6": 112.5018081665039,
+    "height_at_71_6": 103.94894409179688
+   },
+   "N_VII": {
+    "k": 77.582,
+    "height_at_77_6": 106.98145294189453,
+    "height_at_71_6": 101.2267074584961
+   },
+   "O_VIII": {
+    "k": 77.582,
+    "height_at_77_6": 106.98145294189453,
+    "height_at_71_6": 101.2267074584961
+   },
+   "F_IX": {
+    "k": 71.601,
+    "height_at_77_6": 98.29544830322266,
+    "height_at_71_6": 105.33190155029297
+   },
+   "Ne_X": {
+    "k": 71.601,
+    "height_at_77_6": 95.85261535644531,
+    "height_at_71_6": 104.13130950927734
+   },
+   "Si_XIV": {
+    "k": 71.601,
+    "height_at_77_6": 75.96017456054688,
+    "height_at_71_6": 119.5777816772461
+   },
+   "P_XV": {
+    "k": 71.601,
+    "height_at_77_6": 75.96017456054688,
+    "height_at_71_6": 119.5777816772461
+   }
+  },
+  "phase_at_77.582_minus_theorem": {
+   "He_II": -0.0756,
+   "Be_IV": 0.1912,
+   "C_VI": -0.0708,
+   "N_VII": -0.0537,
+   "O_VIII": -0.0491,
+   "F_IX": -0.0325,
+   "Ne_X": -0.0199,
+   "Si_XIV": 0.0514,
+   "P_XV": 0.06
+  },
+  "phase_at_71.601_minus_theorem": {
+   "He_II": -0.0984,
+   "Be_IV": 0.1678,
+   "C_VI": -0.0765,
+   "N_VII": -0.0506,
+   "O_VIII": -0.0464,
+   "F_IX": -0.0207,
+   "Ne_X": -0.0045,
+   "Si_XIV": 0.061,
+   "P_XV": 0.0689
+  }
+ },
+ "heavy": {
+  "ions": [
+   "S_XVI",
+   "Cl_XVII",
+   "Ar_XVIII",
+   "K_XIX",
+   "Ca_XX",
+   "Sc_XXI",
+   "Ti_XXII",
+   "V_XXIII",
+   "Cr_XXIV",
+   "Mn_XXV",
+   "Fe_XXVI",
+   "Co_XXVII",
+   "Ni_XXVIII",
+   "Cu_XXIX",
+   "Zn_XXX",
+   "Ga_XXXI",
+   "Ge_XXXII",
+   "As_XXXIII",
+   "Se_XXXIV",
+   "Br_XXXV",
+   "Kr_XXXVI",
+   "Rb_XXXVII",
+   "Sr_XXXVIII",
+   "Y_XXXIX"
+  ],
+  "lines": [
+   93,
+   112
+  ],
+  "energies_grow_by": 5.94140625,
+  "match_mean": 0.9260860694311003,
+  "match_lowest": 0.8010375853374742
+ },
+ "all": [
+  {
+   "spectrum": "He_II",
+   "lines": 140,
+   "range": 4.4325,
+   "k": 77.582
+  },
+  {
+   "spectrum": "Li_III",
+   "lines": 89,
+   "range": 4.4325,
+   "k": 41.507
+  },
+  {
+   "spectrum": "Be_IV",
+   "lines": 136,
+   "range": 4.4325,
+   "k": 77.646
+  },
+  {
+   "spectrum": "C_VI",
+   "lines": 137,
+   "range": 4.4325,
+   "k": 77.582
+  },
+  {
+   "spectrum": "N_VII",
+   "lines": 137,
+   "range": 4.4325,
+   "k": 77.582
+  },
+  {
+   "spectrum": "O_VIII",
+   "lines": 137,
+   "range": 4.4325,
+   "k": 77.582
+  },
+  {
+   "spectrum": "F_IX",
+   "lines": 137,
+   "range": 4.4325,
+   "k": 71.601
+  },
+  {
+   "spectrum": "Ne_X",
+   "lines": 137,
+   "range": 4.4325,
+   "k": 71.601
+  },
+  {
+   "spectrum": "Na_XI",
+   "lines": 154,
+   "range": 3.7993,
+   "k": 37.657
+  },
+  {
+   "spectrum": "Si_XIV",
+   "lines": 137,
+   "range": 4.4325,
+   "k": 71.601
+  },
+  {
+   "spectrum": "P_XV",
+   "lines": 137,
+   "range": 4.4325,
+   "k": 71.601
+  },
+  {
+   "spectrum": "S_XVI",
+   "lines": 93,
+   "range": 10.419,
+   "k": 64.825
+  },
+  {
+   "spectrum": "Cl_XVII",
+   "lines": 93,
+   "range": 10.304,
+   "k": 64.762
+  },
+  {
+   "spectrum": "Ar_XVIII",
+   "lines": 95,
+   "range": 10.247,
+   "k": 64.825
+  },
+  {
+   "spectrum": "K_XIX",
+   "lines": 109,
+   "range": 10.189,
+   "k": 48.41
+  },
+  {
+   "spectrum": "Ca_XX",
+   "lines": 93,
+   "range": 10.074,
+   "k": 64.825
+  },
+  {
+   "spectrum": "Sc_XXI",
+   "lines": 93,
+   "range": 10.016,
+   "k": 64.698
+  },
+  {
+   "spectrum": "Ti_XXII",
+   "lines": 95,
+   "range": 9.9587,
+   "k": 65.175
+  },
+  {
+   "spectrum": "V_XXIII",
+   "lines": 95,
+   "range": 9.9011,
+   "k": 32.058
+  },
+  {
+   "spectrum": "Cr_XXIV",
+   "lines": 95,
+   "range": 9.8436,
+   "k": 64.857
+  },
+  {
+   "spectrum": "Mn_XXV",
+   "lines": 95,
+   "range": 9.786,
+   "k": 59.067
+  },
+  {
+   "spectrum": "Fe_XXVI",
+   "lines": 95,
+   "range": 9.7284,
+   "k": 64.857
+  },
+  {
+   "spectrum": "Co_XXVII",
+   "lines": 95,
+   "range": 9.6709,
+   "k": 64.698
+  },
+  {
+   "spectrum": "Ni_XXVIII",
+   "lines": 95,
+   "range": 9.6133,
+   "k": 65.016
+  },
+  {
+   "spectrum": "Cu_XXIX",
+   "lines": 95,
+   "range": 9.5557,
+   "k": 47.996
+  },
+  {
+   "spectrum": "Zn_XXX",
+   "lines": 93,
+   "range": 9.4982,
+   "k": 64.794
+  },
+  {
+   "spectrum": "Ga_XXXI",
+   "lines": 103,
+   "range": 9.6133,
+   "k": 32.313
+  },
+  {
+   "spectrum": "Ge_XXXII",
+   "lines": 93,
+   "range": 9.4406,
+   "k": 33.458
+  },
+  {
+   "spectrum": "As_XXXIII",
+   "lines": 93,
+   "range": 9.383,
+   "k": 64.73
+  },
+  {
+   "spectrum": "Se_XXXIV",
+   "lines": 93,
+   "range": 9.3255,
+   "k": 32.822
+  },
+  {
+   "spectrum": "Br_XXXV",
+   "lines": 93,
+   "range": 9.2679,
+   "k": 33.108
+  },
+  {
+   "spectrum": "Kr_XXXVI",
+   "lines": 95,
+   "range": 9.2679,
+   "k": 33.394
+  },
+  {
+   "spectrum": "Rb_XXXVII",
+   "lines": 111,
+   "range": 9.2103,
+   "k": 48.378
+  },
+  {
+   "spectrum": "Sr_XXXVIII",
+   "lines": 112,
+   "range": 9.2103,
+   "k": 50.128
+  },
+  {
+   "spectrum": "Y_XXXIX",
+   "lines": 93,
+   "range": 9.1528,
+   "k": 31.963
+  }
+ ]
+}

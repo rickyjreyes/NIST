@@ -1,0 +1,47 @@
+{
+ "name": "Ru_I",
+ "lines": 540,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 44.8469387755102,
+   "dD": 9.933545595825427,
+   "sigma_k": 1.049819927971189,
+   "dispersion": 1.036073414114999,
+   "max_abs_difference": 0.0008895708112937051,
+   "canonical_k": 44.8469387755102,
+   "finite": true,
+   "min_dD": 0.01200496325507685,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 45.1968787515006,
+   "dD": 10.395590809316838,
+   "sigma_k": 0.9066626650660261,
+   "dispersion": 0.9120966766819549,
+   "max_abs_difference": 0.0006219255655559586,
+   "canonical_k": 45.1968787515006,
+   "finite": true,
+   "min_dD": 0.0026667112746974857,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 45.483193277310924,
+   "dD": 8.507114363813491,
+   "sigma_k": 0.9702881152460989,
+   "dispersion": 0.8673459980313577,
+   "max_abs_difference": 0.00046254499042208685,
+   "canonical_k": 45.483193277310924,
+   "finite": true,
+   "min_dD": 0.00891483459368417,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  }
+ ],
+ "stable": true
+}

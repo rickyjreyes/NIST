@@ -1,0 +1,47 @@
+{
+ "name": "Mo_I",
+ "lines": 809,
+ "tier": "B",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 27.63625450180072,
+   "dD": 9.674727133769297,
+   "sigma_k": 1.1929771908763502,
+   "dispersion": 1.0532148792370342,
+   "max_abs_difference": 0.0007631706582964526,
+   "canonical_k": 27.63625450180072,
+   "finite": true,
+   "min_dD": 2.8014913683464892e-05,
+   "float32_nonfinite": 0.0,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 80.0,
+   "dD": 8.438637911382116,
+   "sigma_k": 0.12725090036014564,
+   "dispersion": 0.9328217804597151,
+   "max_abs_difference": 7.326099006998987e-05,
+   "canonical_k": 80.0,
+   "finite": true,
+   "min_dD": 0.00012934521427336522,
+   "float32_nonfinite": 0.0,
+   "boundary": true
+  },
+  {
+   "bins": 200,
+   "k": 80.0,
+   "dD": 7.053389160754326,
+   "sigma_k": 0.12725090036014564,
+   "dispersion": 0.8598625824999365,
+   "max_abs_difference": 4.305994246145417e-05,
+   "canonical_k": 80.0,
+   "finite": true,
+   "min_dD": 0.012357186158422732,
+   "float32_nonfinite": 0.0,
+   "boundary": true
+  }
+ ],
+ "stable": false
+}

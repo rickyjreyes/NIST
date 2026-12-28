@@ -1,0 +1,47 @@
+{
+ "name": "W_II",
+ "lines": 2604,
+ "tier": "A",
+ "bins": [
+  {
+   "bins": 120,
+   "k": 21.56002400960384,
+   "dD": 4.532712456437498,
+   "sigma_k": 2.4495798319327733,
+   "dispersion": 0.7257205240687485,
+   "max_abs_difference": 0.0008800168332672165,
+   "canonical_k": 21.56002400960384,
+   "finite": true,
+   "min_dD": 0.023600151164354956,
+   "float32_nonfinite": 0.606,
+   "boundary": false
+  },
+  {
+   "bins": 160,
+   "k": 45.83313325330132,
+   "dD": 2.337900633634817,
+   "sigma_k": 2.1632653061224474,
+   "dispersion": 0.6905724399904631,
+   "max_abs_difference": 0.0003507047121550366,
+   "canonical_k": 45.83313325330132,
+   "finite": true,
+   "min_dD": 0.0023644300483456767,
+   "float32_nonfinite": 0.736,
+   "boundary": false
+  },
+  {
+   "bins": 200,
+   "k": 67.21128451380552,
+   "dD": 1.7634918869562337,
+   "sigma_k": 2.592737094837929,
+   "dispersion": 0.709226810250219,
+   "max_abs_difference": 0.00015873450265968536,
+   "canonical_k": 67.21128451380552,
+   "finite": true,
+   "min_dD": 0.02162888600524991,
+   "float32_nonfinite": 0.798,
+   "boundary": false
+  }
+ ],
+ "stable": false
+}

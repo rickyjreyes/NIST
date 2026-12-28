@@ -1,0 +1,49 @@
+{
+ "curves_that_differ": {
+  "Mo_XVII": {
+   "tested": true,
+   "frequencies_off_by_1_percent": 863,
+   "lowest": -136355.921875,
+   "k_frozen": 36.13,
+   "k_damped": 15.006602641056421,
+   "k_observed": 10.839
+  }
+ },
+ "negative_values_in_tier_b": [],
+ "frozen": {
+  "gain": -1595.8232606411584,
+  "per_list": -15.64532608471724,
+  "lists_with_weight": 76,
+  "lowest": -1608.2787619788653,
+  "p": 0.9318136372725455,
+  "gain_of_the_other_lists": 12.455501337706835,
+  "match": {
+   "spectra": 102,
+   "mean": 0.2014283540444757,
+   "shuffled": 0.058146188609334265,
+   "sd": 0.0188974357676902,
+   "z": 7.582095644961388,
+   "p": 4.999750012499375e-05,
+   "own_is_best": 0.0784313725490196,
+   "median_rank": 27.0
+  }
+ },
+ "damped solver": {
+  "gain": 11.957165492403785,
+  "per_list": 0.11722711267062534,
+  "lists_with_weight": 76,
+  "lowest": -0.9862065006131187,
+  "p": 0.0001999600079984003,
+  "gain_of_the_other_lists": 12.4554343247534,
+  "match": {
+   "spectra": 102,
+   "mean": 0.20450407259328046,
+   "shuffled": 0.05934129302131288,
+   "sd": 0.01866717127291732,
+   "z": 7.776367262594973,
+   "p": 4.999750012499375e-05,
+   "own_is_best": 0.0784313725490196,
+   "median_rank": 26.5
+  }
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "pairs": 348,
+ "sequences": 54,
+ "calculated": {
+  "correlation": 0.02203662662540218,
+  "chance_sd": 0.053631346438158506,
+  "p": 0.34118294085295736,
+  "slope": 0.006290079399811682,
+  "slope_low": -0.058341083089989206,
+  "slope_high": 0.06805987805868584,
+  "slope_p_zero": 0.4053986503374156,
+  "median_error": 0.10540500149001648,
+  "median_error_without": 0.06379058857578043,
+  "spread_of_prediction": 0.3452513678755212,
+  "at_the_edge": 0.06609195402298851
+ },
+ "measured": {
+  "correlation": 0.09354431596561678,
+  "chance_sd": 0.053756309504635086,
+  "p": 0.04029798510074496,
+  "slope": 0.03595202473256552,
+  "slope_low": -0.029480922303587734,
+  "slope_high": 0.08537236231530428,
+  "slope_p_zero": 0.12921769557610596,
+  "median_error": 0.11083722825907397,
+  "median_error_without": 0.06379058857578043,
+  "spread_of_prediction": 0.31806631239440586,
+  "at_the_edge": 0.06609195402298851
+ },
+ "mean match": {
+  "copy": 0.3366220228189655,
+  "transport": 0.49442884129310344,
+  "transport_measured": 0.548761561091954,
+  "direct": 0.403862051852071
+ },
+ "k within 3%": {
+  "k_source": 0.16379310344827586,
+  "k_transport": 0.2614942528735632,
+  "k_transport_measured": 0.3563218390804598,
+  "k_direct": 0.2442528735632184,
+  "k_source_times_s": 0.14080459770114942,
+  "k_source_times_s_measured": 0.15804597701149425
+ },
+ "endpoints": {
+  "A1 scale change follows the calculated ratios": {
+   "value": 0.02203662662540218,
+   "p": 0.34118294085295736,
+   "p_corrected": 0.6823658817059147
+  },
+  "A2 slope": {
+   "value": 0.006290079399811682,
+   "low": -0.058341083089989206,
+   "high": 0.06805987805868584,
+   "p": 0.4053986503374156,
+   "p_corrected": 0.6823658817059147
+  },
+  "A3 transported curve against unchanged curve": {
+   "value": 0.1578068184741379,
+   "low": 0.10213770143388608,
+   "high": 0.21111245455136704,
+   "p": 4.999750012499375e-05,
+   "p_corrected": 0.00024998750062496874
+  },
+  "A4 transported k against unchanged k": {
+   "value": 0.09770114942528736,
+   "low": 0.008036628251105463,
+   "high": 0.1735561933983273,
+   "p": 0.016499175041247937,
+   "p_corrected": 0.04949752512374381
+  },
+  "A5 transported curve against direct calculation": {
+   "value": 0.092278062852071,
+   "low": 0.03694329027348036,
+   "high": 0.15195144408460956,
+   "p": 0.0016499175041247937,
+   "p_corrected": 0.006599670016499175
+  }
+ },
+ "small change of the ratios": {
+  "pairs": 116,
+  "change": 0.02144625,
+  "dilation": 1.107015,
+  "k_unchanged": 0.28448275862068967,
+  "k_transport": 0.4482758620689655,
+  "match_copy": 0.5389209827586207,
+  "match_transport": 0.6951093965517241
+ },
+ "medium change of the ratios": {
+  "pairs": 116,
+  "change": 0.06799345000000001,
+  "dilation": 1.258455,
+  "k_unchanged": 0.16379310344827586,
+  "k_transport": 0.23275862068965517,
+  "match_copy": 0.32448320966379307,
+  "match_transport": 0.5431103793103448
+ },
+ "large change of the ratios": {
+  "pairs": 116,
+  "change": 0.22330650000000002,
+  "dilation": 2.08236,
+  "k_unchanged": 0.04310344827586207,
+  "k_transport": 0.10344827586206896,
+  "match_copy": 0.1464618760344827,
+  "match_transport": 0.2450667480172414
+ }
+}

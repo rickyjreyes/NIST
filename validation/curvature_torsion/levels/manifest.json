@@ -1,0 +1,462 @@
+{
+ "H_I": {
+  "levels": 106,
+  "sha256": "0cd9883876dbc394d4c1d4e5311ceaad68553ba2945d991a4cfd2ca30d77fd4d",
+  "retrieved": "2026-12-25T11:23:17+00:00"
+ },
+ "He_I": {
+  "levels": 843,
+  "sha256": "7b2d208e4ff392973c05bcb7262844dc98746e8779de7274f039e9f981b1b5fe",
+  "retrieved": "2026-12-25T11:23:18+00:00"
+ },
+ "Li_I": {
+  "levels": 182,
+  "sha256": "bf3804ce1a7a5cba84e100d6ac5569002bc97b1c8d54c830804f7ac965220ddf",
+  "retrieved": "2026-12-25T11:23:19+00:00"
+ },
+ "Be_I": {
+  "levels": 219,
+  "sha256": "d3719839fbd966f66cf12ac99adbfff7ef47a8071ddcf04e790a4e0dc883b8e7",
+  "retrieved": "2026-12-25T11:23:20+00:00"
+ },
+ "B_I": {
+  "levels": 125,
+  "sha256": "12922465eb8bf1c0b1693fac66606e194aa3fd83167676e4bf39ec519c18eb3c",
+  "retrieved": "2026-12-25T11:23:20+00:00"
+ },
+ "C_I": {
+  "levels": 435,
+  "sha256": "7d6e6f600fe8c468c5d6fc63094ce21723f31345f67f573e3e8a058fb6039390",
+  "retrieved": "2026-12-25T11:23:21+00:00"
+ },
+ "N_I": {
+  "levels": 381,
+  "sha256": "6d2f4bbb5ec456187d1d9f494f6139b30c66a8d6febf6557af7578cb91206597",
+  "retrieved": "2026-12-25T11:23:22+00:00"
+ },
+ "O_I": {
+  "levels": 614,
+  "sha256": "78c23a089309a6da82c38e899c616fa70120b30193c79eea9c55784a9d5222b5",
+  "retrieved": "2026-12-25T11:23:23+00:00"
+ },
+ "F_I": {
+  "levels": 303,
+  "sha256": "7a65ec515efbc408ad55e139ee96bd104080b152b288e7794d4d69d0e8fe79ff",
+  "retrieved": "2026-12-25T11:23:24+00:00"
+ },
+ "Ne_I": {
+  "levels": 375,
+  "sha256": "d78c8946eedc0658524b985464a5ac07fb2f65b05c668230902078258babdbd0",
+  "retrieved": "2026-12-25T11:23:24+00:00"
+ },
+ "Na_I": {
+  "levels": 430,
+  "sha256": "c7f93f8e8e48df5732b93a6bb606d3420119373941e5a1cfca04b963de78fb82",
+  "retrieved": "2026-12-25T11:23:25+00:00"
+ },
+ "Mg_I": {
+  "levels": 323,
+  "sha256": "cb5d6bc6fba04ecc8b9068759e4c8c4f7519d932a047e6274d964db2aff79dec",
+  "retrieved": "2026-12-25T11:23:26+00:00"
+ },
+ "Al_I": {
+  "levels": 192,
+  "sha256": "fce7140603bf705c11a826efd087fc764f184caf158f2c27896af8fcbabeaf21",
+  "retrieved": "2026-12-25T11:23:27+00:00"
+ },
+ "Si_I": {
+  "levels": 542,
+  "sha256": "047151bb02edcb261edefb015f0c063ea2d7ba2302fb7975ebf0577a5c3c697d",
+  "retrieved": "2026-12-25T11:23:27+00:00"
+ },
+ "P_I": {
+  "levels": 289,
+  "sha256": "ea146ffd0f759bb91187300d5d492442f8fd0f03d54911f859897980b1c0cb8a",
+  "retrieved": "2026-12-25T11:23:28+00:00"
+ },
+ "S_I": {
+  "levels": 382,
+  "sha256": "af728a82c216e31e42160cbd8ef2dff782365c7586f06e0fa4e618b3f480d1c9",
+  "retrieved": "2026-12-25T11:23:29+00:00"
+ },
+ "Cl_I": {
+  "levels": 379,
+  "sha256": "ae4f94e276f0ce99c9c0813c92f6920babd195604f59725ad4f59bb3c7e79e82",
+  "retrieved": "2026-12-25T11:23:30+00:00"
+ },
+ "Ar_I": {
+  "levels": 504,
+  "sha256": "31bab96f4f4361724400ac8fe0e7f26935846bbdda939ea4499d99e7b1b4434c",
+  "retrieved": "2026-12-25T11:23:30+00:00"
+ },
+ "K_I": {
+  "levels": 299,
+  "sha256": "af3aff4b861d621bf6a7abf96f60f40fa8c5929088cbcaa951985560f23896bc",
+  "retrieved": "2026-12-25T11:23:31+00:00"
+ },
+ "Ca_I": {
+  "levels": 787,
+  "sha256": "9755e2733759e73795c3776304a0a61a74cdbf2e0b5658b76368b6ca143bbfdd",
+  "retrieved": "2026-12-25T11:23:32+00:00"
+ },
+ "Sc_I": {
+  "levels": 478,
+  "sha256": "bf78665b0f460818e3969ea7b3a55b801cb16f2bbfedade0c99a1bf1904ecaa4",
+  "retrieved": "2026-12-25T11:23:33+00:00"
+ },
+ "Ti_I": {
+  "levels": 559,
+  "sha256": "3af30089f43f0a34e99197565f8b66d8dbb0c4502cdbfd0a7ec2faa25208de1b",
+  "retrieved": "2026-12-25T11:23:34+00:00"
+ },
+ "V_I": {
+  "levels": 550,
+  "sha256": "20349ad03d46c57c9b6728e50ceee3312967504fce61c53e7068dc1e7bed2f6d",
+  "retrieved": "2026-12-25T11:23:34+00:00"
+ },
+ "Cr_I": {
+  "levels": 659,
+  "sha256": "71e027c86ce502a872a7120aff4e732346bae947efcf9576892e26ea976deb42",
+  "retrieved": "2026-12-25T11:23:35+00:00"
+ },
+ "Mn_I": {
+  "levels": 552,
+  "sha256": "b80b2a0657fc4eb00cee5d06a2ac42bc60f15093d03ae894afb0ff8208f5a314",
+  "retrieved": "2026-12-25T11:23:36+00:00"
+ },
+ "Fe_I": {
+  "levels": 847,
+  "sha256": "9ef59cb2f0ac4a620801e3c677fcea009389df7fe0395ac3e81d3c3827b8ede8",
+  "retrieved": "2026-12-25T11:23:38+00:00"
+ },
+ "Co_I": {
+  "levels": 330,
+  "sha256": "f774c93d7eda2069654a22416a0891bd22cfa63f3d75ba90d19988578a81127a",
+  "retrieved": "2026-12-25T11:23:39+00:00"
+ },
+ "Ni_I": {
+  "levels": 288,
+  "sha256": "9a706947692e3d55059af2b57c8df0ad789e4ef59897afc24ae27f68d93227fe",
+  "retrieved": "2026-12-25T11:23:40+00:00"
+ },
+ "Cu_I": {
+  "levels": 365,
+  "sha256": "1a45a7771d912a3cba1a7c2b46ce96c807bf7233d58d22f8e3ec28de6e2a24e9",
+  "retrieved": "2026-12-25T11:23:41+00:00"
+ },
+ "Zn_I": {
+  "levels": 380,
+  "sha256": "38b2929a47e5fe0920b018098a716ecbd89760771a74d401b8a5ff77348e07f2",
+  "retrieved": "2026-12-25T11:23:42+00:00"
+ },
+ "Ga_I": {
+  "levels": 262,
+  "sha256": "8fe3b914bda3d972d074cf6d50b1cebe6a15f18276f3496e00fb181c26271db3",
+  "retrieved": "2026-12-25T11:23:42+00:00"
+ },
+ "Ge_I": {
+  "levels": 621,
+  "sha256": "9ae09b38fc004cf5a651965ec189c60f6a0e0ee97db12e08c87b780b1a5d6a3f",
+  "retrieved": "2026-12-25T11:23:43+00:00"
+ },
+ "As_I": {
+  "levels": 116,
+  "sha256": "40054593534d8137ba4fb5f59cd0a0ef36394767c6a3fdf35cd9e7a73425e7b2",
+  "retrieved": "2026-12-25T11:23:44+00:00"
+ },
+ "Se_I": {
+  "levels": 173,
+  "sha256": "e8e808dbf2d604c5899798cbd41a5e9bad76a954771ee6b8d4a2a50ca5e94a9d",
+  "retrieved": "2026-12-25T11:23:45+00:00"
+ },
+ "Br_I": {
+  "levels": 265,
+  "sha256": "f7894a05b36ae832ff4543b64ae3a6f706db2ded18a8f0973f4dc7e962435267",
+  "retrieved": "2026-12-25T11:23:46+00:00"
+ },
+ "Kr_I": {
+  "levels": 528,
+  "sha256": "a71ad6fef59555800db3eef8cd935b20e438439989d0a2b8b1fe0216a52ca590",
+  "retrieved": "2026-12-25T11:23:46+00:00"
+ },
+ "Rb_I": {
+  "levels": 240,
+  "sha256": "6cea0a9fcbf071ac3f9d69687a2a09dccbf1039ce9117cfd8d820c99c5fcadbd",
+  "retrieved": "2026-12-25T11:23:47+00:00"
+ },
+ "Sr_I": {
+  "levels": 380,
+  "sha256": "4a3533197715377105e0c2892625436c1ce85ae7fa015d6701cc562c82012857",
+  "retrieved": "2026-12-25T11:23:48+00:00"
+ },
+ "Y_I": {
+  "levels": 194,
+  "sha256": "724e9815443df26e7efa4fe34c2142aa5c4b8b99f0c919f9d38fd85fe48df814",
+  "retrieved": "2026-12-25T11:23:49+00:00"
+ },
+ "Zr_I": {
+  "levels": 262,
+  "sha256": "86bc34675ca9fe0fd2c7926692d72ad142974ee10c54e0bd21c0cac3032e7518",
+  "retrieved": "2026-12-25T11:23:50+00:00"
+ },
+ "Nb_I": {
+  "levels": 395,
+  "sha256": "c2a4e5426016fad0ee809f252859c713a0d2fd80a638af46ba2dc6a60e070796",
+  "retrieved": "2026-12-25T11:23:51+00:00"
+ },
+ "Mo_I": {
+  "levels": 428,
+  "sha256": "da8e00faf3f0dadc08390a653f270b5adcb87a2a51fc7741dc77c5fce8d2f98a",
+  "retrieved": "2026-12-25T11:23:55+00:00"
+ },
+ "Tc_I": {
+  "levels": 290,
+  "sha256": "9a02837f57c75b0fe72e78606d35f28ac58745b17139448f4e9352308c66d1da",
+  "retrieved": "2026-12-25T11:23:57+00:00"
+ },
+ "Ru_I": {
+  "levels": 329,
+  "sha256": "0a0b3971f10c34156993a46f71f7ee0c796826199dc8ffb0f98525a9574dd3a3",
+  "retrieved": "2026-12-25T11:23:59+00:00"
+ },
+ "Rh_I": {
+  "levels": 138,
+  "sha256": "c273aaadf8f0fc9ef257a26cdf32ec82d2feb632848b7a1f851320b17102e241",
+  "retrieved": "2026-12-25T11:24:01+00:00"
+ },
+ "Pd_I": {
+  "levels": 145,
+  "sha256": "01e855d2c30669c35353de44c10763468df6ba8ca6494c6cfbc263a2470463bc",
+  "retrieved": "2026-12-25T11:24:02+00:00"
+ },
+ "Ag_I": {
+  "levels": 107,
+  "sha256": "b9cab5e22f1bd56947fe9af89765a905f4253c27ba14ac31bf2e54b2dabc5ff9",
+  "retrieved": "2026-12-25T11:24:02+00:00"
+ },
+ "Cd_I": {
+  "levels": 128,
+  "sha256": "6a9e8fc2e291ddb1cc080c2b27492b1a6ae1e22a1515118dbfc106bf55197451",
+  "retrieved": "2026-12-25T11:24:03+00:00"
+ },
+ "In_I": {
+  "levels": 114,
+  "sha256": "0174f333994837caf834cfbe8baffa3aeadbaf9cc049e25d7808a98711d2e931",
+  "retrieved": "2026-12-25T11:24:04+00:00"
+ },
+ "Sn_I": {
+  "levels": 228,
+  "sha256": "405f6e85e5ec7af0a40f87d31393b25e1340860f1059342a2c81c50e78ca3642",
+  "retrieved": "2026-12-25T11:24:05+00:00"
+ },
+ "Sb_I": {
+  "levels": 153,
+  "sha256": "456def0c58c214587e82e11b18a63d30fd95b8997728b57020e4159d10208614",
+  "retrieved": "2026-12-25T11:24:06+00:00"
+ },
+ "Te_I": {
+  "levels": 120,
+  "sha256": "24747c6bf5548b8ccfa2a0e9be27b2e927147c048cc60704bce8807fc2b64448",
+  "retrieved": "2026-12-25T11:24:07+00:00"
+ },
+ "I_I": {
+  "levels": 229,
+  "sha256": "56471454ae2a046d1ebc2647a3249661e73d65355c405de03a96d874b6c0b876",
+  "retrieved": "2026-12-25T11:24:08+00:00"
+ },
+ "Xe_I": {
+  "levels": 445,
+  "sha256": "3b91af0fa7328bbe0d1a1de783a987774be1f217ce5f409350670af83b52d9bb",
+  "retrieved": "2026-12-25T11:24:08+00:00"
+ },
+ "Cs_I": {
+  "levels": 179,
+  "sha256": "864e5b2aa9c8d2bfd3987c8bb2265aa9b617e19b19f00715aeb70c06f5d65c5c",
+  "retrieved": "2026-12-25T11:24:09+00:00"
+ },
+ "Ba_I": {
+  "levels": 356,
+  "sha256": "5ed218736f88b7a5bef6d6e77f94ee52136b60738522e525baaf87c7348027d5",
+  "retrieved": "2026-12-25T11:24:10+00:00"
+ },
+ "La_I": {
+  "levels": 343,
+  "sha256": "6ce9d2f3a062b7ce024c6a07cac8f01b5e3b6f9326f00a952958c903a11278e2",
+  "retrieved": "2026-12-25T11:24:11+00:00"
+ },
+ "Ce_I": {
+  "levels": 953,
+  "sha256": "736bde2028420be21f14ff5cfadee95bf387f67b77ba2d3522534970cdcbb1df",
+  "retrieved": "2026-12-25T11:24:11+00:00"
+ },
+ "Pr_I": {
+  "levels": 430,
+  "sha256": "bc026cbc9e674455e807dac7f2920153a491c21da71a16974ed375abb53aa1ec",
+  "retrieved": "2026-12-25T11:24:12+00:00"
+ },
+ "Nd_I": {
+  "levels": 739,
+  "sha256": "f384eb7dbca6e72b484059783eda5eb6ffcc036ef9c7e88ce00e3fa33adde55c",
+  "retrieved": "2026-12-25T11:24:13+00:00"
+ },
+ "Pm_I": {
+  "levels": 222,
+  "sha256": "8b231ff6a7debc1feab3451496d56efbff1e0b7ed2b4666c96eba39e981709bc",
+  "retrieved": "2026-12-25T11:24:14+00:00"
+ },
+ "Sm_I": {
+  "levels": 501,
+  "sha256": "4ee1867a2643d6c748382fdfc284517ca0f80440832259eca1c6b7f4e8f6a97b",
+  "retrieved": "2026-12-25T11:24:15+00:00"
+ },
+ "Eu_I": {
+  "levels": 592,
+  "sha256": "5827e44cb53531a62818a4dbbff90f16804a1dc3f1ec8d504da0dc4d4a8c5722",
+  "retrieved": "2026-12-25T11:24:17+00:00"
+ },
+ "Gd_I": {
+  "levels": 634,
+  "sha256": "aa98b0c2ee47ea5741059d1c8b249cc469f57207ccf0abd543b838746db6b07d",
+  "retrieved": "2026-12-25T11:24:18+00:00"
+ },
+ "Tb_I": {
+  "levels": 600,
+  "sha256": "922aaf96377928d854603f8af779d7de4769e579b123c1a4e6da661bf6e711aa",
+  "retrieved": "2026-12-25T11:24:18+00:00"
+ },
+ "Dy_I": {
+  "levels": 740,
+  "sha256": "f660d2563b58c177a351390708e42442bfca991494aa2eaedeea79de707fe44d",
+  "retrieved": "2026-12-25T11:24:19+00:00"
+ },
+ "Ho_I": {
+  "levels": 234,
+  "sha256": "cb6b4aab8ff4803cc72c2a62165b59827bc3eccf62144dfa2fc6e5a5a3f8a3c3",
+  "retrieved": "2026-12-25T11:24:20+00:00"
+ },
+ "Er_I": {
+  "levels": 674,
+  "sha256": "d3d1c7c81fdf49f7e552f822ef843e57b12158695ce5b5e1982beb53f781f222",
+  "retrieved": "2026-12-25T11:24:21+00:00"
+ },
+ "Tm_I": {
+  "levels": 631,
+  "sha256": "2039413d4b073da968cfda5af0714e8f8ae7a6e3fab793fa337bd1a9cd85874f",
+  "retrieved": "2026-12-25T11:24:22+00:00"
+ },
+ "Yb_I": {
+  "levels": 250,
+  "sha256": "49cbbdb91c8751029164a91c9b2e5a3f65cbccefbb88fa69ccac5e98b403332f",
+  "retrieved": "2026-12-25T11:24:22+00:00"
+ },
+ "Lu_I": {
+  "levels": 234,
+  "sha256": "4b2c2b44ad7f798194ce3045588617a50c53fdb49d3801798a2916174032c9b2",
+  "retrieved": "2026-12-25T11:24:23+00:00"
+ },
+ "Hf_I": {
+  "levels": 333,
+  "sha256": "585f8428522702ffe786da1e022141377b9af6da3888d773dd45b518bb83601b",
+  "retrieved": "2026-12-25T11:24:26+00:00"
+ },
+ "Ta_I": {
+  "levels": 301,
+  "sha256": "f1e2d2c04a5f8b8b272dadbe32c545b96a5326829799be5880a02299c0e490d4",
+  "retrieved": "2026-12-25T11:24:30+00:00"
+ },
+ "W_I": {
+  "levels": 509,
+  "sha256": "e40919de24ddd6566f652ec6ef702929fe7b9adedb3d96e4d9647dcda6dda1a2",
+  "retrieved": "2026-12-25T11:24:31+00:00"
+ },
+ "Re_I": {
+  "levels": 291,
+  "sha256": "39b640f1de0a195f81aa4854dd00a482ecb367174de0ea581e8760d0c6247dc5",
+  "retrieved": "2026-12-25T11:24:35+00:00"
+ },
+ "Os_I": {
+  "levels": 274,
+  "sha256": "7facd8ed0c4e4b67114953919ce9c008189c8364e2596398b142eb7588eb0ac8",
+  "retrieved": "2026-12-25T11:24:42+00:00"
+ },
+ "Ir_I": {
+  "levels": 231,
+  "sha256": "0d1da54f685268d4b36c6fe9d2a3d164032861dbddb68f4092d8b3de88e2d014",
+  "retrieved": "2026-12-25T11:24:48+00:00"
+ },
+ "Pt_I": {
+  "levels": 202,
+  "sha256": "29bfa1d56e0a604ffb3f297ff52bd8edf5e1869dd2e87d8c224a33741ed0cbf3",
+  "retrieved": "2026-12-25T11:24:49+00:00"
+ },
+ "Au_I": {
+  "levels": 62,
+  "sha256": "d14db52fa3857aec3371881f5186a99eb59cbfe592d6d2e3fad686c5b1a57c07",
+  "retrieved": "2026-12-25T11:24:50+00:00"
+ },
+ "Hg_I": {
+  "levels": 299,
+  "sha256": "97a3d60fab72bb535bafb0ac716983dfd879dace83d6506fbe9f8e47a714424e",
+  "retrieved": "2026-12-25T11:24:50+00:00"
+ },
+ "Tl_I": {
+  "levels": 70,
+  "sha256": "fb1af07380c932b371644772c10ea1cb15154f68c6b40f9b74e3077cdd0c68f6",
+  "retrieved": "2026-12-25T11:24:51+00:00"
+ },
+ "Pb_I": {
+  "levels": 136,
+  "sha256": "9c89a041f4acb9335b6e134782985e580e744433997167082d77ed88ea189220",
+  "retrieved": "2026-12-25T11:24:52+00:00"
+ },
+ "Bi_I": {
+  "levels": 75,
+  "sha256": "31dc0e51aba822632b63be35671ba9d0a8074b9015d23477020c53ad1c796689",
+  "retrieved": "2026-12-25T11:24:52+00:00"
+ },
+ "Po_I": {
+  "levels": 33,
+  "sha256": "231917002219a3bc7e3061173e9e761b57c6d50e4edb89608406c9157eb595ea",
+  "retrieved": "2026-12-25T11:24:53+00:00"
+ },
+ "At_I": {
+  "levels": 4,
+  "sha256": "f375d4e8bd5a366340a7638800976d7b396595ba2cde8924d32d36e04cf01880",
+  "retrieved": "2026-12-25T11:24:54+00:00"
+ },
+ "Rn_I": {
+  "levels": 127,
+  "sha256": "dea492e4bc18136768f643c685ce809609146ed16bc7fd2e82b57a78149585d1",
+  "retrieved": "2026-12-25T11:24:54+00:00"
+ },
+ "Fr_I": {
+  "levels": 123,
+  "sha256": "ab771a5bcaf2de777c08514db11a8b4639dcd7ba471b0a38821493848180fb39",
+  "retrieved": "2026-12-25T11:24:55+00:00"
+ },
+ "Ra_I": {
+  "levels": 82,
+  "sha256": "847c99d168606ad7197a0abe4e1ac4b03e95aed8873b7bfe8232000f3703d430",
+  "retrieved": "2026-12-25T11:24:56+00:00"
+ },
+ "Ac_I": {
+  "levels": 53,
+  "sha256": "68702831ab934b1fa340760931abf232d9ef3a35307417d287aa7b7c4f327f2c",
+  "retrieved": "2026-12-25T11:24:57+00:00"
+ },
+ "Th_I": {
+  "levels": 788,
+  "sha256": "ccade9e74035dc315dc81b3572ba4909a3ab12a8f7917803d15818e23ae9a12d",
+  "retrieved": "2026-12-25T11:24:57+00:00"
+ },
+ "Pa_I": {
+  "levels": 2,
+  "sha256": "ee29448a39df9510733046182d23bbf24e54061d2e4e0d4ce488919b263969b9",
+  "retrieved": "2026-12-25T11:24:58+00:00"
+ },
+ "U_I": {
+  "levels": 2,
+  "sha256": "b77e95fe1f707e5bb4c599b559c6972773f2c749eb03e273390e93e9ec0e9532",
+  "retrieved": "2026-12-25T11:24:59+00:00"
+ }
+}

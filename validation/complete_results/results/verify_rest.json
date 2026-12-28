@@ -1,0 +1,58 @@
+{
+ "author's test": {
+  "lines": 26351,
+  "statistic": 70.02826693196505,
+  "amplitude": 0.07343617747038529,
+  "phase": -0.5740238588230617,
+  "exceedances": 0,
+  "draws": 20000,
+  "p": 4.999750012499375e-05
+ },
+ "K2 all lines": {
+  "lines": 26351,
+  "statistic": 41.112337178329426,
+  "exceedances": 6840,
+  "draws": 20000,
+  "p": 0.34203289835508227,
+  "first_p": 0.3394330283485826,
+  "first_statistic": 41.11237119831738
+ },
+ "K3 lines that NIST does not list": {
+  "lines": 19380,
+  "statistic": 5.8000094365425525,
+  "exceedances": 9559,
+  "draws": 20000,
+  "p": 0.4779761011949403,
+  "first_p": 0.48037598120093994,
+  "first_statistic": 5.800009294918007
+ },
+ "88 ions": {
+  "ions": 88,
+  "same_k": 1.0,
+  "curve": {
+   "value": 0.5369210827623306,
+   "chance": 0.018709335540843763,
+   "exceedances": 0,
+   "draws": 500000,
+   "p": 1.999996000008e-06
+  },
+  "k within 3%": {
+   "value": 0.29545454545454547,
+   "chance": 0.040106090909090904,
+   "exceedances": 0,
+   "draws": 500000,
+   "p": 1.999996000008e-06
+  }
+ },
+ "corrections": {
+  "statements": 137,
+  "largest_relative_difference": 4.127193762304415e-06
+ },
+ "frozen files": {
+  "files": 9,
+  "changed": [],
+  "predictions_added": "0defb243ba1ad2f488008d04d2c4286e94136494 2026-12-27T23:43:52+00:00",
+  "constants_added": "04ebfd0b9a8d4ff7760c375506a7920fc5bce86b 2026-12-27T23:59:56+00:00",
+  "commits_touching_predictions": 1
+ }
+}

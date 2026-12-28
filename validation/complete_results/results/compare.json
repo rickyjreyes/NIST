@@ -1,0 +1,185 @@
+{
+ "molecules": 86,
+ "models": {
+  "calculated rotation and vibration (B3LYP), all lines": {
+   "agreement": 0.9263570818394883,
+   "within_3_percent": 0.872093023255814
+  },
+  "typical curve of the 102 earlier molecules": {
+   "agreement": 0.9257436102469494,
+   "within_3_percent": 0.11627906976744186
+  },
+  "earlier molecule with the nearest calculated ω/B": {
+   "agreement": 0.9073227146757452,
+   "within_3_percent": 0.8255813953488372
+  },
+  "calculated groups by change of v, position and width": {
+   "agreement": 0.9096735913451007,
+   "within_3_percent": 0.8837209302325582
+  },
+  "the same groups as points": {
+   "agreement": 0.6736009859559392,
+   "within_3_percent": 0.5232558139534884
+  },
+  "whole-number ladder 1, 2, 3, …": {
+   "agreement": 0.7731911219069317,
+   "within_3_percent": 0.011627906976744186
+  },
+  "WCT loop, curvature–torsion 2/3 (circle)": {
+   "agreement": 0.1747535591427529,
+   "within_3_percent": 0.0
+  },
+  "WCT loop with the k axis stretched by 0.8 to 1.2 (mean)": {
+   "agreement": 0.3132350909152802,
+   "within_3_percent": null
+  },
+  "one pair and a whole number": {
+   "agreement": null,
+   "within_3_percent": 0.23255813953488372
+  },
+  "k = 2π/ln q": {
+   "agreement": null,
+   "within_3_percent": 0.0
+  }
+ },
+ "molecules_where_better_than_the_calculation": {
+  "typical curve of the 102 earlier molecules": 45,
+  "earlier molecule with the nearest calculated ω/B": 36,
+  "calculated groups by change of v, position and width": 32,
+  "the same groups as points": 0,
+  "whole-number ladder 1, 2, 3, …": 1,
+  "WCT loop, curvature–torsion 2/3 (circle)": 0,
+  "WCT loop with the k axis stretched by 0.8 to 1.2 (mean)": 0
+ },
+ "sensitivity": {
+  "without ZnS": {
+   "molecules": 85,
+   "V1 direct curve": {
+    "value": 0.9259867239259479,
+    "chance": 0.8753459468901001,
+    "p": 2.499937501562461e-05
+   },
+   "V2 direct k within 3%": {
+    "value": 0.8765432098765432,
+    "chance": 0.7990586419753086,
+    "p": 0.0006499837504062399
+   },
+   "V3 direct against the generic curve": {
+    "value": 0.0007211361219613972,
+    "p": 0.45466363340916477
+   },
+   "V4 nearest in omega/B against nearest in mass": {
+    "value": 0.041035244465922986,
+    "p": 0.00032499187520311994
+   },
+   "W1 one pair, k within 3%": {
+    "value": 0.24691358024691357,
+    "chance": 0.21334228395061727,
+    "p": 0.02787430314242144
+   },
+   "W2 fundamental, k within 3%": {
+    "value": 0.0,
+    "chance": 0.0,
+    "p": 1.0
+   },
+   "W3 loop, specific": {
+    "value": -0.13839840665700173,
+    "p": 1.0
+   },
+   "W4 curvature term": {
+    "value": -0.5986889480717636,
+    "p": 1.0
+   },
+   "W5 loop beyond direct": {
+    "value": -0.025535271943977766,
+    "p": 0.9916252093697657
+   }
+  },
+  "WebBook only": {
+   "molecules": 70,
+   "V1 direct curve": {
+    "value": 0.9235516287471222,
+    "chance": 0.8740108014756987,
+    "p": 2.499937501562461e-05
+   },
+   "V2 direct k within 3%": {
+    "value": 0.8695652173913043,
+    "chance": 0.7819039855072463,
+    "p": 0.0011249718757031075
+   },
+   "V3 direct against the generic curve": {
+    "value": 7.737327368238274e-05,
+    "p": 0.49721256968575783
+   },
+   "V4 nearest in omega/B against nearest in mass": {
+    "value": 0.041686000788747124,
+    "p": 0.0012999675008124798
+   },
+   "W1 one pair, k within 3%": {
+    "value": 0.2753623188405797,
+    "chance": 0.2389289855072464,
+    "p": 0.04182395440113997
+   },
+   "W2 fundamental, k within 3%": {
+    "value": 0.0,
+    "chance": 0.0,
+    "p": 1.0
+   },
+   "W3 loop, specific": {
+    "value": -0.1368498244121171,
+    "p": 1.0
+   },
+   "W4 curvature term": {
+    "value": -0.5972325418873385,
+    "p": 1.0
+   },
+   "W5 loop beyond direct": {
+    "value": -0.027284849732585943,
+    "p": 0.9896002599935002
+   }
+  },
+  "nothing filled in or uncertain": {
+   "molecules": 49,
+   "V1 direct curve": {
+    "value": 0.9241278907086417,
+    "chance": 0.8703444393730361,
+    "p": 2.499937501562461e-05
+   },
+   "V2 direct k within 3%": {
+    "value": 0.9130434782608695,
+    "chance": 0.8000717391304348,
+    "p": 0.005974850628734282
+   },
+   "V3 direct against the generic curve": {
+    "value": 0.002337322032824259,
+    "p": 0.39914002149946254
+   },
+   "V4 nearest in omega/B against nearest in mass": {
+    "value": 0.02249948054540506,
+    "p": 0.22209444763880903
+   },
+   "W1 one pair, k within 3%": {
+    "value": 0.2608695652173913,
+    "chance": 0.22801684782608694,
+    "p": 0.15994600134996625
+   },
+   "W2 fundamental, k within 3%": {
+    "value": 0.0,
+    "chance": 0.0,
+    "p": 1.0
+   },
+   "W3 loop, specific": {
+    "value": -0.1338360377371044,
+    "p": 1.0
+   },
+   "W4 curvature term": {
+    "value": -0.5947517506283456,
+    "p": 1.0
+   },
+   "W5 loop beyond direct": {
+    "value": -0.021064570046788827,
+    "p": 0.9330766730831729
+   }
+  }
+ }
+}
