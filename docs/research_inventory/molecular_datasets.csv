@@ -1,0 +1,339 @@
+molecule,first_prediction,later_prediction,first_constants,later_constants,later_set
+Ag-Ag,False,True,False,False,new
+Ag-Br,False,True,False,True,new
+Ag-Cl,False,True,False,True,new
+Ag-D,True,True,False,False,26 December
+Ag-F,True,False,True,False,
+Ag-H,True,False,True,False,
+Ag-I,False,True,False,True,new
+Ag-S,False,True,False,False,new
+Al-Al,True,False,True,False,
+Al-Br,False,True,False,True,new
+Al-C,False,True,False,True,new
+Al-Cl,False,True,False,True,new
+Al-D,True,True,False,False,26 December
+Al-F,True,False,True,False,
+Al-H,True,False,True,False,
+Al-I,False,True,False,True,new
+Al-N,False,True,False,False,new
+Al-O,True,False,True,False,
+Al-S,False,True,False,True,new
+As-As,False,True,False,True,new
+As-Br,False,True,False,False,new
+As-C,False,True,False,False,new
+As-Cl,False,True,False,False,new
+As-D,True,True,False,False,26 December
+As-F,True,False,True,False,
+As-H,True,True,False,False,26 December
+As-I,False,True,False,False,new
+As-N,False,True,False,True,new
+As-O,True,False,True,False,
+As-S,False,True,False,False,new
+Au-Au,False,True,False,False,new
+Au-Br,False,True,False,False,new
+Au-Cl,False,True,False,False,new
+Au-D,True,True,False,False,26 December
+Au-F,True,True,False,False,26 December
+Au-H,True,False,True,False,
+Au-I,False,True,False,False,new
+Au-S,False,True,False,False,new
+B-B,True,False,True,False,
+B-Br,False,True,False,True,new
+B-C,False,True,False,False,new
+B-Cl,False,True,False,True,new
+B-D,True,True,False,False,26 December
+B-F,True,False,True,False,
+B-H,True,False,True,False,
+B-I,False,True,False,False,new
+B-N,False,True,False,True,new
+B-O,True,False,True,False,
+B-S,False,True,False,True,new
+Ba-Br,False,True,False,False,new
+Ba-Cl,False,True,False,False,new
+Ba-D,True,True,False,False,26 December
+Ba-F,True,False,True,False,
+Ba-H,True,True,False,False,26 December
+Ba-I,False,True,False,False,new
+Ba-O,True,False,True,False,
+Ba-S,False,True,False,False,new
+Be-Be,True,True,False,False,26 December
+Be-Br,False,True,False,False,new
+Be-Cl,False,True,False,True,new
+Be-D,True,True,False,False,26 December
+Be-F,True,False,True,False,
+Be-H,True,False,True,False,
+Be-I,False,True,False,False,new
+Be-O,True,False,True,False,
+Be-S,False,True,False,True,new
+Bi-Bi,False,True,False,True,new
+Bi-Br,False,True,False,False,new
+Bi-Cl,False,True,False,False,new
+Bi-D,True,True,False,False,26 December
+Bi-F,True,True,False,False,26 December
+Bi-H,True,True,False,False,26 December
+Bi-I,False,True,False,False,new
+Bi-O,True,False,True,False,
+Bi-S,False,True,False,True,new
+Br-Br,False,True,False,True,new
+Br-C,False,True,False,True,new
+Br-Ca,False,True,False,False,new
+Br-Cd,False,True,False,False,new
+Br-Cl,False,True,False,True,new
+Br-Cs,False,True,False,True,new
+Br-Cu,False,True,False,True,new
+Br-D,True,False,True,False,
+Br-F,True,True,False,False,26 December
+Br-Ga,False,True,False,True,new
+Br-Ge,False,True,False,False,new
+Br-H,True,False,True,False,
+Br-Hg,False,True,False,False,new
+Br-I,False,True,False,True,new
+Br-In,False,True,False,True,new
+Br-K,False,True,False,True,new
+Br-Li,False,True,False,True,new
+Br-Mg,False,True,False,False,new
+Br-N,False,True,False,True,new
+Br-Na,False,True,False,True,new
+Br-O,True,False,True,False,
+Br-P,False,True,False,True,new
+Br-Pb,False,True,False,False,new
+Br-Rb,False,True,False,True,new
+Br-S,False,True,False,False,new
+Br-Sb,False,True,False,False,new
+Br-Se,False,True,False,False,new
+Br-Si,False,True,False,True,new
+Br-Sn,False,True,False,False,new
+Br-Sr,False,True,False,False,new
+Br-Te,False,True,False,False,new
+Br-Tl,False,True,False,True,new
+Br-Zn,False,True,False,False,new
+C-C,True,False,True,False,
+C-Cl,False,True,False,True,new
+C-D,True,False,True,False,
+C-F,True,False,True,False,
+C-Ge,False,True,False,False,new
+C-H,True,False,True,False,
+C-I,False,True,False,False,new
+C-N,False,True,False,True,new
+C-P,False,True,False,True,new
+C-S,False,True,False,True,new
+C-Sb,False,True,False,False,new
+C-Si,False,True,False,False,new
+Ca-Ca,False,True,False,True,new
+Ca-Cl,False,True,False,True,new
+Ca-D,True,True,False,False,26 December
+Ca-F,True,False,True,False,
+Ca-H,True,False,True,False,
+Ca-I,False,True,False,False,new
+Ca-O,True,True,False,False,26 December
+Ca-S,False,True,False,True,new
+Cd-Cl,False,True,False,False,new
+Cd-D,True,True,False,False,26 December
+Cd-F,True,True,False,False,26 December
+Cd-H,True,True,False,False,26 December
+Cd-I,False,True,False,False,new
+Cd-O,True,True,False,False,26 December
+Cd-S,False,True,False,False,new
+Cl-Cl,True,False,True,False,
+Cl-Cs,False,True,False,True,new
+Cl-Cu,False,True,False,True,new
+Cl-F,True,False,True,False,
+Cl-Ga,False,True,False,True,new
+Cl-Ge,False,True,False,True,new
+Cl-Hg,False,True,False,False,new
+Cl-I,False,True,False,True,new
+Cl-In,False,True,False,True,new
+Cl-K,False,True,False,True,new
+Cl-Li,False,True,False,True,new
+Cl-Mg,False,True,False,True,new
+Cl-N,False,True,False,True,new
+Cl-Na,False,True,False,True,new
+Cl-O,True,False,True,False,
+Cl-P,False,True,False,True,new
+Cl-Pb,False,True,False,False,new
+Cl-Rb,False,True,False,True,new
+Cl-S,False,True,False,False,new
+Cl-Sb,False,True,False,False,new
+Cl-Se,False,True,False,False,new
+Cl-Si,False,True,False,True,new
+Cl-Sn,False,True,False,False,new
+Cl-Sr,False,True,False,False,new
+Cl-Te,False,True,False,False,new
+Cl-Tl,False,True,False,True,new
+Cl-Zn,False,True,False,False,new
+Cs-Cs,False,True,False,True,new
+Cs-D,True,True,False,False,26 December
+Cs-F,True,False,True,False,
+Cs-H,True,False,True,False,
+Cs-I,False,True,False,True,new
+Cs-O,True,True,False,False,26 December
+Cs-S,False,True,False,False,new
+Cu-Cu,False,True,False,True,new
+Cu-D,True,True,False,False,26 December
+Cu-F,True,False,True,False,
+Cu-H,True,False,True,False,
+Cu-I,False,True,False,True,new
+Cu-O,True,False,True,False,
+Cu-S,False,True,False,False,new
+D-F,True,False,True,False,
+D-Ga,True,True,False,False,26 December
+D-Ge,True,True,False,False,26 December
+D-H,True,False,True,False,
+D-Hg,True,True,False,False,26 December
+D-I,True,False,True,False,
+D-In,True,True,False,False,26 December
+D-K,True,True,False,False,26 December
+D-Li,True,False,True,False,
+D-Mg,True,True,False,False,26 December
+D-N,True,False,True,False,
+D-Na,True,False,True,False,
+D-O,True,False,True,False,
+D-P,True,True,False,False,26 December
+D-Pb,True,True,False,False,26 December
+D-Rb,True,True,False,False,26 December
+D-S,True,False,True,False,
+D-Sb,True,True,False,False,26 December
+D-Se,True,True,False,False,26 December
+D-Si,True,True,False,False,26 December
+D-Sn,True,True,False,False,26 December
+D-Sr,True,True,False,False,26 December
+D-Te,True,True,False,False,26 December
+D-Tl,True,True,False,False,26 December
+D-Zn,True,True,False,False,26 December
+F-F,True,False,True,False,
+F-Ga,True,False,True,False,
+F-Ge,True,False,True,False,
+F-H,True,False,True,False,
+F-Hg,True,True,False,False,26 December
+F-I,True,False,True,False,
+F-In,True,False,True,False,
+F-K,True,False,True,False,
+F-Li,True,False,True,False,
+F-Mg,True,False,True,False,
+F-N,True,False,True,False,
+F-Na,True,False,True,False,
+F-O,True,False,True,False,
+F-P,True,False,True,False,
+F-Pb,True,False,True,False,
+F-Rb,True,False,True,False,
+F-S,True,True,False,True,26 December
+F-Sb,True,True,False,True,26 December
+F-Se,True,True,False,False,26 December
+F-Si,True,False,True,False,
+F-Sn,True,False,True,False,
+F-Sr,True,False,True,False,
+F-Te,True,True,False,False,26 December
+F-Tl,True,False,True,False,
+F-Zn,True,True,False,False,26 December
+Ga-Ga,False,True,False,False,new
+Ga-H,True,False,True,False,
+Ga-I,False,True,False,True,new
+Ga-O,True,True,False,False,26 December
+Ga-S,False,True,False,False,new
+Ge-Ge,False,True,False,False,new
+Ge-H,True,False,True,False,
+Ge-I,False,True,False,False,new
+Ge-N,False,True,False,False,new
+Ge-O,True,False,True,False,
+Ge-S,False,True,False,True,new
+H-H,True,False,True,False,
+H-Hg,True,True,False,False,26 December
+H-I,True,False,True,False,
+H-In,True,False,True,False,
+H-K,True,False,True,False,
+H-Li,True,False,True,False,
+H-Mg,True,False,True,False,
+H-N,True,False,True,False,
+H-Na,True,False,True,False,
+H-O,True,False,True,False,
+H-P,True,False,True,False,
+H-Pb,True,False,True,False,
+H-Rb,True,False,True,False,
+H-S,True,False,True,False,
+H-Sb,True,True,False,False,26 December
+H-Se,True,True,False,False,26 December
+H-Si,True,False,True,False,
+H-Sn,True,True,False,False,26 December
+H-Sr,True,False,True,False,
+H-Te,True,True,False,False,26 December
+H-Tl,True,False,True,False,
+H-Zn,True,False,True,False,
+Hg-Hg,False,True,False,False,new
+Hg-I,False,True,False,False,new
+Hg-O,True,True,False,False,26 December
+Hg-S,False,True,False,False,new
+I-I,False,True,False,True,new
+I-In,False,True,False,True,new
+I-K,False,True,False,True,new
+I-Li,False,True,False,True,new
+I-Mg,False,True,False,False,new
+I-N,False,True,False,False,new
+I-Na,False,True,False,True,new
+I-O,True,False,True,False,
+I-P,False,True,False,False,new
+I-Pb,False,True,False,False,new
+I-Rb,False,True,False,True,new
+I-S,False,True,False,False,new
+I-Sb,False,True,False,False,new
+I-Se,False,True,False,False,new
+I-Si,False,True,False,False,new
+I-Sn,False,True,False,False,new
+I-Sr,False,True,False,False,new
+I-Te,False,True,False,False,new
+I-Tl,False,True,False,True,new
+I-Zn,False,True,False,False,new
+In-In,False,True,False,False,new
+In-O,True,True,False,False,26 December
+In-S,False,True,False,False,new
+K-K,False,True,False,True,new
+K-O,True,True,False,False,26 December
+Li-Li,True,False,True,False,
+Li-O,True,False,True,False,
+Li-S,False,True,False,True,new
+Mg-O,True,False,True,False,
+Mg-S,False,True,False,True,new
+N-N,True,False,True,False,
+N-O,True,False,True,False,
+N-P,False,True,False,True,new
+N-S,False,True,False,True,new
+N-Sb,False,True,False,True,new
+N-Si,False,True,False,True,new
+Na-Na,True,False,True,False,
+Na-O,True,True,False,False,26 December
+Na-S,False,True,False,False,new
+O-O,True,False,True,False,
+O-P,True,False,True,False,
+O-Pb,True,False,True,False,
+O-Rb,True,True,False,False,26 December
+O-S,True,False,True,False,
+O-Sb,True,True,False,False,26 December
+O-Se,True,False,True,False,
+O-Si,True,False,True,False,
+O-Sn,True,False,True,False,
+O-Sr,True,False,True,False,
+O-Te,True,False,True,False,
+O-Tl,True,True,False,False,26 December
+O-Zn,True,True,False,False,26 December
+P-P,True,False,True,False,
+P-S,False,True,False,False,new
+Pb-Pb,False,True,False,False,new
+Pb-S,False,True,False,True,new
+Rb-Rb,False,True,False,False,new
+Rb-S,False,True,False,False,new
+S-S,True,False,True,False,
+S-Sb,False,True,False,False,new
+S-Se,False,True,False,True,new
+S-Si,False,True,False,True,new
+S-Sn,False,True,False,True,new
+S-Sr,False,True,False,True,new
+S-Te,False,True,False,False,new
+S-Tl,False,True,False,False,new
+S-Zn,False,True,False,True,new
+Sb-Sb,False,True,False,False,new
+Se-Se,False,True,False,True,new
+Si-Si,True,False,True,False,
+Sn-Sn,False,True,False,False,new
+Sr-Sr,False,True,False,False,new
+Te-Te,False,True,False,True,new
+Tl-Tl,False,True,False,False,new
+Zn-Zn,False,True,False,False,new
