@@ -1,0 +1,69 @@
+kind,chain,spectra,k,k_theory,stable,n,spearman,ordered
+element,5/0,B_I B_II B_III B_IV,37.4 60.2 60.0 36.0,67.1 61.8 29.6 71.7,3,4,-0.4,False
+element,6/0,C_I C_II C_III C_IV,48.1 28.2 53.8 55.8,44.3 47.2 49.6 74.0,3,4,0.8,False
+element,7/0,N_I N_II N_III N_IV N_V,59.0 67.8 67.1 51.9 57.2,28.5 80.0 26.6 32.0 57.6,2,5,-0.6,False
+element,8/0,O_I O_II O_III O_IV O_V,36.0 57.7 61.7 50.0 35.5,42.0 26.4 67.5 32.9 36.6,2,5,-0.3,False
+element,9/4,F_V F_VI F_VII,36.2 43.0 50.3,56.3 53.1 50.2,3,3,1,True
+element,10/0,Ne_I Ne_II Ne_III Ne_IV Ne_V Ne_VI Ne_VII Ne_VIII Ne_IX,36.8 35.6 46.5 20.6 40.9 40.5 53.7 48.2 33.1,25.8 21.8 32.0 31.8 40.6 55.8 53.3 77.4 32.9,4,9,0.25,False
+element,11/0,Na_I Na_II Na_III Na_IV Na_V Na_VI Na_VII Na_VIII Na_X,34.7 22.5 16.8 62.2 47.6 49.0 76.6 53.8 35.7,37.7 35.7 22.6 29.5 35.0 39.9 32.2 50.1 36.1,3,9,0.55,False
+element,12/0,Mg_I Mg_II Mg_III Mg_IV Mg_V Mg_VI Mg_VII Mg_VIII Mg_IX Mg_XI,28.4 49.1 20.6 21.1 40.8 30.1 50.1 36.6 24.2 17.5,29.1 49.1 20.5 23.4 46.1 36.0 61.9 33.7 72.3 17.4,3,10,-0.1636,False
+element,13/0,Al_I Al_II Al_III Al_IV Al_V Al_VI Al_VII Al_VIII Al_IX,33.6 46.5 59.3 33.6 37.7 32.2 35.6 38.5 41.0,21.5 71.4 59.3 16.8 37.7 27.6 36.7 17.2 27.8,4,9,0.03333,False
+element,14/0,Si_I Si_II Si_III Si_IV Si_VI Si_VII Si_VIII Si_IX Si_X Si_XI Si_XIII,47.4 36.8 32.4 57.1 36.9 35.2 33.8 36.7 54.3 37.1 57.4,67.7 50.5 39.4 56.7 23.9 33.5 38.0 40.7 39.0 16.2 36.8,6,11,0.2818,False
+element,16/0,S_I S_II S_III S_IV S_V S_VI S_VII S_VIII S_X S_XI S_XII,79.2 68.0 59.1 51.5 37.9 26.3 19.4 67.2 46.2 47.1 23.6,58.3 52.1 79.6 23.1 35.1 40.6 19.5 27.0 49.8 47.0 33.5,6,11,-0.6273,False
+element,18/0,Ar_I Ar_II Ar_III Ar_IV,71.4 14.5 16.5 34.7,68.4 22.8 51.7 18.3,2,4,-0.2,False
+element,21/0,Sc_I Sc_II Sc_IV Sc_V,22.3 49.0 51.8 15.4,25.8 48.0 50.7 19.1,1,4,-0.2,False
+element,22/0,Ti_I Ti_II Ti_III Ti_V,38.5 38.8 47.4 15.1,25.0 16.0 32.0 52.5,2,4,-0.2,False
+element,23/0,V_I V_II V_IV,74.7 19.9 19.7,25.6 24.8 19.7,0,3,-1,True
+element,26/0,Fe_I Fe_II Fe_III Fe_IV Fe_V Fe_VII,50.1 31.2 32.1 22.3 19.4 29.2,24.7 32.6 24.9 - 20.1 79.5,3,6,-0.7714,False
+element,27/0,Co_I Co_II Co_III,46.8 30.2 8.4,26.6 16.4 40.8,1,3,-1,True
+element,31/3,Ga_IV Ga_VI Ga_VII,25.5 17.8 80.0,25.5 17.9 -,1,3,0.5,False
+element,36/0,Kr_I Kr_II Kr_III Kr_IV,13.2 69.6 17.7 48.1,13.6 24.2 71.3 73.4,1,4,0.4,False
+element,37/1,Rb_II Rb_III Rb_IV,34.3 23.0 18.0,58.0 18.3 17.9,1,3,-1,True
+element,38/0,Sr_I Sr_III Sr_IV Sr_V,47.9 22.5 32.2 14.4,23.1 22.9 22.4 14.2,4,4,-0.8,False
+element,40/0,Zr_I Zr_II Zr_III,45.2 28.5 37.7,- - 28.6,2,3,-0.5,False
+element,42/4,Mo_V Mo_VI Mo_VII Mo_IX,26.2 37.5 13.7 20.3,16.7 19.7 18.1 22.9,1,4,-0.6,False
+element,50/0,Sn_I Sn_II Sn_III,41.4 39.3 31.0,40.3 71.6 40.7,3,3,-1,True
+element,54/0,Xe_I Xe_II Xe_III Xe_IV Xe_V,37.9 25.2 29.9 64.0 43.3,40.6 33.2 20.7 31.0 70.7,1,5,0.6,False
+element,55/0,Cs_I Cs_II Cs_III Cs_IV,38.5 35.5 14.8 17.1,54.2 31.9 14.7 19.3,1,4,-0.8,False
+element,63/0,Eu_I Eu_II Eu_III,30.8 17.3 26.6,- - -,1,3,-0.5,False
+element,74/0,W_I W_II W_III W_IV,17.3 28.4 21.8 34.3,24.2 29.8 23.9 33.4,2,4,0.8,False
+element,75/0,Re_I Re_III Re_IV Re_V,31.3 35.4 20.5 24.0,- 23.4 18.2 23.4,4,4,-0.6,False
+element,77/0,Ir_I Ir_II Ir_IV,28.4 64.5 25.8,30.7 22.4 22.7,0,3,-0.5,False
+element,78/0,Pt_I Pt_II Pt_IV Pt_V Pt_VI Pt_VII Pt_VIII,66.8 49.2 23.5 21.7 18.7 17.0 15.9,76.8 33.3 22.9 19.2 17.4 16.3 22.5,5,7,-1,True
+element,90/0,Th_I Th_II Th_III,60.5 20.0 38.4,14.9 13.1 72.0,1,3,-0.5,False
+isoelectronic,2/2,He_I Li_II B_IV,49.3 72.2 36.0,56.8 64.7 71.7,1,3,-0.5,False
+isoelectronic,2/10,Ne_IX Na_X Mg_XI Al_XII Si_XIII S_XV,33.1 35.7 17.5 17.5 57.4 35.7,32.9 36.1 17.4 17.3 36.8 35.6,3,6,0.2571,False
+isoelectronic,3/4,Be_II B_III C_IV N_V F_VII Ne_VIII,19.6 60.0 55.8 57.2 50.3 48.2,60.3 29.6 74.0 57.6 50.2 77.4,4,6,-0.08571,False
+isoelectronic,4/4,Be_I B_II C_III N_IV O_V F_VI Ne_VII Na_VIII Mg_IX Si_XI,38.4 60.2 53.8 51.9 35.5 43.0 53.7 53.8 24.2 37.1,44.7 61.8 49.6 32.0 36.6 53.1 53.3 50.1 72.3 16.2,6,10,-0.3697,False
+isoelectronic,5/5,B_I C_II N_III O_IV F_V Ne_VI Na_VII Mg_VIII Al_IX Si_X S_XII,37.4 28.2 67.1 50.0 36.2 40.5 76.6 36.6 41.0 54.3 23.6,67.1 47.2 26.6 32.9 56.3 55.8 32.2 33.7 27.8 39.0 33.5,7,11,-0.009091,False
+isoelectronic,6/6,C_I N_II O_III Ne_V Na_VI Mg_VII Al_VIII Si_IX S_XI,48.1 67.8 61.7 40.9 49.0 50.1 38.5 36.7 47.1,44.3 80.0 67.5 40.6 39.9 61.9 17.2 40.7 47.0,4,9,-0.6,False
+isoelectronic,7/7,N_I O_II Ne_IV Na_V Mg_VI Al_VII Si_VIII S_X,59.0 57.7 20.6 47.6 30.1 35.6 33.8 46.2,28.5 26.4 31.8 35.0 36.0 36.7 38.0 49.8,4,8,-0.4286,False
+isoelectronic,8/8,O_I Ne_III Na_IV Mg_V Al_VI Si_VII,36.0 46.5 62.2 40.8 32.2 35.2,42.0 32.0 29.5 46.1 27.6 33.5,3,6,-0.5429,False
+isoelectronic,9/10,Ne_II Na_III Mg_IV Al_V Si_VI S_VIII,35.6 16.8 21.1 37.7 36.9 67.2,21.8 22.6 23.4 37.7 23.9 27.0,3,6,0.7714,False
+isoelectronic,10/10,Ne_I Na_II Mg_III Al_IV,36.8 22.5 20.6 33.6,25.8 35.7 20.5 16.8,1,4,-0.4,False
+isoelectronic,11/11,Na_I Mg_II Al_III Si_IV S_VI,34.7 49.1 59.3 57.1 26.3,37.7 49.1 59.3 56.7 40.6,1,5,-0.1,False
+isoelectronic,11/26,Fe_XVI Co_XVII Ni_XVIII,60.6 32.4 50.7,43.9 43.8 40.4,3,3,-0.5,False
+isoelectronic,12/12,Mg_I Al_II Si_III S_V,28.4 46.5 32.4 37.9,29.1 71.4 39.4 35.1,1,4,0.4,False
+isoelectronic,13/13,Al_I Si_II S_IV,33.6 36.8 51.5,21.5 50.5 23.1,2,3,1,True
+isoelectronic,15/15,P_I S_II Ar_IV,42.7 68.0 34.7,27.7 52.1 18.3,1,3,-0.5,False
+isoelectronic,16/16,S_I Cl_II Ar_III,79.2 55.4 16.5,58.3 56.1 51.7,0,3,-1,True
+isoelectronic,18/18,Ar_I K_II Ca_III Sc_IV Ti_V,71.4 38.8 31.0 51.8 15.1,68.4 24.5 31.4 50.7 52.5,2,5,-0.7,False
+isoelectronic,20/20,Ca_I Sc_II Ti_III V_IV Mn_VI Fe_VII,34.6 49.0 47.4 19.7 24.8 29.2,19.6 48.0 32.0 19.7 40.8 79.5,3,6,-0.6,False
+isoelectronic,23/23,V_I Cr_II Fe_IV,74.7 32.3 22.3,25.6 44.1 -,1,3,-1,True
+isoelectronic,24/24,Cr_I Mn_II Fe_III Ni_V,15.7 18.9 32.1 15.0,31.0 42.7 24.9 14.8,2,4,-0.2,False
+isoelectronic,25/25,Mn_I Fe_II Co_III,22.5 31.2 8.4,42.2 32.6 40.8,0,3,-0.5,False
+isoelectronic,28/28,Ni_I Cu_II Ga_IV,15.9 30.8 25.5,17.8 31.2 25.5,3,3,0.5,False
+isoelectronic,34/36,Kr_III Rb_IV Sr_V,17.7 18.0 14.4,71.3 17.9 14.2,3,3,-0.5,False
+isoelectronic,35/36,Kr_II Rb_III Sr_IV Y_V Zr_VI,69.6 23.0 32.2 32.2 21.3,24.2 18.3 22.4 31.6 21.1,2,5,-0.7,False
+isoelectronic,36/36,Kr_I Rb_II Sr_III,13.2 34.3 22.5,13.6 58.0 22.9,1,3,0.5,False
+isoelectronic,38/38,Sr_I Zr_III Nb_IV Mo_V,47.9 37.7 27.3 26.2,23.1 28.6 27.6 16.7,3,4,-1,True
+isoelectronic,53/53,I_I Xe_II Cs_III,59.5 25.2 14.8,41.8 33.2 14.7,1,3,-1,True
+isoelectronic,54/54,Xe_I Cs_II Ba_III,37.9 35.5 28.9,40.6 31.9 34.3,1,3,-1,True
+isoelectronic,56/56,Ba_I La_II Ce_III,79.0 51.4 22.3,36.2 75.4 -,1,3,-1,True
+isoelectronic,57/57,La_I Ce_II Pr_III,18.4 23.1 53.8,14.4 14.2 -,0,3,1,True
+isoelectronic,61/61,Pm_I Sm_II Eu_III,23.4 36.2 26.6,- - -,1,3,0.5,False
+isoelectronic,68/68,Er_I Tm_II Yb_III,66.7 30.1 17.3,59.1 65.8 -,1,3,-1,True
+isoelectronic,71/72,Hf_II W_IV Re_V,31.6 34.3 24.0,66.5 33.4 23.4,2,3,-0.5,False
+isoelectronic,72/72,Hf_I W_III Re_IV,27.6 21.8 20.5,13.9 23.9 18.2,1,3,-1,True
+isoelectronic,73/73,Ta_I W_II Re_III,73.3 28.4 35.4,25.3 29.8 23.4,2,3,-0.5,False
+isoelectronic,74/74,W_I Os_III Ir_IV Pt_V,17.3 25.2 25.8 21.7,24.2 43.7 22.7 19.2,2,4,0.4,False

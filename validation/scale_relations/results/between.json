@@ -1,0 +1,149 @@
+{
+ "atoms": {
+  "change of the ratios, factor held": {
+   "value": -0.2189065565331741,
+   "low": -0.37301445097265234,
+   "high": -0.05166217509516531
+  },
+  "common factor, ratios held": {
+   "value": -0.14286181971854242,
+   "low": -0.30240006872184166,
+   "high": 0.03590727459145488
+  },
+  "largest common factors with ratios kept to 2%": [
+   {
+    "source": "Ga_XX",
+    "target": "Kr_XXV",
+    "lines": 90,
+    "dilation": 1.3127,
+    "change": 0.0153,
+    "k_source": 24.2959,
+    "k_target": 44.6879,
+    "match_copy": -0.1092
+   },
+   {
+    "source": "Cu_XXI",
+    "target": "Ga_XXIII",
+    "lines": 54,
+    "dilation": 1.1678,
+    "change": 0.0122,
+    "k_source": 74.5918,
+    "k_target": 78.2821,
+    "match_copy": 0.8687
+   },
+   {
+    "source": "Cr_XIV",
+    "target": "Mn_XV",
+    "lines": 176,
+    "dilation": 1.1386,
+    "change": 0.0142,
+    "k_source": 40.1705,
+    "k_target": 40.2659,
+    "match_copy": 0.8366
+   },
+   {
+    "source": "Cr_XII",
+    "target": "Mn_XIII",
+    "lines": 281,
+    "dilation": 1.1349,
+    "change": 0.0125,
+    "k_source": 48.7917,
+    "k_target": 40.8703,
+    "match_copy": 0.3997
+   },
+   {
+    "source": "Ar_IX",
+    "target": "K_X",
+    "lines": 80,
+    "dilation": 1.1337,
+    "change": 0.0186,
+    "k_source": 37.6255,
+    "k_target": 46.0558,
+    "match_copy": 0.0289
+   },
+   {
+    "source": "Kr_IX",
+    "target": "Rb_X",
+    "lines": 183,
+    "dilation": 1.1175,
+    "change": 0.0122,
+    "k_source": 14.7521,
+    "k_target": 17.2335,
+    "match_copy": 0.9253
+   },
+   {
+    "source": "Xe_IX",
+    "target": "Cs_X",
+    "lines": 293,
+    "dilation": 1.1035,
+    "change": 0.0099,
+    "k_source": 15.102,
+    "k_target": 14.5612,
+    "match_copy": 0.9153
+   },
+   {
+    "source": "Ti_XIX",
+    "target": "V_XX",
+    "lines": 72,
+    "dilation": 1.0959,
+    "change": 0.0146,
+    "k_source": 21.7509,
+    "k_target": 21.4646,
+    "match_copy": 0.9539
+   }
+  ]
+ },
+ "black_holes": {
+  "chirp mass": {
+   "events": 338,
+   "k": 10.14,
+   "amplitude": 0.4133787574447927,
+   "mean_ln_ratio": 0.0,
+   "spread_ln_ratio": 0.0
+  },
+  "total mass": {
+   "events": 338,
+   "k": 10.4,
+   "amplitude": 0.4358136608962796,
+   "mean_ln_ratio": 0.888578171016868,
+   "spread_ln_ratio": 0.09259950581933818,
+   "amplitude_at_k_of_chirp": 0.4292181215379573,
+   "damping_expected": 0.6435072461251914,
+   "phase_error": -0.344946133321743
+  },
+  "larger mass": {
+   "events": 338,
+   "k": 10.370000000000001,
+   "amplitude": 0.39976017906868877,
+   "mean_ln_ratio": 0.3949070683828666,
+   "spread_ln_ratio": 0.17394114817033862,
+   "amplitude_at_k_of_chirp": 0.3944895272156369,
+   "damping_expected": 0.21109850888434584,
+   "phase_error": -0.6608234110192973
+  },
+  "smaller mass": {
+   "events": 338,
+   "k": 13.9,
+   "amplitude": 0.3408520794145982,
+   "mean_ln_ratio": -0.0805357227189088,
+   "spread_ln_ratio": 0.14482524206063188,
+   "amplitude_at_k_of_chirp": 0.27394975431104857,
+   "damping_expected": 0.34017769125034353,
+   "phase_error": 0.5843301176350213
+  },
+  "chirp mass seen at the detector": {
+   "events": 338,
+   "k": 9.815000000000001,
+   "amplitude": 0.39138664175530996,
+   "mean_ln_ratio": 0.3578641112710457,
+   "spread_ln_ratio": 0.16919349585426643,
+   "amplitude_at_k_of_chirp": 0.3742243913529847,
+   "damping_expected": 0.229539648116024,
+   "phase_error": -1.4282085926578962
+  },
+  "exponent 2, same background in turns": {
+   "k": 5.07,
+   "expected": 5.07
+  }
+ }
+}

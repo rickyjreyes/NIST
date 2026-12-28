@@ -1,0 +1,4 @@
+cache/
+raw/
+__pycache__/
+*.dat

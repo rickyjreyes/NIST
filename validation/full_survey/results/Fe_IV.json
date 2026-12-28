@@ -1,0 +1,203 @@
+{
+ "spectrum": "Fe_IV",
+ "lines": 242,
+ "catalogue": {
+  "rows": 258,
+  "with_observed_wavelength": 156,
+  "with_ritz_wavelength": 102,
+  "with_both": 0,
+  "ritz_only": 102,
+  "median_abs_difference_ppm": NaN,
+  "with_uncertainty": 0,
+  "median_uncertainty_ppm": NaN,
+  "with_intensity": 156,
+  "with_transition_probability": 102,
+  "forbidden": 102,
+  "with_configurations": 102,
+  "excluded_no_wavenumber": 0,
+  "excluded_same_wavenumber": 14,
+  "of_these_same_transition": 14,
+  "excluded_outside_window": 2,
+  "usable": 242
+ },
+ "window": [
+  3490.1,
+  197880.0
+ ],
+ "decades": 1.7749999999999997,
+ "bins": 284,
+ "k_min": 4.611976407352703,
+ "k": 22.323529411764707,
+ "k_by_bins": [
+  22.323529411764707,
+  22.323529411764707,
+  22.323529411764707
+ ],
+ "stable": true,
+ "at_edge": false,
+ "cycles": 14.521017091181427,
+ "k_68": [
+  22.164465786314526,
+  22.45078031212485
+ ],
+ "recurrence_ratio": 1.3250632728452647,
+ "peak": 70.82328427037001,
+ "peak_per_line": 0.2926581994643389,
+ "amplitude": 0.8496845880100551,
+ "phase": -0.8968062107309694,
+ "dispersion": 1.5779911223038507,
+ "at_k_star": 2.005390830866612,
+ "peaks": [
+  {
+   "k": 22.323529411764707,
+   "height": 70.8233,
+   "width": 2.7995198079231685,
+   "ratio": 1.0
+  },
+  {
+   "k": 28.654261704681872,
+   "height": 57.5473,
+   "width": 1.781512605042014,
+   "ratio": 1.2835901158882526
+  },
+  {
+   "k": 16.94717887154862,
+   "height": 50.8602,
+   "width": 2.5132052821128443,
+   "ratio": 0.759162162888871
+  },
+  {
+   "k": 12.39795918367347,
+   "height": 47.7055,
+   "width": 2.767707082833134,
+   "ratio": 0.5553763007179157
+  },
+  {
+   "k": 33.61704681872749,
+   "height": 46.8253,
+   "width": 2.926770708283314,
+   "ratio": 1.5059019655292945
+  }
+ ],
+ "cox": [
+  1.2,
+  0.015
+ ],
+ "p_cox_averaged": 0.28186307251864706,
+ "labelled_terms": 0.359504132231405,
+ "labelled_configurations": 0.359504132231405,
+ "amplitude_interference": null,
+ "amplitude_random_lines": 0.26516661956270715,
+ "nulls": {
+  "cox": {
+   "adequacy": 10,
+   "adequate": true,
+   "trials": 2000,
+   "scan": 400,
+   "own": 80,
+   "star": 1767,
+   "invalid": 0,
+   "audited": 200,
+   "mismatches": 0
+  },
+  "sources": {
+   "adequacy": 4,
+   "adequate": false,
+   "trials": 20000,
+   "scan": 0,
+   "own": 0,
+   "star": 8486,
+   "invalid": 0,
+   "audited": 200,
+   "mismatches": 0
+  },
+  "poisson": {
+   "adequacy": 4,
+   "adequate": false,
+   "trials": 20000,
+   "scan": 0,
+   "own": 0,
+   "star": 7384,
+   "invalid": 0,
+   "audited": 200,
+   "mismatches": 0
+  },
+  "resmooth": {
+   "adequacy": null,
+   "adequate": false,
+   "trials": 20000,
+   "scan": 0,
+   "own": 0,
+   "star": 0,
+   "invalid": 0
+  }
+ },
+ "holdout": {
+  "score": -34.94829724266822,
+  "k": [
+   22.51440576230492,
+   28.686074429771907,
+   22.323529411764707,
+   22.06902761104442
+  ],
+  "trials": 2000,
+  "exceed": 693,
+  "p": 0.3468265867066467
+ },
+ "coherence": [],
+ "coherence_reference": {
+  "n": 121,
+  "agreement": 0.465,
+  "clumped_mean": 0.17833333333333334,
+  "clumped_catalogues": 20,
+  "p": 0.09523809523809523
+ },
+ "regions": {
+  "removed_block_k": [
+   22.387154861944776,
+   22.35534213685474,
+   28.686074429771907,
+   22.323529411764707,
+   22.323529411764707,
+   22.323529411764707,
+   22.29171668667467,
+   22.164465786314526
+  ],
+  "halves": [
+   {
+    "k": 74.3373349339736,
+    "amplitude": 0.5317831578459512,
+    "phase": -0.7344922301636583
+   },
+   {
+    "k": 11.316326530612244,
+    "amplitude": 1.20716476886323,
+    "phase": -0.869099141563852
+   }
+  ],
+  "survives_removal": 0.875,
+  "phase_difference_halves_deg": 7.712407916522509
+ },
+ "injection": {
+  "0.15": {
+   "power_05": 0.03,
+   "power_01": 0.0,
+   "frequency_found": 0.05
+  },
+  "0.25": {
+   "power_05": 0.08,
+   "power_01": 0.02,
+   "frequency_found": 0.03
+  },
+  "0.4": {
+   "power_05": 0.06,
+   "power_01": 0.01,
+   "frequency_found": 0.18
+  }
+ },
+ "beyond": null,
+ "old_window": {
+  "lines": 79
+ },
+ "seconds": 96.4
+}

@@ -1,0 +1,32 @@
+{
+ "species": "Fe_II",
+ "null": "levels",
+ "k_reference": 31.3265306122449,
+ "k_best": 31.3265306122449,
+ "observed_scan": 315.72766060372834,
+ "observed_fixed": 315.72766060372834,
+ "lines": 9447,
+ "cox": [
+  0.40000000000000013,
+  0.07
+ ],
+ "level_shift_sd": 2000.0,
+ "labelled_share": 1.0,
+ "terms": 393,
+ "trials": 20000000,
+ "invalid": 0,
+ "exceed_scan": 0,
+ "exceed_fixed": 0,
+ "rescanned": 0,
+ "audited_trials": 200000,
+ "audit_mismatches": 0,
+ "largest_null": 216.95990704153493,
+ "entropy": 20261223,
+ "key": [
+  0,
+  1
+ ],
+ "batch": 5000,
+ "checksum": "b11d03c3c812927f7f2c20b0b3e6c945c40968e260c019c91028da15ec32dcb2",
+ "seconds": 931.1994340419769
+}

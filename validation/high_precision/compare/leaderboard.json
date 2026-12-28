@@ -1,0 +1,1856 @@
+{
+ "Fe_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 123660,
+   "exceed_fixed": 3830,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 207,
+   "exceed_fixed": 4,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Fe_III": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 147475,
+   "exceed_fixed": 34025,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 6908,
+   "exceed_fixed": 224,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Cr_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 167162,
+   "exceed_fixed": 14196,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 150408,
+   "exceed_fixed": 5989,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 17,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Cr_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 119140,
+   "exceed_fixed": 40861,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Ti_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 157746,
+   "exceed_fixed": 4770,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 16715,
+   "exceed_fixed": 405,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Mn_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 128558,
+   "exceed_fixed": 66135,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 6751,
+   "exceed_fixed": 1063,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Sc_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 172261,
+   "exceed_fixed": 31229,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "V_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 183688,
+   "exceed_fixed": 33643,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 127573,
+   "exceed_fixed": 8824,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 1,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "V_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 176524,
+   "exceed_fixed": 37601,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 28701,
+   "exceed_fixed": 650,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Hf_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 123017,
+   "exceed_fixed": 15161,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 1955,
+   "exceed_fixed": 40,
+   "invalid": 0
+  }
+ },
+ "W_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 61770,
+   "exceed_fixed": 671,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 6892,
+   "exceed_fixed": 160,
+   "invalid": 0
+  }
+ },
+ "W_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 189349,
+   "exceed_fixed": 47246,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 198353,
+   "exceed_fixed": 61921,
+   "invalid": 0
+  }
+ },
+ "Th_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 69227,
+   "exceed_fixed": 41003,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 7976,
+   "exceed_fixed": 155,
+   "invalid": 0
+  }
+ },
+ "Th_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 124509,
+   "exceed_fixed": 11250,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 3551,
+   "exceed_fixed": 27,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 1439,
+   "exceed_fixed": 30,
+   "invalid": 0
+  }
+ },
+ "Al_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 65410,
+   "exceed_fixed": 3289,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 55325,
+   "exceed_fixed": 1546,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Ar_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 138835,
+   "exceed_fixed": 41895,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 15359,
+   "exceed_fixed": 163,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 9,
+   "exceed_fixed": 2,
+   "invalid": 0
+  }
+ },
+ "C_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 70057,
+   "exceed_fixed": 8221,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 53,
+   "exceed_fixed": 2,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "C_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 122621,
+   "exceed_fixed": 9177,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 119760,
+   "exceed_fixed": 6589,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 4,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Ca_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 81787,
+   "exceed_fixed": 9240,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 6,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Ce_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 88666,
+   "exceed_fixed": 32682,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 19322,
+   "exceed_fixed": 8,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 24510,
+   "exceed_fixed": 1082,
+   "invalid": 0
+  }
+ },
+ "Co_III": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 15729,
+   "exceed_fixed": 1239,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 12353,
+   "exceed_fixed": 537,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Cs_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 111301,
+   "exceed_fixed": 2604,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 79641,
+   "exceed_fixed": 2611,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 37728,
+   "exceed_fixed": 605,
+   "invalid": 0
+  }
+ },
+ "Cs_III": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 73428,
+   "exceed_fixed": 1096,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 8101,
+   "exceed_fixed": 296,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 3372,
+   "exceed_fixed": 69,
+   "invalid": 0
+  }
+ },
+ "Cu_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 151101,
+   "exceed_fixed": 23671,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 104521,
+   "exceed_fixed": 11217,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 28063,
+   "exceed_fixed": 778,
+   "invalid": 0
+  }
+ },
+ "Dy_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 143054,
+   "exceed_fixed": 31749,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 13331,
+   "exceed_fixed": 513,
+   "invalid": 0
+  }
+ },
+ "Dy_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 18521,
+   "exceed_fixed": 1405,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 30762,
+   "exceed_fixed": 1141,
+   "invalid": 0
+  }
+ },
+ "Er_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 11407,
+   "exceed_fixed": 1336,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 2508,
+   "exceed_fixed": 63,
+   "invalid": 0
+  }
+ },
+ "Er_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 62990,
+   "exceed_fixed": 6474,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 106749,
+   "exceed_fixed": 6439,
+   "invalid": 0
+  }
+ },
+ "Eu_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 88995,
+   "exceed_fixed": 4746,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 62948,
+   "exceed_fixed": 2811,
+   "invalid": 0
+  }
+ },
+ "Eu_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 190453,
+   "exceed_fixed": 67046,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 192506,
+   "exceed_fixed": 42119,
+   "invalid": 0
+  }
+ },
+ "Gd_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 78080,
+   "exceed_fixed": 16058,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 1721,
+   "exceed_fixed": 46,
+   "invalid": 0
+  }
+ },
+ "Gd_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 103524,
+   "exceed_fixed": 21965,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 1336,
+   "exceed_fixed": 32,
+   "invalid": 0
+  }
+ },
+ "H_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 38553,
+   "exceed_fixed": 11847,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "He_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 184373,
+   "exceed_fixed": 59287,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 39433,
+   "exceed_fixed": 1358,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 4,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Hf_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 129044,
+   "exceed_fixed": 28564,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 105402,
+   "exceed_fixed": 6042,
+   "invalid": 0
+  }
+ },
+ "I_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 85308,
+   "exceed_fixed": 5006,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 41590,
+   "exceed_fixed": 2020,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 5334,
+   "exceed_fixed": 130,
+   "invalid": 0
+  }
+ },
+ "Ir_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 123595,
+   "exceed_fixed": 7853,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 153060,
+   "exceed_fixed": 12805,
+   "invalid": 0
+  }
+ },
+ "Ir_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 68030,
+   "exceed_fixed": 12275,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 150173,
+   "exceed_fixed": 18723,
+   "invalid": 0
+  }
+ },
+ "Kr_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 135186,
+   "exceed_fixed": 8318,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 103585,
+   "exceed_fixed": 6844,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 80965,
+   "exceed_fixed": 2547,
+   "invalid": 0
+  }
+ },
+ "Mg_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 24583,
+   "exceed_fixed": 546,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 2455,
+   "exceed_fixed": 3,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Mn_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 81562,
+   "exceed_fixed": 9591,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 7,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Mo_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 48523,
+   "exceed_fixed": 3606,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 65351,
+   "exceed_fixed": 2981,
+   "invalid": 0
+  }
+ },
+ "Mo_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 17820,
+   "exceed_fixed": 6347,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 24495,
+   "exceed_fixed": 2271,
+   "invalid": 0
+  }
+ },
+ "N_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 142935,
+   "exceed_fixed": 17461,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 131947,
+   "exceed_fixed": 10717,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 12,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "N_III": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 173651,
+   "exceed_fixed": 12197,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 169631,
+   "exceed_fixed": 3007,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 56,
+   "exceed_fixed": 1,
+   "invalid": 0
+  }
+ },
+ "Na_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 16775,
+   "exceed_fixed": 836,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 673,
+   "exceed_fixed": 10,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Na_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 56654,
+   "exceed_fixed": 18569,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Nb_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 12070,
+   "exceed_fixed": 494,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 1965,
+   "exceed_fixed": 59,
+   "invalid": 0
+  }
+ },
+ "Nd_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 5347,
+   "exceed_fixed": 884,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 427,
+   "exceed_fixed": 13,
+   "invalid": 0
+  }
+ },
+ "Ne_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 181807,
+   "exceed_fixed": 42406,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 21723,
+   "exceed_fixed": 1052,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 39,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Ne_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 42043,
+   "exceed_fixed": 3402,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 43,
+   "exceed_fixed": 1,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "O_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 163251,
+   "exceed_fixed": 21466,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 7879,
+   "exceed_fixed": 218,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "O_III": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 33428,
+   "exceed_fixed": 1514,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 53123,
+   "exceed_fixed": 2073,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "O_IV": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 162754,
+   "exceed_fixed": 19046,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 195753,
+   "exceed_fixed": 35575,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 14178,
+   "exceed_fixed": 257,
+   "invalid": 0
+  }
+ },
+ "Os_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 49709,
+   "exceed_fixed": 893,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 80410,
+   "exceed_fixed": 3263,
+   "invalid": 0
+  }
+ },
+ "Pt_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 89714,
+   "exceed_fixed": 2803,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 100650,
+   "exceed_fixed": 12010,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 46435,
+   "exceed_fixed": 2627,
+   "invalid": 0
+  }
+ },
+ "Re_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 8059,
+   "exceed_fixed": 237,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 12195,
+   "exceed_fixed": 328,
+   "invalid": 0
+  }
+ },
+ "Rh_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 17301,
+   "exceed_fixed": 1187,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 28403,
+   "exceed_fixed": 967,
+   "invalid": 0
+  }
+ },
+ "Ru_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 26940,
+   "exceed_fixed": 1400,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 75094,
+   "exceed_fixed": 3349,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 35382,
+   "exceed_fixed": 1106,
+   "invalid": 0
+  }
+ },
+ "S_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 40717,
+   "exceed_fixed": 3054,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 59765,
+   "exceed_fixed": 3013,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 1,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "S_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 37271,
+   "exceed_fixed": 1923,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 51658,
+   "exceed_fixed": 3107,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 14,
+   "exceed_fixed": 1,
+   "invalid": 0
+  }
+ },
+ "S_IV": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 129409,
+   "exceed_fixed": 10393,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 125454,
+   "exceed_fixed": 6844,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 167,
+   "exceed_fixed": 2,
+   "invalid": 0
+  }
+ },
+ "Sc_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 91766,
+   "exceed_fixed": 1367,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 4010,
+   "exceed_fixed": 95,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Si_III": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 151676,
+   "exceed_fixed": 13996,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 153210,
+   "exceed_fixed": 9805,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 40,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Sm_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 4098,
+   "exceed_fixed": 417,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 884,
+   "exceed_fixed": 18,
+   "invalid": 0
+  }
+ },
+ "Sr_IV": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 20926,
+   "exceed_fixed": 494,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 11932,
+   "exceed_fixed": 163,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 10712,
+   "exceed_fixed": 323,
+   "invalid": 0
+  }
+ },
+ "Ta_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 29674,
+   "exceed_fixed": 1811,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 49272,
+   "exceed_fixed": 1641,
+   "invalid": 0
+  }
+ },
+ "U_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 28916,
+   "exceed_fixed": 3744,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "U_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 86895,
+   "exceed_fixed": 34697,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 1809,
+   "exceed_fixed": 55,
+   "invalid": 0
+  }
+ },
+ "W_III": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 109363,
+   "exceed_fixed": 11861,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 191464,
+   "exceed_fixed": 93313,
+   "invalid": 0
+  }
+ },
+ "Xe_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 128939,
+   "exceed_fixed": 7576,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 163601,
+   "exceed_fixed": 22736,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 155107,
+   "exceed_fixed": 9801,
+   "invalid": 0
+  }
+ },
+ "Xe_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 22339,
+   "exceed_fixed": 543,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 54971,
+   "exceed_fixed": 1582,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 29764,
+   "exceed_fixed": 746,
+   "invalid": 0
+  }
+ },
+ "Xe_III": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 30529,
+   "exceed_fixed": 1379,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 24383,
+   "exceed_fixed": 110,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 22416,
+   "exceed_fixed": 730,
+   "invalid": 0
+  }
+ },
+ "Zr_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 4653,
+   "exceed_fixed": 596,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 158,
+   "exceed_fixed": 2,
+   "invalid": 0
+  }
+ },
+ "Zr_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 153290,
+   "exceed_fixed": 48754,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 163377,
+   "exceed_fixed": 25585,
+   "invalid": 0
+  }
+ },
+ "Ni_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 57208,
+   "exceed_fixed": 4506,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 28088,
+   "exceed_fixed": 1101,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 2575,
+   "exceed_fixed": 39,
+   "invalid": 0
+  },
+  "holdout": {
+   "trials": 4000,
+   "exceed_scan": 2136,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Zn_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 33223,
+   "exceed_fixed": 6538,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 525,
+   "exceed_fixed": 7,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "holdout": {
+   "trials": 4000,
+   "exceed_scan": 2877,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Ti_III": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 144166,
+   "exceed_fixed": 45985,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 10967,
+   "exceed_fixed": 306,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "holdout": {
+   "trials": 4000,
+   "exceed_scan": 1622,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "V_IV": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 101428,
+   "exceed_fixed": 5479,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 115975,
+   "exceed_fixed": 9005,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 3678,
+   "exceed_fixed": 83,
+   "invalid": 0
+  },
+  "holdout": {
+   "trials": 4000,
+   "exceed_scan": 3020,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Y_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 55665,
+   "exceed_fixed": 16946,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 49936,
+   "exceed_fixed": 3653,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 94,
+   "exceed_fixed": 3,
+   "invalid": 0
+  },
+  "holdout": {
+   "trials": 4000,
+   "exceed_scan": 3870,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Zr_III": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 175554,
+   "exceed_fixed": 59302,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 137649,
+   "exceed_fixed": 28396,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 159899,
+   "exceed_fixed": 21070,
+   "invalid": 0
+  },
+  "holdout": {
+   "trials": 4000,
+   "exceed_scan": 787,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Nb_IV": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 82494,
+   "exceed_fixed": 9793,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 96177,
+   "exceed_fixed": 8125,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 169628,
+   "exceed_fixed": 30678,
+   "invalid": 0
+  },
+  "holdout": {
+   "trials": 4000,
+   "exceed_scan": 2683,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Tc_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 81837,
+   "exceed_fixed": 4994,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 176136,
+   "exceed_fixed": 34041,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 76723,
+   "exceed_fixed": 3269,
+   "invalid": 0
+  },
+  "holdout": {
+   "trials": 4000,
+   "exceed_scan": 3514,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "La_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 170898,
+   "exceed_fixed": 29814,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 189965,
+   "exceed_fixed": 41644,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 192530,
+   "exceed_fixed": 31089,
+   "invalid": 0
+  },
+  "holdout": {
+   "trials": 4000,
+   "exceed_scan": 2028,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "La_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 68203,
+   "exceed_fixed": 5923,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 82356,
+   "exceed_fixed": 7109,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 107698,
+   "exceed_fixed": 6249,
+   "invalid": 0
+  },
+  "holdout": {
+   "trials": 4000,
+   "exceed_scan": 3198,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Pt_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 113894,
+   "exceed_fixed": 8448,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 44953,
+   "exceed_fixed": 3289,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 49940,
+   "exceed_fixed": 1565,
+   "invalid": 0
+  },
+  "holdout": {
+   "trials": 4000,
+   "exceed_scan": 3067,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Hg_I": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 160734,
+   "exceed_fixed": 14835,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 200000,
+   "exceed_scan": 3516,
+   "exceed_fixed": 132,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 27,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "holdout": {
+   "trials": 4000,
+   "exceed_scan": 3041,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Hg_II": {
+  "cox": {
+   "trials": 200000,
+   "exceed_scan": 39731,
+   "exceed_fixed": 2381,
+   "invalid": 0
+  },
+  "levels": {
+   "trials": 0,
+   "exceed_scan": 0,
+   "exceed_fixed": 0,
+   "invalid": 0
+  },
+  "poisson": {
+   "trials": 200000,
+   "exceed_scan": 19158,
+   "exceed_fixed": 527,
+   "invalid": 0
+  },
+  "holdout": {
+   "trials": 4000,
+   "exceed_scan": 3746,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Co_I": {
+  "holdout": {
+   "trials": 4000,
+   "exceed_scan": 21,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ },
+ "Ag_II": {
+  "holdout": {
+   "trials": 4000,
+   "exceed_scan": 2779,
+   "exceed_fixed": 0,
+   "invalid": 0
+  }
+ }
+}

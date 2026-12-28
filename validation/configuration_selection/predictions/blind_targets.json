@@ -1,0 +1,215 @@
+{
+ "laws": {
+  "L1": {
+   "rule": "line through Ti I, Fe II, Co II in n_d",
+   "property": "n_d",
+   "intercept": 41.72929171668669,
+   "slope": -1.5349639855942407,
+   "supported": false
+  },
+  "L2": {
+   "rule": "best configuration law on the d-block set",
+   "property": "J",
+   "intercept": 29.0,
+   "slope": 0.6,
+   "supported": false
+  },
+  "L3": {
+   "rule": "best configuration law on all 79 spectra; added before download, not part of the classification",
+   "property": "J",
+   "intercept": 18.0,
+   "slope": 5.294117647058823,
+   "supported": false
+  }
+ },
+ "statistic": "sum over eligible targets of -2 ln p(Cox) at the predicted k, 4,000 simulations",
+ "validated": "p < 0.01 for L1",
+ "background": "Cox, tuned per target as in PR 14",
+ "eligible": "at least 200 distinct lines between 200 and 2,000 nm",
+ "sigma_k": "assigned by the frozen PR 124 profile rule after the scan; hit if |best k - predicted| <= 2 sigma_k",
+ "phase": "none: no phase relation was derived",
+ "harmonic_assignment": "none: no WCT rule assigns one",
+ "note": "No law passed section 2. These are tests of unsupported laws.",
+ "targets": {
+  "Ni_I": {
+   "configuration": "[Ar].3d8.4s2",
+   "level": "3F<4>",
+   "n_d": 8,
+   "J": 4.0,
+   "L1": 29.449579831932763,
+   "L2": 31.4,
+   "L3": 39.17647058823529
+  },
+  "Co_I": {
+   "configuration": "[Ar].3d7.4s2",
+   "level": "4F<9/2>",
+   "n_d": 7,
+   "J": 4.5,
+   "L1": 30.984543817527005,
+   "L2": 31.7,
+   "L3": 41.82352941176471
+  },
+  "Zn_I": {
+   "configuration": "[Ar].3d10.4s2",
+   "level": "1S0",
+   "n_d": 10,
+   "J": 0.0,
+   "L1": 26.379651860744282,
+   "L2": 29.0,
+   "L3": 18.0
+  },
+  "Ti_III": {
+   "configuration": "[Ar].3d2",
+   "level": "3F<2>",
+   "n_d": 2,
+   "J": 2.0,
+   "L1": 38.659363745498204,
+   "L2": 30.2,
+   "L3": 28.588235294117645
+  },
+  "V_IV": {
+   "configuration": "[Ar].3d2",
+   "level": "3F<2>",
+   "n_d": 2,
+   "J": 2.0,
+   "L1": 38.659363745498204,
+   "L2": 30.2,
+   "L3": 28.588235294117645
+  },
+  "Fe_IV": {
+   "configuration": "[Ar].3d5",
+   "level": "6S<5/2>",
+   "n_d": 5,
+   "J": 2.5,
+   "L1": 34.05447178871549,
+   "L2": 30.5,
+   "L3": 31.235294117647058
+  },
+  "Ni_IV": {
+   "configuration": "[Ar].3d7",
+   "level": "4F<9/2>",
+   "n_d": 7,
+   "J": 4.5,
+   "L1": 30.984543817527005,
+   "L2": 31.7,
+   "L3": 41.82352941176471
+  },
+  "Sc_IV": {
+   "configuration": "[Ne].3s2.3p6",
+   "level": "1S0",
+   "n_d": 0,
+   "J": 0.0,
+   "L1": 41.72929171668669,
+   "L2": 29.0,
+   "L3": 18.0
+  },
+  "Y_I": {
+   "configuration": "[Kr].4d.5s2",
+   "level": "2D<3/2>",
+   "n_d": 1,
+   "J": 1.5,
+   "L1": 40.19432773109245,
+   "L2": 29.9,
+   "L3": 25.941176470588236
+  },
+  "Zr_III": {
+   "configuration": "[Kr].4d2",
+   "level": "3F<2>",
+   "n_d": 2,
+   "J": 2.0,
+   "L1": 38.659363745498204,
+   "L2": 30.2,
+   "L3": 28.588235294117645
+  },
+  "Nb_IV": {
+   "configuration": "[Kr].4d2",
+   "level": "3F<2>",
+   "n_d": 2,
+   "J": 2.0,
+   "L1": 38.659363745498204,
+   "L2": 30.2,
+   "L3": 28.588235294117645
+  },
+  "Tc_I": {
+   "configuration": "[Kr].4d5.5s2",
+   "level": "6S<5/2>",
+   "n_d": 5,
+   "J": 2.5,
+   "L1": 34.05447178871549,
+   "L2": 30.5,
+   "L3": 31.235294117647058
+  },
+  "Ag_II": {
+   "configuration": "[Kr].4d10",
+   "level": "1S0",
+   "n_d": 10,
+   "J": 0.0,
+   "L1": 26.379651860744282,
+   "L2": 29.0,
+   "L3": 18.0
+  },
+  "La_I": {
+   "configuration": "[Xe].5d.6s2",
+   "level": "2D<3/2>",
+   "n_d": 1,
+   "J": 1.5,
+   "L1": 40.19432773109245,
+   "L2": 29.9,
+   "L3": 25.941176470588236
+  },
+  "La_II": {
+   "configuration": "[Xe].5d2",
+   "level": "3F<2>",
+   "n_d": 2,
+   "J": 2.0,
+   "L1": 38.659363745498204,
+   "L2": 30.2,
+   "L3": 28.588235294117645
+  },
+  "W_IV": {
+   "configuration": "[Xe].4f14.5d3",
+   "level": "4F<3/2>",
+   "n_d": 3,
+   "J": 1.5,
+   "L1": 37.124399759903966,
+   "L2": 29.9,
+   "L3": 25.941176470588236
+  },
+  "Re_IV": {
+   "configuration": "[Xe].4f14.5d4",
+   "level": "5D0",
+   "n_d": 4,
+   "J": 0.0,
+   "L1": 35.58943577430973,
+   "L2": 29.0,
+   "L3": 18.0
+  },
+  "Pt_I": {
+   "configuration": "[Xe].4f14.5d9.6s",
+   "level": "3D<3>",
+   "n_d": 9,
+   "J": 3.0,
+   "L1": 27.91461584633852,
+   "L2": 30.8,
+   "L3": 33.88235294117647
+  },
+  "Hg_I": {
+   "configuration": "[Xe].4f14.5d10.6s2",
+   "level": "1S0",
+   "n_d": 10,
+   "J": 0.0,
+   "L1": 26.379651860744282,
+   "L2": 29.0,
+   "L3": 18.0
+  },
+  "Hg_II": {
+   "configuration": "[Xe].4f14.5d10.6s",
+   "level": "2S<1/2>",
+   "n_d": 10,
+   "J": 0.5,
+   "L1": 26.379651860744282,
+   "L2": 29.3,
+   "L3": 20.647058823529413
+  }
+ }
+}

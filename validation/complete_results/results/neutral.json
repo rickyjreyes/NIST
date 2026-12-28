@@ -1,0 +1,51 @@
+{
+ "atoms": 52,
+ "dropped": {
+  "N3": {
+   "all": {
+    "gain": 0.006908970617007164,
+    "p": 0.06499675016249187
+   },
+   "largest_three": [
+    "Co_I",
+    "Pt_I",
+    "Ni_I"
+   ],
+   "without Co, Ni, Pt": {
+    "gain": 0.0001013648409804709,
+    "p": 0.47792610369481525
+   },
+   "largest_p_without_one": 0.12699365031748414,
+   "that_one": "Pt_I"
+  },
+  "N4": {
+   "all": {
+    "gain": 0.008020928301252827,
+    "p": 0.0021498925053747312
+   },
+   "largest_three": [
+    "Co_I",
+    "Pt_I",
+    "Ni_I"
+   ],
+   "without Co, Ni, Pt": {
+    "gain": 0.0028658388685145596,
+    "p": 0.01629918504074796
+   },
+   "largest_p_without_one": 0.004199790010499475,
+   "that_one": "Pt_I"
+  }
+ },
+ "flexible": {
+  "linear": {
+   "R2_conventional": 0.9182139973436808,
+   "R2_with_geometry": 0.9242317390974847,
+   "p": 0.03879806009699515
+  },
+  "linear and squared": {
+   "R2_conventional": 0.9271750500963254,
+   "R2_with_geometry": 0.9286140907896868,
+   "p": 0.20513974301284935
+  }
+ }
+}

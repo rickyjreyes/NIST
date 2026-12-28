@@ -1,0 +1,16 @@
+{
+ "frozen": "2026-12-27T23:43:52+00:00",
+ "molecules": 236,
+ "new": 175,
+ "sha256": {
+  "cr_models.py": "65134483f1f1f73ac6b5475f3cc8b267ce21345db83a106d83fe2eeaa86cc644",
+  "cr_potential.py": "fbcaeece4502bc2b06e017d716109945dc28b3cb22a8500264717d1b4ad7c9c0",
+  "cr_blind.py": "fdf790301ac8054f27399b31af877ad3d6b951b70627684cf3c33c837fac0a46",
+  "cr_kurucz.py": "64734a73ff918b006a41eb7d3c3b36eaabb1f571f36bce41c73a64bb2d645272",
+  "theory.csv": "2b81494ed93a94c9b2be476a8685e83ab1d7fb82de127e3662e84e733a33d5b9",
+  "predictions.csv": "297cab4373eca705eb156db0ce3c22c0a259e61d2786d4b1d3743e457fd890bd",
+  "predictions.npz": "3ad9a99ea0e1726530db0fafcd690ee6e27347ac608a0b9ea6bbaedd685f9969",
+  "../scale_relations/predictions.npz": "b82209e5b8e3374d845148e75f28c49392892c749b13652ebf91d8bcb19fd2bd",
+  "../scale_relations/molecules.npz": "108d07275286fb2b846d17349a623455731238e7f5bae3a55b6725e19e6e0a10"
+ }
+}

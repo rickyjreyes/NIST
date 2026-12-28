@@ -1,0 +1,38 @@
+{
+ "Pt_VI": {
+  "cox": {
+   "trials": 200000,
+   "scan": 105,
+   "own": 69,
+   "star": 149750,
+   "invalid": 0
+  }
+ },
+ "Pt_VII": {
+  "cox": {
+   "trials": 2000000,
+   "scan": 80,
+   "own": 51,
+   "star": 226148,
+   "invalid": 0
+  }
+ },
+ "Pt_VIII": {
+  "cox": {
+   "trials": 20000000,
+   "scan": 0,
+   "own": 0,
+   "star": 43093,
+   "invalid": 0
+  }
+ },
+ "Zr_I": {
+  "sources": {
+   "trials": 2000000,
+   "scan": 64,
+   "own": 1,
+   "star": 1327038,
+   "invalid": 0
+  }
+ }
+}

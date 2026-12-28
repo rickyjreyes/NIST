@@ -1,0 +1,13 @@
+{
+ "frozen": "2026-12-26T00:07:57+00:00",
+ "molecules": 163,
+ "pairs": 39,
+ "sha256": {
+  "sr_atoms.py": "e61a298a6d7f67527cbd662af7390f1fccbef94b91fc4873edf957fe306122b8",
+  "sr_potential.py": "b8b3ead48f2b6523d0007457338b9ba3bfda30e699c29b9baf368caefeb05c40",
+  "sr_molecules.py": "f2a8dcc06623241c220f3c0ab45685db8777725c04d7ed0609d53bf3e250a045",
+  "theory.csv": "837cdd9b775ecec786290617e13b98b6b7fcdfcbc34f9fe65ca6033514d8a89a",
+  "predictions.npz": "b82209e5b8e3374d845148e75f28c49392892c749b13652ebf91d8bcb19fd2bd",
+  "predictions.csv": "c026e33659859121c9872c7b7cf6f043eb6d87822c7e3586a16d7eb8fedcfc28"
+ }
+}

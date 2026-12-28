@@ -1,0 +1,67 @@
+{
+ "kurucz_lines": 26351,
+ "nist_lines": 9862,
+ "nist_lines_in_kurucz_range": 9862,
+ "kurucz_lines_in_nist": 6971,
+ "nist_lines_in_kurucz": 6623,
+ "kurucz_levels": 794,
+ "nist_levels": 970,
+ "kurucz_levels_in_nist": 703,
+ "kurucz_lines_between_levels_that_nist_lists": 22617,
+ "wave at the fixed k": {
+  "NIST": {
+   "lines": 9862,
+   "amplitude": 0.2508768153015567,
+   "phase": -0.7441314273225196,
+   "deviance": 305.30928746442476
+  },
+  "Kurucz, all": {
+   "lines": 26351,
+   "amplitude": 0.05608224599851221,
+   "phase": -0.5934581993512372,
+   "deviance": 41.11237119831738
+  },
+  "Kurucz, lines in NIST": {
+   "lines": 6971,
+   "amplitude": 0.2325431883697872,
+   "phase": -0.8948419545919714,
+   "deviance": 185.97165848579175
+  },
+  "Kurucz, lines not in NIST": {
+   "lines": 19380,
+   "amplitude": 0.024396442197831596,
+   "phase": 1.0849180750341365,
+   "deviance": 5.800009294918007
+  },
+  "Kurucz, 2500 largest gf": {
+   "lines": 2500,
+   "amplitude": 0.40915857654555715,
+   "phase": -0.7599890161417576,
+   "deviance": 202.3961843060169
+  },
+  "Kurucz, 5000 largest gf": {
+   "lines": 5000,
+   "amplitude": 0.28985636406732435,
+   "phase": -0.906049032164546,
+   "deviance": 206.4045331305789
+  },
+  "Kurucz, 10000 largest gf": {
+   "lines": 10000,
+   "amplitude": 0.1564005710495188,
+   "phase": -0.9212674605028129,
+   "deviance": 121.28207905197256
+  },
+  "Kurucz, 15000 largest gf": {
+   "lines": 15000,
+   "amplitude": 0.10224305832318382,
+   "phase": -0.7794700393956786,
+   "deviance": 77.80483311207246
+  },
+  "Kurucz, 20000 largest gf": {
+   "lines": 20000,
+   "amplitude": 0.08650816626678463,
+   "phase": -0.6040241251484215,
+   "deviance": 74.23190371483109
+  }
+ }
+}

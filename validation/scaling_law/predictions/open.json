@@ -1,0 +1,10 @@
+{
+ "frozen": "2026-12-24T03:17:31+00:00",
+ "ions": 108,
+ "steady": 42,
+ "weight": 2.665534768587641,
+ "not_calculated": {},
+ "curves_sha256": "73725f10f6129e34eca53ef5efcd8654ed1dfe5faea599d1630892f1da6f1ad4",
+ "table_sha256": "f21ecf4d87ca4e88f63f46f30a251ca78454831213d7a4a681270737859b561e",
+ "rejection": "With at least 20 new lists of 60 or more measured lines: the rule is rejected if the mean correlation of measured and predicted curves does not exceed that of shuffled predictions with p < 0.01, or if fewer than 70% of the 90% sets hold the measured best k."
+}

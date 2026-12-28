@@ -1,0 +1,222 @@
+{
+ "real": {
+  "same_electrons": 0.11839394842922477,
+  "neighbours": 0.06599348599552905,
+  "shuffled": 0.04877065801013203,
+  "p": 0.0003999200159968006,
+  "shuffled_similar_windows": 0.05013995969295698,
+  "p_similar_windows": 0.0001999600079984003
+ },
+ "twins": [
+  {
+   "same_electrons": -0.005004726394908451,
+   "neighbours": -0.003895390399884322,
+   "shuffled": 0.006152730913859426,
+   "p": 0.7804439112177565,
+   "shuffled_similar_windows": 0.005900873158425239,
+   "p_similar_windows": 0.8212357528494301
+  },
+  {
+   "same_electrons": 0.018766124774510767,
+   "neighbours": 0.012146352533906186,
+   "shuffled": 0.013714046975614104,
+   "p": 0.34693061387722457,
+   "shuffled_similar_windows": 0.015191042326589979,
+   "p_similar_windows": 0.3629274145170966
+  }
+ ],
+ "by_sequence": [
+  {
+   "electrons": 2,
+   "ions": [
+    "Al_XII",
+    "B_IV",
+    "Mg_XI",
+    "Na_X",
+    "Ne_IX",
+    "S_XV",
+    "Si_XIII"
+   ],
+   "mean_similarity": 0.3409202366798983
+  },
+  {
+   "electrons": 3,
+   "ions": [
+    "C_IV",
+    "F_VII",
+    "N_V",
+    "Ne_VIII"
+   ],
+   "mean_similarity": 0.16707405607150186
+  },
+  {
+   "electrons": 4,
+   "ions": [
+    "F_VI",
+    "Mg_IX",
+    "N_IV",
+    "Na_VIII",
+    "Ne_VII",
+    "O_V",
+    "Si_XI"
+   ],
+   "mean_similarity": 0.0833817387494701
+  },
+  {
+   "electrons": 5,
+   "ions": [
+    "Al_IX",
+    "F_V",
+    "Mg_VIII",
+    "Na_VII",
+    "Ne_VI",
+    "O_IV",
+    "S_XII",
+    "Si_X"
+   ],
+   "mean_similarity": 0.0424418243502088
+  },
+  {
+   "electrons": 6,
+   "ions": [
+    "Al_VIII",
+    "Mg_VII",
+    "Na_VI",
+    "Ne_V",
+    "S_XI",
+    "Si_IX"
+   ],
+   "mean_similarity": -0.003353445841011989
+  },
+  {
+   "electrons": 7,
+   "ions": [
+    "Al_VII",
+    "Mg_VI",
+    "Na_V",
+    "Ne_IV",
+    "S_X",
+    "Si_VIII"
+   ],
+   "mean_similarity": 0.09436333309299558
+  },
+  {
+   "electrons": 8,
+   "ions": [
+    "Al_VI",
+    "Mg_V",
+    "Na_IV",
+    "Si_VII"
+   ],
+   "mean_similarity": 0.08224039581893092
+  },
+  {
+   "electrons": 9,
+   "ions": [
+    "Al_V",
+    "Mg_IV",
+    "S_VIII",
+    "Si_VI"
+   ],
+   "mean_similarity": 0.11806889236775737
+  },
+  {
+   "electrons": 10,
+   "ions": [
+    "Al_IV",
+    "S_VII"
+   ],
+   "mean_similarity": -0.28197543107049755
+  },
+  {
+   "electrons": 11,
+   "ions": [
+    "Co_XVII",
+    "Fe_XVI",
+    "Ni_XVIII",
+    "S_VI",
+    "Si_IV",
+    "Ti_XII"
+   ],
+   "mean_similarity": 0.08670029501477527
+  },
+  {
+   "electrons": 18,
+   "ions": [
+    "Sc_IV",
+    "Ti_V"
+   ],
+   "mean_similarity": 0.21929840538782044
+  },
+  {
+   "electrons": 20,
+   "ions": [
+    "Fe_VII",
+    "Mn_VI",
+    "V_IV"
+   ],
+   "mean_similarity": -0.13932870121159724
+  },
+  {
+   "electrons": 34,
+   "ions": [
+    "Mo_IX",
+    "Rb_IV",
+    "Sr_V"
+   ],
+   "mean_similarity": 0.408240717916214
+  },
+  {
+   "electrons": 35,
+   "ions": [
+    "Sr_IV",
+    "Y_V",
+    "Zr_VI"
+   ],
+   "mean_similarity": 0.25974310809787426
+  },
+  {
+   "electrons": 38,
+   "ions": [
+    "Mo_V",
+    "Nb_IV"
+   ],
+   "mean_similarity": 0.31230020240696804
+  },
+  {
+   "electrons": 71,
+   "ions": [
+    "Pt_VIII",
+    "Re_V",
+    "W_IV"
+   ],
+   "mean_similarity": 0.11305701561998367
+  },
+  {
+   "electrons": 72,
+   "ions": [
+    "Pt_VII",
+    "Re_IV"
+   ],
+   "mean_similarity": 0.4246179295194283
+  },
+  {
+   "electrons": 74,
+   "ions": [
+    "Ir_IV",
+    "Pt_V"
+   ],
+   "mean_similarity": 0.19104937149946205
+  }
+ ],
+ "without electrons 2 to 2": {
+  "same_electrons": 0.08216873871399882,
+  "shuffled_similar_windows": 0.0389963521977182,
+  "p_similar_windows": 0.0027994401119776045
+ },
+ "without electrons 60 to 89": {
+  "same_electrons": 0.11589140632072326,
+  "shuffled_similar_windows": 0.04214155396554133,
+  "p_similar_windows": 0.0001999600079984003
+ }
+}

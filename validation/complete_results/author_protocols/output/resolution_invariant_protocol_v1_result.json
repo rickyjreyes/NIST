@@ -1,0 +1,16 @@
+{
+  "schema_version": "resolution_invariant_protocol_v1_result",
+  "protocol": "config/resolution_invariant_protocol_v1.json",
+  "git_commit": "1896bb79de3b24c8fa0392783330332947b098a9",
+  "target_k": 31.3265306122449,
+  "bin_grid": [60, 80, 100, 120, 140, 160, 180, 200, 220, 240],
+  "historical_fixed_sigma_reference_retention": 0.7,
+  "verdict": {
+    "winner_target_retention": 1,
+    "target_top5_retention": 1,
+    "max_null_significant_target_lock_rate": 0,
+    "max_zero_signal_sig_correct_rate": 0,
+    "min_one_x_sig_correct_rate": 1,
+    "classification": "PASS"
+  }
+}
