@@ -4,7 +4,7 @@
    "question": "Does the Fe II line list carry a recurrence beyond clumped lines?",
    "acceptance": "p <= 0.05 with clumped lines, corrected for the spectra searched",
    "shares_data_with": "Fe II list",
-   "statements": 16,
+   "statements": 17,
    "with_adequate_null": 2,
    "smallest_p_family": 1.0,
    "pass_in_family": [],
@@ -38,7 +38,7 @@
    "with_adequate_null": 10,
    "smallest_p_family": 0.011997600479904018,
    "pass_in_family": [
-    "S051"
+    "S052"
    ],
    "pass_over_all": []
   },
@@ -50,60 +50,60 @@
    "with_adequate_null": 34,
    "smallest_p_family": 6.7999864000272e-05,
    "pass_in_family": [
-    "S039",
     "S040",
     "S041",
-    "S045",
+    "S042",
     "S046",
     "S047",
-    "S071",
+    "S048",
     "S072",
     "S073",
-    "S082",
-    "S088",
+    "S074",
+    "S083",
     "S089",
-    "S091",
+    "S090",
     "S092",
     "S093",
-    "S095",
+    "S094",
     "S096",
     "S097",
     "S098",
-    "S109",
+    "S099",
     "S110",
     "S111",
     "S112",
     "S113",
     "S114",
     "S115",
-    "S116"
+    "S116",
+    "S117"
    ],
    "pass_over_all": [
-    "S039",
     "S040",
-    "S045",
+    "S041",
     "S046",
     "S047",
-    "S071",
+    "S048",
     "S072",
     "S073",
-    "S082",
-    "S088",
+    "S074",
+    "S083",
     "S089",
-    "S091",
+    "S090",
     "S092",
-    "S095",
+    "S093",
     "S096",
     "S097",
     "S098",
-    "S109",
+    "S099",
     "S110",
     "S111",
     "S112",
     "S113",
     "S114",
     "S115",
-    "S116"
+    "S116",
+    "S117"
    ]
   },
   "F6": {
@@ -114,7 +114,7 @@
    "with_adequate_null": 13,
    "smallest_p_family": 0.025987006496751622,
    "pass_in_family": [
-    "S108"
+    "S109"
    ],
    "pass_over_all": []
   },
@@ -126,12 +126,12 @@
    "with_adequate_null": 10,
    "smallest_p_family": 0.0002499937501562461,
    "pass_in_family": [
-    "S054",
-    "S083"
+    "S055",
+    "S084"
    ],
    "pass_over_all": [
-    "S054",
-    "S083"
+    "S055",
+    "S084"
    ]
   },
   "F8": {
@@ -142,7 +142,7 @@
    "with_adequate_null": 15,
    "smallest_p_family": 0.03224838758062097,
    "pass_in_family": [
-    "S081"
+    "S082"
    ],
    "pass_over_all": []
   },
@@ -154,14 +154,14 @@
    "with_adequate_null": 10,
    "smallest_p_family": 0.0004999750012499375,
    "pass_in_family": [
-    "S121",
-    "S127",
-    "S131",
-    "S133"
+    "S122",
+    "S128",
+    "S132",
+    "S134"
    ],
    "pass_over_all": [
-    "S127",
-    "S131"
+    "S128",
+    "S132"
    ]
   },
   "F10": {
@@ -172,16 +172,16 @@
    "with_adequate_null": 4,
    "smallest_p_family": 0.000199990000499975,
    "pass_in_family": [
-    "S123",
     "S124",
     "S125",
-    "S126"
+    "S126",
+    "S127"
    ],
    "pass_over_all": [
-    "S123",
     "S124",
     "S125",
-    "S126"
+    "S126",
+    "S127"
    ]
   },
   "F11": {
@@ -192,12 +192,12 @@
    "with_adequate_null": 4,
    "smallest_p_family": 1.9999900000499998e-05,
    "pass_in_family": [
-    "S155",
     "S156",
-    "S158"
+    "S157",
+    "S159"
    ],
    "pass_over_all": [
-    "S155"
+    "S156"
    ]
   },
   "F12": {
@@ -881,6 +881,40 @@
   {
    "id": "S020",
    "family": "F1",
+   "prediction": "highest peak at each of 10 bin numbers, largest p",
+   "acceptance": "p <= 0.05 with clumped lines, corrected for the spectra searched",
+   "status": "development",
+   "dataset": "Fe II",
+   "study": "Author's protocol V2",
+   "independent_units": "1 list",
+   "null": "lines in independent positions",
+   "null_reason": "smooth density only; real levels cluster, so this null is too narrow",
+   "null_adequate": false,
+   "value": 289.269355184781,
+   "value_by_chance": null,
+   "p_local": 0.0001999600079984,
+   "draws": 5000,
+   "exceedances": 0,
+   "p_true_low": 0.0,
+   "p_true_high": 0.0005989670023149134,
+   "sigma_local": 3.54,
+   "sigma_is_lower_limit": true,
+   "correction": "none: null inadequate",
+   "p_after_inner_search": 0.0001999600079984,
+   "p_family": null,
+   "p_corrected": null,
+   "sigma_corrected": null,
+   "power": "95% for an amplitude of 0.41, 80% for 0.33 (fixed k)",
+   "shares_data_with": "Fe II list",
+   "wct_specific": false,
+   "tests_what": "pattern",
+   "verdict": "no valid p: null inadequate",
+   "source": "validation/complete_results/author_protocols/output",
+   "note": "verdict of the protocol: PASS"
+  },
+  {
+   "id": "S021",
+   "family": "F1",
    "prediction": "Fe II, scan of all k, blocks of residuals",
    "acceptance": "p <= 0.05 with clumped lines, corrected for the spectra searched",
    "status": "development",
@@ -913,7 +947,7 @@
    "note": "author's verdict: conditional; held-out likelihood and 70% binning stability fail"
   },
   {
-   "id": "S021",
+   "id": "S022",
    "family": "F3",
    "prediction": "Co II, k = 30.2, scan of all k",
    "acceptance": "p <= 0.05 after correction for 255 spectra",
@@ -947,7 +981,7 @@
    "note": "author's verdict: conditional; held-out likelihood and 70% binning stability fail"
   },
   {
-   "id": "S022",
+   "id": "S023",
    "family": "F3",
    "prediction": "Co I: peak at any k",
    "acceptance": "p <= 0.05 after correction for 255 spectra",
@@ -981,7 +1015,7 @@
    "note": ""
   },
   {
-   "id": "S023",
+   "id": "S024",
    "family": "F3",
    "prediction": "Co I: peak at any k",
    "acceptance": "p <= 0.05 after correction for 255 spectra",
@@ -1015,7 +1049,7 @@
    "note": ""
   },
   {
-   "id": "S024",
+   "id": "S025",
    "family": "F3",
    "prediction": "Cu II: peak at any k",
    "acceptance": "p <= 0.05 after correction for 255 spectra",
@@ -1049,7 +1083,7 @@
    "note": ""
   },
   {
-   "id": "S025",
+   "id": "S026",
    "family": "F3",
    "prediction": "Cu II: peak at any k",
    "acceptance": "p <= 0.05 after correction for 255 spectra",
@@ -1083,7 +1117,7 @@
    "note": ""
   },
   {
-   "id": "S026",
+   "id": "S027",
    "family": "F3",
    "prediction": "Ag II: peak at any k",
    "acceptance": "p <= 0.05 after correction for 255 spectra",
@@ -1117,7 +1151,7 @@
    "note": ""
   },
   {
-   "id": "S027",
+   "id": "S028",
    "family": "F3",
    "prediction": "Ag II: peak at any k",
    "acceptance": "p <= 0.05 after correction for 255 spectra",
@@ -1151,7 +1185,7 @@
    "note": ""
   },
   {
-   "id": "S028",
+   "id": "S029",
    "family": "F3",
    "prediction": "Co II: peak at any k",
    "acceptance": "p <= 0.05 after correction for 255 spectra",
@@ -1185,7 +1219,7 @@
    "note": ""
   },
   {
-   "id": "S029",
+   "id": "S030",
    "family": "F3",
    "prediction": "Co II: peak at any k",
    "acceptance": "p <= 0.05 after correction for 255 spectra",
@@ -1219,7 +1253,7 @@
    "note": ""
   },
   {
-   "id": "S030",
+   "id": "S031",
    "family": "F3",
    "prediction": "Ti I: peak at any k",
    "acceptance": "p <= 0.05 after correction for 255 spectra",
@@ -1253,7 +1287,7 @@
    "note": ""
   },
   {
-   "id": "S031",
+   "id": "S032",
    "family": "F3",
    "prediction": "Ti I: peak at any k",
    "acceptance": "p <= 0.05 after correction for 255 spectra",
@@ -1287,7 +1321,7 @@
    "note": ""
   },
   {
-   "id": "S032",
+   "id": "S033",
    "family": "F3",
    "prediction": "Pt VIII: peak at any k (smallest p of 255)",
    "acceptance": "p <= 0.05 after correction for 255 spectra",
@@ -1321,7 +1355,7 @@
    "note": "ordinary configuration groups explain it"
   },
   {
-   "id": "S033",
+   "id": "S034",
    "family": "F3",
    "prediction": "Zr I: peak at any k (second smallest)",
    "acceptance": "p <= 0.05 after correction for 255 spectra",
@@ -1355,7 +1389,7 @@
    "note": "cautious version of the null: p = 0.052 before any correction"
   },
   {
-   "id": "S034",
+   "id": "S035",
    "family": "F4",
    "prediction": "all have an excess at Fe II's k",
    "acceptance": "registered endpoint, p <= 0.05",
@@ -1389,7 +1423,7 @@
    "note": ""
   },
   {
-   "id": "S035",
+   "id": "S036",
    "family": "F4",
    "prediction": "at least one has a frequency of its own (Fisher)",
    "acceptance": "registered endpoint, p <= 0.05",
@@ -1423,7 +1457,7 @@
    "note": ""
   },
   {
-   "id": "S036",
+   "id": "S037",
    "family": "F4",
    "prediction": "one k for all spectra (P1)",
    "acceptance": "registered endpoint, p <= 0.05",
@@ -1457,7 +1491,7 @@
    "note": ""
   },
   {
-   "id": "S037",
+   "id": "S038",
    "family": "F4",
    "prediction": "own k seen again in unused lines (P2)",
    "acceptance": "registered endpoint, p <= 0.05",
@@ -1491,7 +1525,7 @@
    "note": ""
   },
   {
-   "id": "S038",
+   "id": "S039",
    "family": "F4",
    "prediction": "peaks stronger than clumps (P3)",
    "acceptance": "registered endpoint, p <= 0.05",
@@ -1525,7 +1559,7 @@
    "note": ""
   },
   {
-   "id": "S039",
+   "id": "S040",
    "family": "F5",
    "prediction": "ions with equal electrons have similar curves (P4)",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -1559,7 +1593,7 @@
    "note": ""
   },
   {
-   "id": "S040",
+   "id": "S041",
    "family": "F5",
    "prediction": "calculated groups give the strength (P5)",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -1593,7 +1627,7 @@
    "note": ""
   },
   {
-   "id": "S041",
+   "id": "S042",
    "family": "F5",
    "prediction": "calculated groups tell which lists are coherent (P5b)",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -1627,7 +1661,7 @@
    "note": ""
   },
   {
-   "id": "S042",
+   "id": "S043",
    "family": "F4",
    "prediction": "k follows the number of d electrons",
    "acceptance": "registered endpoint, p <= 0.05",
@@ -1661,7 +1695,7 @@
    "note": ""
   },
   {
-   "id": "S043",
+   "id": "S044",
    "family": "F4",
    "prediction": "frozen law L1 for 15 spectra",
    "acceptance": "registered endpoint, p <= 0.05",
@@ -1695,7 +1729,7 @@
    "note": ""
   },
   {
-   "id": "S044",
+   "id": "S045",
    "family": "F4",
    "prediction": "frozen law L2 for 15 spectra",
    "acceptance": "registered endpoint, p <= 0.05",
@@ -1729,7 +1763,7 @@
    "note": ""
   },
   {
-   "id": "S045",
+   "id": "S046",
    "family": "F5",
    "prediction": "198 lists: curve of the calculated groups",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -1763,7 +1797,7 @@
    "note": ""
   },
   {
-   "id": "S046",
+   "id": "S047",
    "family": "F5",
    "prediction": "102 lists without lines of similar ions: curve of the calculated groups",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -1797,7 +1831,7 @@
    "note": ""
   },
   {
-   "id": "S047",
+   "id": "S048",
    "family": "F5",
    "prediction": "164 lists: curve of the calculated groups",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -1831,7 +1865,7 @@
    "note": ""
   },
   {
-   "id": "S048",
+   "id": "S049",
    "family": "F4",
    "prediction": "k = 4π/ln(3/2) = 31.0 for all",
    "acceptance": "registered endpoint, p <= 0.05",
@@ -1865,7 +1899,7 @@
    "note": ""
   },
   {
-   "id": "S049",
+   "id": "S050",
    "family": "F4",
    "prediction": "one free k for all",
    "acceptance": "registered endpoint, p <= 0.05",
@@ -1899,7 +1933,7 @@
    "note": ""
   },
   {
-   "id": "S050",
+   "id": "S051",
    "family": "F4",
    "prediction": "multiples of one base frequency",
    "acceptance": "registered endpoint, p <= 0.05",
@@ -1933,7 +1967,7 @@
    "note": ""
   },
   {
-   "id": "S051",
+   "id": "S052",
    "family": "F4",
    "prediction": "k follows the length of the list",
    "acceptance": "registered endpoint, p <= 0.05",
@@ -1967,7 +2001,7 @@
    "note": ""
   },
   {
-   "id": "S052",
+   "id": "S053",
    "family": "F4",
    "prediction": "power of Z",
    "acceptance": "registered endpoint, p <= 0.05",
@@ -2001,7 +2035,7 @@
    "note": ""
   },
   {
-   "id": "S053",
+   "id": "S054",
    "family": "F4",
    "prediction": "power of the charge",
    "acceptance": "registered endpoint, p <= 0.05",
@@ -2035,7 +2069,7 @@
    "note": ""
   },
   {
-   "id": "S054",
+   "id": "S055",
    "family": "F7",
    "prediction": "E1 geometry orders the arrays better than chance",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -2069,7 +2103,7 @@
    "note": ""
   },
   {
-   "id": "S055",
+   "id": "S056",
    "family": "F8",
    "prediction": "E2 geometry orders the arrays better than the size of the same orbit",
    "acceptance": "registered endpoint, Holm <= 0.05, conventional quantities given the same freedom",
@@ -2103,7 +2137,7 @@
    "note": ""
   },
   {
-   "id": "S056",
+   "id": "S057",
    "family": "F8",
    "prediction": "E3 geometry improves Hartree-Fock",
    "acceptance": "registered endpoint, Holm <= 0.05, conventional quantities given the same freedom",
@@ -2137,7 +2171,7 @@
    "note": ""
   },
   {
-   "id": "S057",
+   "id": "S058",
    "family": "F8",
    "prediction": "E4 geometry improves Hartree-Fock with the size of the orbit",
    "acceptance": "registered endpoint, Holm <= 0.05, conventional quantities given the same freedom",
@@ -2171,7 +2205,7 @@
    "note": ""
   },
   {
-   "id": "S058",
+   "id": "S059",
    "family": "F7",
    "prediction": "E5 curve of the geometry beats exchanged energies",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -2205,7 +2239,7 @@
    "note": ""
   },
   {
-   "id": "S059",
+   "id": "S060",
    "family": "F7",
    "prediction": "E6 k of the geometry within 10% more often than with exchanged energies",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -2239,7 +2273,7 @@
    "note": ""
   },
   {
-   "id": "S060",
+   "id": "S061",
    "family": "F8",
    "prediction": "E7 best earlier version orders the arrays better than the size",
    "acceptance": "registered endpoint, Holm <= 0.05, conventional quantities given the same freedom",
@@ -2273,7 +2307,7 @@
    "note": ""
   },
   {
-   "id": "S061",
+   "id": "S062",
    "family": "F8",
    "prediction": "E8 best earlier version improves Hartree-Fock",
    "acceptance": "registered endpoint, Holm <= 0.05, conventional quantities given the same freedom",
@@ -2307,7 +2341,7 @@
    "note": ""
   },
   {
-   "id": "S062",
+   "id": "S063",
    "family": "F8",
    "prediction": "E9 best earlier version improves Hartree-Fock with the size of the orbit, and all conventional estimates together",
    "acceptance": "registered endpoint, Holm <= 0.05, conventional quantities given the same freedom",
@@ -2341,7 +2375,7 @@
    "note": ""
   },
   {
-   "id": "S063",
+   "id": "S064",
    "family": "F8",
    "prediction": "E10 best earlier version improves the prediction of k by Hartree-Fock (log gain per list)",
    "acceptance": "registered endpoint, Holm <= 0.05, conventional quantities given the same freedom",
@@ -2375,7 +2409,7 @@
    "note": ""
   },
   {
-   "id": "S064",
+   "id": "S065",
    "family": "F7",
    "prediction": "E11 curve of the best earlier version beats exchanged energies",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -2409,7 +2443,7 @@
    "note": ""
   },
   {
-   "id": "S065",
+   "id": "S066",
    "family": "F7",
    "prediction": "E12 k of the best earlier version within 10% more often than with exchanged energies",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -2443,7 +2477,7 @@
    "note": ""
   },
   {
-   "id": "S066",
+   "id": "S067",
    "family": "F8",
    "prediction": "E13 curve of the best earlier version beats the curve of the size",
    "acceptance": "registered endpoint, Holm <= 0.05, conventional quantities given the same freedom",
@@ -2477,7 +2511,7 @@
    "note": ""
   },
   {
-   "id": "S067",
+   "id": "S068",
    "family": "F7",
    "prediction": "E14 curve of the best version of the first freeze beats exchanged energies",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -2511,7 +2545,7 @@
    "note": ""
   },
   {
-   "id": "S068",
+   "id": "S069",
    "family": "F7",
    "prediction": "E15 R1 two modes of the outermost orbit: k within 10% more often than for exchanged ions",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -2545,7 +2579,7 @@
    "note": ""
   },
   {
-   "id": "S069",
+   "id": "S070",
    "family": "F7",
    "prediction": "E16 R2 two orbitals of the ion: k within 10% more often than for exchanged ions",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -2579,7 +2613,7 @@
    "note": ""
   },
   {
-   "id": "S070",
+   "id": "S071",
    "family": "F5",
    "prediction": "C1 Hartree-Fock orders the arrays better than the size",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -2613,7 +2647,7 @@
    "note": ""
   },
   {
-   "id": "S071",
+   "id": "S072",
    "family": "F5",
    "prediction": "C2 curve of Hartree-Fock beats exchanged energies",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -2647,7 +2681,7 @@
    "note": ""
   },
   {
-   "id": "S072",
+   "id": "S073",
    "family": "F5",
    "prediction": "C3 k of Hartree-Fock within 10% more often than with exchanged energies",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -2681,7 +2715,7 @@
    "note": ""
   },
   {
-   "id": "S073",
+   "id": "S074",
    "family": "F5",
    "prediction": "C4 curve of the measured mean energies beats exchanged energies",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -2715,7 +2749,7 @@
    "note": ""
   },
   {
-   "id": "S074",
+   "id": "S075",
    "family": "F5",
    "prediction": "C5 curve of the size beats exchanged energies",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -2749,7 +2783,7 @@
    "note": ""
   },
   {
-   "id": "S075",
+   "id": "S076",
    "family": "F5",
    "prediction": "C6 size improves Hartree-Fock",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -2783,7 +2817,7 @@
    "note": ""
   },
   {
-   "id": "S076",
+   "id": "S077",
    "family": "F8",
    "prediction": "C7 geometry improves the size",
    "acceptance": "registered endpoint, Holm <= 0.05, conventional quantities given the same freedom",
@@ -2817,7 +2851,7 @@
    "note": ""
   },
   {
-   "id": "S077",
+   "id": "S078",
    "family": "F5",
    "prediction": "C8 Hartree-Fock predicts k better than the k of other lists do (log gain per list)",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -2851,7 +2885,7 @@
    "note": ""
   },
   {
-   "id": "S078",
+   "id": "S079",
    "family": "F8",
    "prediction": "N1 geometry orders the arrays better than the size of the same orbit",
    "acceptance": "registered endpoint, Holm <= 0.05, conventional quantities given the same freedom",
@@ -2885,7 +2919,7 @@
    "note": ""
   },
   {
-   "id": "S079",
+   "id": "S080",
    "family": "F8",
    "prediction": "N2 geometry improves Hartree-Fock with the size of the orbit",
    "acceptance": "registered endpoint, Holm <= 0.05, conventional quantities given the same freedom",
@@ -2919,7 +2953,7 @@
    "note": ""
   },
   {
-   "id": "S080",
+   "id": "S081",
    "family": "F8",
    "prediction": "N3 geometry improves everything conventional, with correlation and core polarization",
    "acceptance": "registered endpoint, Holm <= 0.05, conventional quantities given the same freedom",
@@ -2953,7 +2987,7 @@
    "note": ""
   },
   {
-   "id": "S081",
+   "id": "S082",
    "family": "F8",
    "prediction": "N4 geometry improves the same with the type of the electron",
    "acceptance": "registered endpoint, Holm <= 0.05, conventional quantities given the same freedom",
@@ -2987,7 +3021,7 @@
    "note": ""
   },
   {
-   "id": "S082",
+   "id": "S083",
    "family": "F5",
    "prediction": "NC1 Hartree-Fock orders the arrays better than the size",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -3021,7 +3055,7 @@
    "note": ""
   },
   {
-   "id": "S083",
+   "id": "S084",
    "family": "F7",
    "prediction": "NC2 geometry orders the arrays better than chance",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -3055,7 +3089,7 @@
    "note": ""
   },
   {
-   "id": "S084",
+   "id": "S085",
    "family": "F5",
    "prediction": "NC3 size improves Hartree-Fock",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -3089,7 +3123,7 @@
    "note": ""
   },
   {
-   "id": "S085",
+   "id": "S086",
    "family": "F5",
    "prediction": "NC4 correlation, polarization and the other estimates improve Hartree-Fock with the size",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -3123,7 +3157,7 @@
    "note": ""
   },
   {
-   "id": "S086",
+   "id": "S087",
    "family": "F8",
    "prediction": "N4 without Co, Ni and Pt",
    "acceptance": "registered endpoint, Holm <= 0.05, conventional quantities given the same freedom",
@@ -3157,7 +3191,7 @@
    "note": ""
   },
   {
-   "id": "S087",
+   "id": "S088",
    "family": "F8",
    "prediction": "N4 when conventional quantities may enter squared",
    "acceptance": "registered endpoint, Holm <= 0.05, conventional quantities given the same freedom",
@@ -3191,7 +3225,7 @@
    "note": ""
   },
   {
-   "id": "S088",
+   "id": "S089",
    "family": "F5",
    "prediction": "T1 curve of the calculated lines",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -3225,7 +3259,7 @@
    "note": ""
   },
   {
-   "id": "S089",
+   "id": "S090",
    "family": "F5",
    "prediction": "T2 k of the calculated lines within 3%",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -3259,7 +3293,7 @@
    "note": ""
   },
   {
-   "id": "S090",
+   "id": "S091",
    "family": "F6",
    "prediction": "T3 one ratio and one integer: k within 3%",
    "acceptance": "within 3% more often than with exchanged energies, Holm <= 0.05",
@@ -3293,7 +3327,7 @@
    "note": ""
   },
   {
-   "id": "S091",
+   "id": "S092",
    "family": "F5",
    "prediction": "T4 all groups together: k within 3%",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -3327,7 +3361,7 @@
    "note": ""
   },
   {
-   "id": "S092",
+   "id": "S093",
    "family": "F5",
    "prediction": "T5 own energies against exchanged energies inside the ion",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -3361,7 +3395,7 @@
    "note": ""
   },
   {
-   "id": "S093",
+   "id": "S094",
    "family": "F5",
    "prediction": "T6 frequency ratios between ions",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -3395,7 +3429,7 @@
    "note": ""
   },
   {
-   "id": "S094",
+   "id": "S095",
    "family": "F5",
    "prediction": "T7 mixing of configurations improves the curve",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -3429,7 +3463,7 @@
    "note": ""
   },
   {
-   "id": "S095",
+   "id": "S096",
    "family": "F5",
    "prediction": "N1 curve of all calculated lines",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -3463,7 +3497,7 @@
    "note": ""
   },
   {
-   "id": "S096",
+   "id": "S097",
    "family": "F5",
    "prediction": "N2 k within 3%",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -3497,7 +3531,7 @@
    "note": ""
   },
   {
-   "id": "S097",
+   "id": "S098",
    "family": "F5",
    "prediction": "N3 four highest peaks",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -3531,7 +3565,7 @@
    "note": ""
   },
   {
-   "id": "S098",
+   "id": "S099",
    "family": "F5",
    "prediction": "N4 harmonics",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -3565,7 +3599,7 @@
    "note": ""
   },
   {
-   "id": "S099",
+   "id": "S100",
    "family": "F7",
    "prediction": "N5 one loop (circle)",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -3599,7 +3633,7 @@
    "note": ""
   },
   {
-   "id": "S100",
+   "id": "S101",
    "family": "F13",
    "prediction": "N6 multiples of 9.7",
    "acceptance": "Holm over the 15 constants <= 0.05",
@@ -3633,7 +3667,7 @@
    "note": ""
   },
   {
-   "id": "S101",
+   "id": "S102",
    "family": "F6",
    "prediction": "556 ions, two largest groups, calculated energies: ln k follows ln(2π/ln q)",
    "acceptance": "within 3% more often than with exchanged energies, Holm <= 0.05",
@@ -3667,7 +3701,7 @@
    "note": ""
   },
   {
-   "id": "S102",
+   "id": "S103",
    "family": "F6",
    "prediction": "556 ions, two largest groups, calculated energies: k = 2π/ln q within 3%",
    "acceptance": "within 3% more often than with exchanged energies, Holm <= 0.05",
@@ -3701,7 +3735,7 @@
    "note": ""
   },
   {
-   "id": "S103",
+   "id": "S104",
    "family": "F6",
    "prediction": "556 ions, calculated energies: some pair with n up to 5 within 3%",
    "acceptance": "within 3% more often than with exchanged energies, Holm <= 0.05",
@@ -3735,7 +3769,7 @@
    "note": ""
   },
   {
-   "id": "S104",
+   "id": "S105",
    "family": "F6",
    "prediction": "556 ions, two largest groups, measured energies: ln k follows ln(2π/ln q)",
    "acceptance": "within 3% more often than with exchanged energies, Holm <= 0.05",
@@ -3769,7 +3803,7 @@
    "note": ""
   },
   {
-   "id": "S105",
+   "id": "S106",
    "family": "F6",
    "prediction": "556 ions, two largest groups, measured energies: k = 2π/ln q within 3%",
    "acceptance": "within 3% more often than with exchanged energies, Holm <= 0.05",
@@ -3803,7 +3837,7 @@
    "note": ""
   },
   {
-   "id": "S106",
+   "id": "S107",
    "family": "F6",
    "prediction": "556 ions, measured energies: some pair with n up to 5 within 3%",
    "acceptance": "within 3% more often than with exchanged energies, Holm <= 0.05",
@@ -3837,7 +3871,7 @@
    "note": ""
   },
   {
-   "id": "S107",
+   "id": "S108",
    "family": "F6",
    "prediction": "556 ions: one pair, measured energies, k within 3%",
    "acceptance": "within 3% more often than with exchanged energies, Holm <= 0.05",
@@ -3871,7 +3905,7 @@
    "note": ""
   },
   {
-   "id": "S108",
+   "id": "S109",
    "family": "F6",
    "prediction": "556 ions: one pair, Hartree-Fock energies, k within 3%",
    "acceptance": "within 3% more often than with exchanged energies, Holm <= 0.05",
@@ -3905,7 +3939,7 @@
    "note": ""
   },
   {
-   "id": "S109",
+   "id": "S110",
    "family": "F5",
    "prediction": "88 ions, all calculated lines: curve, against ions of the same shell",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -3939,7 +3973,7 @@
    "note": ""
   },
   {
-   "id": "S110",
+   "id": "S111",
    "family": "F5",
    "prediction": "88 ions, all calculated lines: curve, against ions of one or two electrons more or less",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -3973,7 +4007,7 @@
    "note": ""
   },
   {
-   "id": "S111",
+   "id": "S112",
    "family": "F5",
    "prediction": "88 ions, all calculated lines: k within 3%, against ions of the same shell",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -4007,7 +4041,7 @@
    "note": ""
   },
   {
-   "id": "S112",
+   "id": "S113",
    "family": "F5",
    "prediction": "88 ions, all calculated lines: k within 3%, against ions of one or two electrons more or less",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -4041,7 +4075,7 @@
    "note": ""
   },
   {
-   "id": "S113",
+   "id": "S114",
    "family": "F5",
    "prediction": "88 ions, all groups: curve, against ions of the same shell",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -4075,7 +4109,7 @@
    "note": ""
   },
   {
-   "id": "S114",
+   "id": "S115",
    "family": "F5",
    "prediction": "88 ions, all groups: curve, against ions of one or two electrons more or less",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -4109,7 +4143,7 @@
    "note": ""
   },
   {
-   "id": "S115",
+   "id": "S116",
    "family": "F5",
    "prediction": "88 ions, all groups: k within 3%, against ions of the same shell",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -4143,7 +4177,7 @@
    "note": ""
   },
   {
-   "id": "S116",
+   "id": "S117",
    "family": "F5",
    "prediction": "88 ions, all groups: k within 3%, against ions of one or two electrons more or less",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -4177,7 +4211,7 @@
    "note": ""
   },
   {
-   "id": "S117",
+   "id": "S118",
    "family": "F6",
    "prediction": "88 ions, one ratio, one whole number: k within 3%, against ions of the same shell",
    "acceptance": "within 3% more often than with exchanged energies, Holm <= 0.05",
@@ -4211,7 +4245,7 @@
    "note": ""
   },
   {
-   "id": "S118",
+   "id": "S119",
    "family": "F6",
    "prediction": "88 ions, one ratio, one whole number: k within 3%, against ions of one or two electrons more or less",
    "acceptance": "within 3% more often than with exchanged energies, Holm <= 0.05",
@@ -4245,7 +4279,7 @@
    "note": ""
   },
   {
-   "id": "S119",
+   "id": "S120",
    "family": "F6",
    "prediction": "88 ions, k = 2 pi / ln q: k within 3%, against ions of the same shell",
    "acceptance": "within 3% more often than with exchanged energies, Holm <= 0.05",
@@ -4279,7 +4313,7 @@
    "note": ""
   },
   {
-   "id": "S120",
+   "id": "S121",
    "family": "F6",
    "prediction": "88 ions, k = 2 pi / ln q: k within 3%, against ions of one or two electrons more or less",
    "acceptance": "within 3% more often than with exchanged energies, Holm <= 0.05",
@@ -4313,7 +4347,7 @@
    "note": ""
   },
   {
-   "id": "S121",
+   "id": "S122",
    "family": "F9",
    "prediction": "M1 isotope curve",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -4347,7 +4381,7 @@
    "note": ""
   },
   {
-   "id": "S122",
+   "id": "S123",
    "family": "F9",
    "prediction": "M2 isotope k within 3%",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -4381,7 +4415,7 @@
    "note": ""
   },
   {
-   "id": "S123",
+   "id": "S124",
    "family": "F10",
    "prediction": "M3 direct curve",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -4415,7 +4449,7 @@
    "note": ""
   },
   {
-   "id": "S124",
+   "id": "S125",
    "family": "F10",
    "prediction": "M4 direct k within 3%",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -4449,7 +4483,7 @@
    "note": ""
   },
   {
-   "id": "S125",
+   "id": "S126",
    "family": "F10",
    "prediction": "M5 one number, curve",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -4483,7 +4517,7 @@
    "note": ""
   },
   {
-   "id": "S126",
+   "id": "S127",
    "family": "F10",
    "prediction": "M6 one number, k within 3%",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -4517,7 +4551,7 @@
    "note": ""
   },
   {
-   "id": "S127",
+   "id": "S128",
    "family": "F9",
    "prediction": "M7 nearest in omega/B against nearest in omega",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -4551,7 +4585,7 @@
    "note": ""
   },
   {
-   "id": "S128",
+   "id": "S129",
    "family": "F9",
    "prediction": "M8 neighbour against direct",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -4585,7 +4619,7 @@
    "note": ""
   },
   {
-   "id": "S129",
+   "id": "S130",
    "family": "F9",
    "prediction": "A1 scale change follows the calculated ratios",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -4619,7 +4653,7 @@
    "note": ""
   },
   {
-   "id": "S130",
+   "id": "S131",
    "family": "F9",
    "prediction": "A2 slope",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -4653,7 +4687,7 @@
    "note": ""
   },
   {
-   "id": "S131",
+   "id": "S132",
    "family": "F9",
    "prediction": "A3 transported curve against unchanged curve",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -4687,7 +4721,7 @@
    "note": ""
   },
   {
-   "id": "S132",
+   "id": "S133",
    "family": "F9",
    "prediction": "A4 transported k against unchanged k",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -4721,7 +4755,7 @@
    "note": ""
   },
   {
-   "id": "S133",
+   "id": "S134",
    "family": "F9",
    "prediction": "A5 transported curve against direct calculation",
    "acceptance": "registered endpoint, Holm <= 0.05",
@@ -4755,7 +4789,7 @@
    "note": ""
   },
   {
-   "id": "S134",
+   "id": "S135",
    "family": "F13",
    "prediction": "ratio 2 (and 1/2)",
    "acceptance": "Holm over the 15 constants <= 0.05",
@@ -4789,7 +4823,7 @@
    "note": ""
   },
   {
-   "id": "S135",
+   "id": "S136",
    "family": "F13",
    "prediction": "ratio 3",
    "acceptance": "Holm over the 15 constants <= 0.05",
@@ -4823,7 +4857,7 @@
    "note": ""
   },
   {
-   "id": "S136",
+   "id": "S137",
    "family": "F13",
    "prediction": "ratio sqrt 2",
    "acceptance": "Holm over the 15 constants <= 0.05",
@@ -4857,7 +4891,7 @@
    "note": ""
   },
   {
-   "id": "S137",
+   "id": "S138",
    "family": "F13",
    "prediction": "ratio sqrt 3",
    "acceptance": "Holm over the 15 constants <= 0.05",
@@ -4891,7 +4925,7 @@
    "note": ""
   },
   {
-   "id": "S138",
+   "id": "S139",
    "family": "F13",
    "prediction": "ratio sqrt(3/2)",
    "acceptance": "Holm over the 15 constants <= 0.05",
@@ -4925,7 +4959,7 @@
    "note": ""
   },
   {
-   "id": "S139",
+   "id": "S140",
    "family": "F13",
    "prediction": "ratio sqrt 6",
    "acceptance": "Holm over the 15 constants <= 0.05",
@@ -4959,7 +4993,7 @@
    "note": ""
   },
   {
-   "id": "S140",
+   "id": "S141",
    "family": "F13",
    "prediction": "ratio 6",
    "acceptance": "Holm over the 15 constants <= 0.05",
@@ -4993,7 +5027,7 @@
    "note": ""
   },
   {
-   "id": "S141",
+   "id": "S142",
    "family": "F13",
    "prediction": "ratio pi",
    "acceptance": "Holm over the 15 constants <= 0.05",
@@ -5027,7 +5061,7 @@
    "note": ""
   },
   {
-   "id": "S142",
+   "id": "S143",
    "family": "F13",
    "prediction": "ratio eta",
    "acceptance": "Holm over the 15 constants <= 0.05",
@@ -5061,7 +5095,7 @@
    "note": ""
   },
   {
-   "id": "S143",
+   "id": "S144",
    "family": "F13",
    "prediction": "ratio 2 eta",
    "acceptance": "Holm over the 15 constants <= 0.05",
@@ -5095,7 +5129,7 @@
    "note": ""
   },
   {
-   "id": "S144",
+   "id": "S145",
    "family": "F13",
    "prediction": "multiples of 9.7000 (GWTC)",
    "acceptance": "Holm over the 15 constants <= 0.05",
@@ -5129,7 +5163,7 @@
    "note": ""
   },
   {
-   "id": "S145",
+   "id": "S146",
    "family": "F13",
    "prediction": "multiples of 9.7632 (merger, 2 eta)",
    "acceptance": "Holm over the 15 constants <= 0.05",
@@ -5163,7 +5197,7 @@
    "note": ""
   },
   {
-   "id": "S146",
+   "id": "S147",
    "family": "F13",
    "prediction": "multiples of 9.0647 (factor 2)",
    "acceptance": "Holm over the 15 constants <= 0.05",
@@ -5197,7 +5231,7 @@
    "note": ""
   },
   {
-   "id": "S147",
+   "id": "S148",
    "family": "F13",
    "prediction": "multiples of 7.0134 (sqrt 6)",
    "acceptance": "Holm over the 15 constants <= 0.05",
@@ -5231,7 +5265,7 @@
    "note": ""
   },
   {
-   "id": "S148",
+   "id": "S149",
    "family": "F13",
    "prediction": "multiples of 15.4962 (3/2)",
    "acceptance": "Holm over the 15 constants <= 0.05",
@@ -5265,7 +5299,7 @@
    "note": ""
   },
   {
-   "id": "S149",
+   "id": "S150",
    "family": "F14",
    "prediction": "shape of the spectrum of GWTC resembles atoms (cox)",
    "acceptance": "beats clumped lines, Holm <= 0.05",
@@ -5299,7 +5333,7 @@
    "note": ""
   },
   {
-   "id": "S150",
+   "id": "S151",
    "family": "F14",
    "prediction": "shape of the spectrum of GWTC resembles atoms (clusters)",
    "acceptance": "beats clumped lines, Holm <= 0.05",
@@ -5333,7 +5367,7 @@
    "note": ""
   },
   {
-   "id": "S151",
+   "id": "S152",
    "family": "F14",
    "prediction": "shape of the spectrum of CMS resembles atoms (cox)",
    "acceptance": "beats clumped lines, Holm <= 0.05",
@@ -5367,7 +5401,7 @@
    "note": ""
   },
   {
-   "id": "S152",
+   "id": "S153",
    "family": "F14",
    "prediction": "shape of the spectrum of CMS resembles atoms (clusters)",
    "acceptance": "beats clumped lines, Holm <= 0.05",
@@ -5401,7 +5435,7 @@
    "note": ""
   },
   {
-   "id": "S153",
+   "id": "S154",
    "family": "F14",
    "prediction": "shape of the spectrum of LHCb resembles atoms (cox)",
    "acceptance": "beats clumped lines, Holm <= 0.05",
@@ -5435,7 +5469,7 @@
    "note": ""
   },
   {
-   "id": "S154",
+   "id": "S155",
    "family": "F14",
    "prediction": "shape of the spectrum of LHCb resembles atoms (clusters)",
    "acceptance": "beats clumped lines, Holm <= 0.05",
@@ -5469,7 +5503,7 @@
    "note": ""
   },
   {
-   "id": "S155",
+   "id": "S156",
    "family": "F11",
    "prediction": "V1 direct curve",
    "acceptance": "Holm over all new endpoints, K2 and K3 <= 0.05",
@@ -5503,7 +5537,7 @@
    "note": ""
   },
   {
-   "id": "S156",
+   "id": "S157",
    "family": "F11",
    "prediction": "V2 direct k within 3%",
    "acceptance": "Holm over all new endpoints, K2 and K3 <= 0.05",
@@ -5537,7 +5571,7 @@
    "note": ""
   },
   {
-   "id": "S157",
+   "id": "S158",
    "family": "F11",
    "prediction": "V3 direct against the generic curve",
    "acceptance": "Holm over all new endpoints, K2 and K3 <= 0.05",
@@ -5571,7 +5605,7 @@
    "note": ""
   },
   {
-   "id": "S158",
+   "id": "S159",
    "family": "F11",
    "prediction": "V4 nearest in omega/B against nearest in mass",
    "acceptance": "Holm over all new endpoints, K2 and K3 <= 0.05",
@@ -5605,7 +5639,7 @@
    "note": ""
   },
   {
-   "id": "S159",
+   "id": "S160",
    "family": "F12",
    "prediction": "W1 one pair, k within 3%",
    "acceptance": "Holm over all new endpoints, K2 and K3 <= 0.05; WCT-specific only if W3, W4 and W5 all pass",
@@ -5639,7 +5673,7 @@
    "note": ""
   },
   {
-   "id": "S160",
+   "id": "S161",
    "family": "F12",
    "prediction": "W2 fundamental, k within 3%",
    "acceptance": "Holm over all new endpoints, K2 and K3 <= 0.05; WCT-specific only if W3, W4 and W5 all pass",
@@ -5673,7 +5707,7 @@
    "note": ""
   },
   {
-   "id": "S161",
+   "id": "S162",
    "family": "F12",
    "prediction": "W3 loop, specific",
    "acceptance": "Holm over all new endpoints, K2 and K3 <= 0.05; WCT-specific only if W3, W4 and W5 all pass",
@@ -5707,7 +5741,7 @@
    "note": ""
   },
   {
-   "id": "S162",
+   "id": "S163",
    "family": "F12",
    "prediction": "W4 curvature term",
    "acceptance": "Holm over all new endpoints, K2 and K3 <= 0.05; WCT-specific only if W3, W4 and W5 all pass",
@@ -5741,7 +5775,7 @@
    "note": ""
   },
   {
-   "id": "S163",
+   "id": "S164",
    "family": "F12",
    "prediction": "W5 loop beyond direct",
    "acceptance": "Holm over all new endpoints, K2 and K3 <= 0.05; WCT-specific only if W3, W4 and W5 all pass",

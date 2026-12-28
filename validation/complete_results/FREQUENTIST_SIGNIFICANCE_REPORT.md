@@ -4,7 +4,7 @@
 
 | File | Contents |
 |---|---|
-| [`registry.csv`](registry.csv), [`registry.json`](registry.json) | 163 statements in 14 families, one row each: prediction, acceptance condition, development or holdout, data, independent units, null and its reason, effect, local p, draws and exceedances, 95% limits of the simulated p, corrected p, σ, power, shared data, WCT-specific or not |
+| [`registry.csv`](registry.csv), [`registry.json`](registry.json) | 164 statements in 14 families, one row each: prediction, acceptance condition, development or holdout, data, independent units, null and its reason, effect, local p, draws and exceedances, 95% limits of the simulated p, corrected p, σ, power, shared data, WCT-specific or not |
 | [`all_pvalues_roles.csv.gz`](all_pvalues_roles.csv.gz) | the 19,749 stored p-values, each with its role |
 | [`results.csv`](results.csv) | the shorter table behind the registry |
 
@@ -22,15 +22,15 @@
 
 5,772 of them lie at or below 0.05. **That is not a count of discoveries.** Most use the independent-line null, which nearly every real list fails, and most belong to a few data sets looked at again and again. The roles come from file names, entry names and equal values, so they are approximate, and the number of repeats is a lower bound. The table was made before the last tests of this study. The new p-values are in the registry.
 
-The 163 statements are the hypotheses behind these numbers, collected by hand. They are the units that get corrected.
+The 164 statements are the hypotheses behind these numbers, collected by hand. They are the units that get corrected.
 
 ## 2. By family
 
-Families hold one question each. "In family": Holm inside it. "Over all": Holm over all 137 statements with an adequate null. The other 26 have no valid p because the null is too simple.
+Families hold one question each. "In family": Holm inside it. "Over all": Holm over all 137 statements with an adequate null. The other 27 have no valid p because the null is too simple.
 
 | | Question | Statements (adequate) | Pass in family | Pass over all |
 |---|---|---|---|---|
-| F1 | Fe II: recurrence beyond clumped lines | 16 (2) | 0 | **0** |
+| F1 | Fe II: recurrence beyond clumped lines | 17 (2) | 0 | **0** |
 | F2 | Fe II in Kurucz's list | 3 (2) | 0 | **0** |
 | F3 | Another single spectrum | 13 (6) | 0 | **0** |
 | F4 | Many spectra share a frequency or a rule for it | 14 (10) | 1 | **0** |

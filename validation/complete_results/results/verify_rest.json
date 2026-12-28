@@ -45,14 +45,14 @@
   }
  },
  "corrections": {
-  "statements": 128,
-  "largest_relative_difference": 6.407615909198583e-06
+  "statements": 137,
+  "largest_relative_difference": 4.127193762304415e-06
  },
  "frozen files": {
   "files": 9,
   "changed": [],
   "predictions_added": "0defb243ba1ad2f488008d04d2c4286e94136494 2026-12-27T23:43:52+00:00",
-  "constants_added": "",
+  "constants_added": "04ebfd0b9a8d4ff7760c375506a7920fc5bce86b 2026-12-27T23:59:56+00:00",
   "commits_touching_predictions": 1
  }
 }

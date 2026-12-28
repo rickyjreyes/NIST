@@ -1,5 +1,5 @@
 {
- "statements": 163,
+ "statements": 164,
  "adequate": 137,
  "by_kind": {
   "WCT against chance": {
@@ -36,7 +36,7 @@
    "survives all corrections": 0,
    "lost by correction": 3,
    "not significant": 9,
-   "no valid p: null inadequate": 23
+   "no valid p: null inadequate": 24
   },
   "relation": {
    "survives all corrections": 2,
@@ -47,238 +47,238 @@
  },
  "survivors": [
   {
-   "id": "S039",
+   "id": "S040",
    "kind": "conventional",
    "statement": "ions with equal electrons have similar curves (P4)",
    "group": "survey against theory",
    "p_global": 0.010698930106989302
   },
   {
-   "id": "S040",
+   "id": "S041",
    "kind": "conventional",
    "statement": "calculated groups give the strength (P5)",
    "group": "survey against theory",
    "p_global": 0.006349682515874206
   },
   {
-   "id": "S045",
+   "id": "S046",
    "kind": "conventional",
    "statement": "198 lists: curve of the calculated groups",
    "group": "survey against theory",
    "p_global": 0.006349682515874206
   },
   {
-   "id": "S046",
+   "id": "S047",
    "kind": "conventional",
    "statement": "102 lists without lines of similar ions: curve of the calculated groups",
    "group": "lists unseen, first",
    "p_global": 0.006349682515874206
   },
   {
-   "id": "S047",
+   "id": "S048",
    "kind": "conventional",
    "statement": "164 lists: curve of the calculated groups",
    "group": "lists unseen, first",
    "p_global": 0.006349682515874206
   },
   {
-   "id": "S054",
+   "id": "S055",
    "kind": "WCT against chance",
    "statement": "E1 geometry orders the arrays better than chance",
    "group": "420 lists",
    "p_global": 0.008099797505062374
   },
   {
-   "id": "S071",
+   "id": "S072",
    "kind": "conventional",
    "statement": "C2 curve of Hartree-Fock beats exchanged energies",
    "group": "420 lists",
    "p_global": 0.006349682515874206
   },
   {
-   "id": "S072",
+   "id": "S073",
    "kind": "conventional",
    "statement": "C3 k of Hartree-Fock within 10% more often than with exchanged energies",
    "group": "420 lists",
    "p_global": 0.01574921253937303
   },
   {
-   "id": "S073",
+   "id": "S074",
    "kind": "conventional",
    "statement": "C4 curve of the measured mean energies beats exchanged energies",
    "group": "420 lists",
    "p_global": 0.006349682515874206
   },
   {
-   "id": "S082",
+   "id": "S083",
    "kind": "conventional",
    "statement": "NC1 Hartree-Fock orders the arrays better than the size",
    "group": "neutral atoms",
    "p_global": 0.0311984400779961
   },
   {
-   "id": "S083",
+   "id": "S084",
    "kind": "WCT against chance",
    "statement": "NC2 geometry orders the arrays better than chance",
    "group": "neutral atoms",
    "p_global": 0.00319992000199995
   },
   {
-   "id": "S088",
+   "id": "S089",
    "kind": "conventional",
    "statement": "T1 curve of the calculated lines",
    "group": "blind ions",
    "p_global": 0.006349682515874206
   },
   {
-   "id": "S089",
+   "id": "S090",
    "kind": "conventional",
    "statement": "T2 k of the calculated lines within 3%",
    "group": "blind ions",
    "p_global": 0.006349682515874206
   },
   {
-   "id": "S091",
+   "id": "S092",
    "kind": "conventional",
    "statement": "T4 all groups together: k within 3%",
    "group": "blind ions",
    "p_global": 0.006349682515874206
   },
   {
-   "id": "S092",
+   "id": "S093",
    "kind": "conventional",
    "statement": "T5 own energies against exchanged energies inside the ion",
    "group": "blind ions",
    "p_global": 0.010698930106989302
   },
   {
-   "id": "S095",
+   "id": "S096",
    "kind": "conventional",
    "statement": "N1 curve of all calculated lines",
    "group": "blind ions",
    "p_global": 0.006349682515874206
   },
   {
-   "id": "S096",
+   "id": "S097",
    "kind": "conventional",
    "statement": "N2 k within 3%",
    "group": "blind ions",
    "p_global": 0.006349682515874206
   },
   {
-   "id": "S097",
+   "id": "S098",
    "kind": "conventional",
    "statement": "N3 four highest peaks",
    "group": "blind ions",
    "p_global": 0.006349682515874206
   },
   {
-   "id": "S098",
+   "id": "S099",
    "kind": "conventional",
    "statement": "N4 harmonics",
    "group": "blind ions",
    "p_global": 0.006349682515874206
   },
   {
-   "id": "S109",
+   "id": "S110",
    "kind": "conventional",
    "statement": "88 ions, all calculated lines: curve, against ions of the same shell",
    "group": "blind ions",
    "p_global": 0.000273999452001096
   },
   {
-   "id": "S110",
+   "id": "S111",
    "kind": "conventional",
    "statement": "88 ions, all calculated lines: curve, against ions of one or two electrons more or less",
    "group": "blind ions",
    "p_global": 0.000273999452001096
   },
   {
-   "id": "S111",
+   "id": "S112",
    "kind": "conventional",
    "statement": "88 ions, all calculated lines: k within 3%, against ions of the same shell",
    "group": "blind ions",
    "p_global": 0.000273999452001096
   },
   {
-   "id": "S112",
+   "id": "S113",
    "kind": "conventional",
    "statement": "88 ions, all calculated lines: k within 3%, against ions of one or two electrons more or less",
    "group": "blind ions",
    "p_global": 0.000273999452001096
   },
   {
-   "id": "S113",
+   "id": "S114",
    "kind": "conventional",
    "statement": "88 ions, all groups: curve, against ions of the same shell",
    "group": "blind ions",
    "p_global": 0.000273999452001096
   },
   {
-   "id": "S114",
+   "id": "S115",
    "kind": "conventional",
    "statement": "88 ions, all groups: curve, against ions of one or two electrons more or less",
    "group": "blind ions",
    "p_global": 0.000273999452001096
   },
   {
-   "id": "S115",
+   "id": "S116",
    "kind": "conventional",
    "statement": "88 ions, all groups: k within 3%, against ions of the same shell",
    "group": "blind ions",
    "p_global": 0.000273999452001096
   },
   {
-   "id": "S116",
+   "id": "S117",
    "kind": "conventional",
    "statement": "88 ions, all groups: k within 3%, against ions of one or two electrons more or less",
    "group": "blind ions",
    "p_global": 0.000273999452001096
   },
   {
-   "id": "S123",
+   "id": "S124",
    "kind": "conventional",
    "statement": "M3 direct curve",
    "group": "molecules, first set",
    "p_global": 0.006349682515874206
   },
   {
-   "id": "S124",
+   "id": "S125",
    "kind": "conventional",
    "statement": "M4 direct k within 3%",
    "group": "molecules, first set",
    "p_global": 0.006349682515874206
   },
   {
-   "id": "S125",
+   "id": "S126",
    "kind": "conventional",
    "statement": "M5 one number, curve",
    "group": "molecules, first set",
    "p_global": 0.006349682515874206
   },
   {
-   "id": "S126",
+   "id": "S127",
    "kind": "conventional",
    "statement": "M6 one number, k within 3%",
    "group": "molecules, first set",
    "p_global": 0.006349682515874206
   },
   {
-   "id": "S127",
+   "id": "S128",
    "kind": "relation",
    "statement": "M7 nearest in omega/B against nearest in omega",
    "group": "molecules, first set",
    "p_global": 0.006349682515874206
   },
   {
-   "id": "S131",
+   "id": "S132",
    "kind": "relation",
    "statement": "A3 transported curve against unchanged curve",
    "group": "examined ions",
    "p_global": 0.006349682515874206
   },
   {
-   "id": "S155",
+   "id": "S156",
    "kind": "conventional",
    "statement": "V1 direct curve",
    "group": "molecules, second set",

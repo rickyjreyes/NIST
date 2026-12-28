@@ -22,7 +22,8 @@ Continues [`../collective_closure/NEGATIVE_RESULTS.md`](../collective_closure/NE
 | 556 ions: some pair with n up to 5 | 79%, with another ion's energies 77% | says nothing |
 | Neutral atoms: gain of the geometry (N4) with squared conventional quantities | p = 0.21 | gain gone |
 | N4 without Co, Ni, Pt | p = 0.016 instead of 0.002 | weaker |
-BINLINE
+| Bin stability as evidence of a wave | the author's protocol passes (10 of 10), but 93% of clumped lists without a wave are as stable | says nothing about a wave |
+| Smoothing fixed at 6 bins (older test) | 70%, needed 80% | failed, unchanged |
 
 ## Still standing from before
 
