@@ -39,9 +39,9 @@ NULLS = [  # (start of the null's name, what it keeps and why)
     ("exchanged between lists", "gives a list the prediction of another"), ("exchanged", "gives a unit the prediction of another"), ("signs", "without an effect the difference is as often positive as negative; units of one group keep one sign"), ("control", "exchanged energies or signs, as in the tests it accompanies"), ("shifted curves", "stretches the k axis at random"),
 ]
 POWER = {
-    "F1": "95% for an amplitude of 0.41, 80% for 0.33 (fixed k)", "F2": "all lines: 80% for 0.125, 95% for 0.163; lines missing in NIST: 80% for 0.067", "F3": "not calculated for each spectrum", "F4": "P2: more than 90% for a wave of 0.1 in all (survey)",
-    "F5": "not limiting: passed", "F6": "88 ions: about 8% hits needed", "F7": "not calculated", "F8": "neutral atoms: gain of 0.005 in R2 needed", "F9": "not calculated", "F10": "not limiting: passed", "F11": "not limiting if as in the 102 molecules",
-    "F12": "40 molecules: sees a loop that makes up 10% (W5), 20% (W3), 50% (W4) of the curve", "F13": "not calculated", "F14": "low: one list for each domain",
+    "F1": "95% for an amplitude of 0.41, 80% for 0.33 (fixed k)", "F2": "all lines: 80% for 0.125, 95% for 0.163; lines missing in NIST: 80% for 0.067", "F3": "not calculated for each spectrum", "F4": "P2: 90% if the frozen waves go on at half strength (full_survey); others not calculated",
+    "F5": "not limiting: passed", "F6": "88 ions: about 7% hits needed to reach p = 0.05 alone; chance 3.4%", "F7": "not calculated", "F8": "not calculated", "F9": "not calculated", "F10": "not limiting: passed", "F11": "not limiting if as in the 102 molecules",
+    "F12": "40 molecules: sees a loop that makes up 10% (W5), 20% (W3), 50% (W4) of the curve", "F13": "14 ions: mean cosine above about 0.45 needed (collective_closure); lists not calculated", "F14": "low: one list for each domain",
 }
 
 

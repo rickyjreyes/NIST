@@ -12,7 +12,7 @@ For use in a manuscript. Every number is in [`registry.csv`](registry.csv) with 
 | **N4** | Did Fe II retain significance under calibrated correlated-line nulls? | **FAIL** | NIST p = 0.31; Kurucz 0.34; Kurucz lines missing in NIST 0.48 |
 | **N5** | Did any WCT-specific hypothesis survive its full correction? | **FAIL** | None against conventional physics. Two against mere chance, where the size of the orbit or Hartree–Fock does better |
 | **N6** | Is the scale–winding mapping predictive without the target spectrum? | **NOT IDENTIFIABLE** | Curve, modes, β and n are not given by the theory. The candidates we specified failed |
-| **N7** | Are all principal p-values, corrections, σ and dependencies accounted for? | **PASS**, with three stated gaps | 164 statements; second program agrees. Gaps: power not known for four families, draws not recoverable for 28 statements, roles of the 19,749 values assigned by rule |
+| **N7** | Are all principal p-values, corrections, σ and dependencies accounted for? | **PASS**, with three stated gaps | 164 statements; second program agrees. Gaps: power not calculated for four families (F3, F7, F8, F9), draws not recoverable for 28 statements, roles of the 19,749 values assigned by rule |
 
 ## What is established
 

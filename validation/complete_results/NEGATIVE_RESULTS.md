@@ -46,4 +46,4 @@ Continues [`../collective_closure/NEGATIVE_RESULTS.md`](../collective_closure/NE
 | WCT rows with 2,000 draws | too few for a correction over all; repeated with 20,000 to 40,000 |
 | ZnS in the CCCBDB | printed B is wrong; kept in the main result, result without it given |
 | Kurucz tests | need a file that is not in the repository |
-| Families F3, F7, F9, F13 | power not calculated |
+| Families F3, F7, F8, F9 of the registry | power not calculated |

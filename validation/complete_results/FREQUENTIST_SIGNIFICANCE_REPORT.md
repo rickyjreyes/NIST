@@ -103,7 +103,7 @@ Families hold one question each. "In family": Holm inside it. "Over all": Holm o
 * **No p-values were multiplied or combined across studies.** The blocks share data: Fe II occurs in families F1, F2 and F4, the 255 lists in F3, F4, F5 and F13, the 88 ions in F5, F6, F7 and F13.
 * Correction "over all" is severe for registered tests with their own limit. Both are given. No WCT-specific verdict depends on the choice, except N4, which passes only the mildest one, inside its own four tests or family.
 * For 28 statements the number of draws cannot be recovered from the stored p (pooled or combined tests). Their column is empty.
-* Power is in the registry. It is known for F1, F2, F4 and F12 and was *not* calculated for F3, F7, F9 and F13. There a failure means "not shown".
+* Power is in the registry. It is known for F1, F2 and F12, in part for F4, F6 and F13, and was *not* calculated for F3, F7, F8 and F9. There a failure means "not shown".
 * No Bayesian numbers are used.
 
 A second program recomputes the main numbers and all corrections: [`cr_verify.py`](cr_verify.py), [`cr_verify_rest.py`](cr_verify_rest.py).
