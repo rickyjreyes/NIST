@@ -147,6 +147,28 @@ For complete derivations, provenance and empirical status, see [observable mappi
 
 The 164-list study masked wavelength/energy targets while using configuration labels; it is not described as a future catalogue release. The 74-ion test achieves 23% within 3% against 4.6% exchange chance but misses the 50% target; its one-ratio rule achieves 4.1% against 3.1%. Conventional all-line predictions across all 88 blind ions achieve about 30% against 4.1% exchange chance. Grouping and spin–orbit structure matter: the 74-ion hit rate falls from 23% to 11% without spin–orbit splitting and to 7% when groups are collapsed to points. These results are not uniquely WCT-derived.
 
+### Curvature and torsion of electron orbits
+
+
+[`validation/curvature_torsion/REPORT.md`](validation/curvature_torsion/REPORT.md) tests the operator
+H = -d^2/ds^2 + (2/3)(kappa^2 + tau^2) with E = hbar c sqrt(lambda) and k = 4 pi n / |ln(lambda2/lambda1)|. Curvature and
+torsion were calculated for the electron orbits of 4,278 atoms and ions. Nothing was fitted and no integer was chosen.
+
+- **The tested electron-orbit mapping does not explain k.** The predicted k is within 10% for 9% of the lists; predictions for other ions do that in 10%.
+  Hartree-Fock theory reaches 31%. Whole curves, phase and harmonics fail as well.
+- **The tested electron-orbit mapping does not give the energies.** The gap is 296 times too large for neutral atoms, and 2s and 2p of hydrogen come out
+  425 eV apart.
+- **It does sort the lines.** 72% of the pairs of transition arrays are in the right order (guessing: 50%). The plain size of
+  the same orbit gives 91%, Hartree-Fock 96%.
+- **Frozen test on 420 NIST lists that nobody had opened:** one of 16 endpoints passed, the comparison with guessing.
+- **Original lead, neutral atoms:** there the geometry sorts the lines nearly as well as Hartree-Fock and adds a little to it. A
+  frozen test on new energy levels confirmed one endpoint of four, and three atoms (Co, Ni, Pt) carry most of the gain.
+
+Paper-style account with the derivation: [`MANUSCRIPT.md`](validation/curvature_torsion/MANUSCRIPT.md)
+([PDF](validation/curvature_torsion/MANUSCRIPT.pdf)).
+
+The later PR #15 audit found that the neutral-atom improvement did not survive the global correction and dropped away against squared conventional quantities. See [final significance report](validation/complete_results/FREQUENTIST_SIGNIFICANCE_REPORT.md).
+
 ## 6. Molecular spectral investigations
 
 - First cohort: 163 frozen predictions, 102 species with constants; M1–M7 pass, M8 fails.
